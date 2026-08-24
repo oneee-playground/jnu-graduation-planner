@@ -1,0 +1,371 @@
+{
+  "id": "지리학과",
+  "displayName": "지리학과",
+  "defaultThresholds": {
+    "genReq": 8,
+    "genElec": 22,
+    "majorReq": 0,
+    "majorElec": 39,
+    "majorAdv": 21,
+    "genSelect": 40,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 21
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "취업영어",
+      "code": "CLT0727",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "인문사회글쓰기",
+      "code": "CLT0893",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "인문지리학의이해",
+      "code": "GGR1006",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "한국지리의이해",
+      "code": "GGR2018",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "자연지리학의이해",
+      "code": "GGR1008",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지도의이해",
+      "code": "GGR4039",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지리답사1",
+      "code": "GGR4046",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기후학및실습",
+      "code": "GGR2016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지리자료분석및실습",
+      "code": "GGR2028",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "보건지리학",
+      "code": "GGR2032",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "인구지리학",
+      "code": "GGR3003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "GIS개론및실습",
+      "code": "GGR3047",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지형학및실습",
+      "code": "GGR1003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "경제지리학",
+      "code": "GGR2004",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지적학원론",
+      "code": "GGR2030",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "도시지리학",
+      "code": "GGR3001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "환경재해와관리",
+      "code": "GGR4032",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지적측량및실습1",
+      "code": "GGR4043",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지리답사2",
+      "code": "GGR4047",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "세계화와공간경제",
+      "code": "GGR3021",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "환경과인간생활",
+      "code": "GGR3039",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "관광지리학",
+      "code": "GGR4006",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "남아메리카지역의이해",
+      "code": "GGR4040",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지적측량및실습2",
+      "code": "GGR4044",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지역개발의이해",
+      "code": "GGR4055",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "빅데이터및공간분석",
+      "code": "GGR4057",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지리학사",
+      "code": "GGR3024",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "문화역사지리학",
+      "code": "GGR4035",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교통지리학",
+      "code": "GGR4036",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지리답사3",
+      "code": "GGR4048",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "GIS응용및실습(캡스톤디자인)",
+      "code": "GGR4049",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "금융지리학",
+      "code": "GGR4054",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "부동산지리학",
+      "code": "GGR4058",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "원격탐사",
+      "code": "GGR3045",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "북아메리카지역의이해",
+      "code": "GGR4015",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "유럽지역의이해",
+      "code": "GGR4022",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지리학방법론",
+      "code": "GGR4030",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지적전산학",
+      "code": "GGR4042",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "토양생태지리학",
+      "code": "GGR4045",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "아프리카지역의이해",
+      "code": "GGR2029",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "아시아지역의이해",
+      "code": "GGR3035",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수문및수질모델링",
+      "code": "GGR4031",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "정치사회지리학",
+      "code": "GGR4053",
+      "credits": 3
+    }
+  ]
+}

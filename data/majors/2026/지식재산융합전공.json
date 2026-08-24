@@ -1,0 +1,331 @@
+{
+  "id": "지식재산융합전공",
+  "displayName": "지식재산융합전공",
+  "defaultThresholds": {
+    "genReq": 6,
+    "genElec": 24,
+    "majorReq": 15,
+    "majorElec": 24,
+    "majorAdv": 21,
+    "genSelect": 40,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 0
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "과학기술과지식재산",
+      "code": "CLT0582",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "문화예술과저작권",
+      "code": "CLT0753",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "기계학습",
+      "code": "BDT0002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "빅데이터및컴퓨팅",
+      "code": "BDT0016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전자통신개론",
+      "code": "ECE6001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "지식재산법과제도",
+      "code": "IPC0001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "의사결정론",
+      "code": "BUS2030",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "디자인원리와권리",
+      "code": "CDS0083",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기초마이크로프로세서",
+      "code": "ECE7012",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "녹색에너지개론",
+      "code": "ENV1004",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "지식재산정보조사분석",
+      "code": "IPC0002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인공지능과첨단기술의이해",
+      "code": "PCE1001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "지역혁신클러스터",
+      "code": "RDV4011",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "의과학개론",
+      "code": "BST4027",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "오퍼레이션스경영",
+      "code": "BUS9079",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "시각콘텐츠디자인",
+      "code": "CDS0027",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "지식재산금융의이해",
+      "code": "IPC0003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "정보검색론",
+      "code": "LIS3001",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지식재산권의이해",
+      "code": "LIS4017",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지식경영과지식재산권관리",
+      "code": "BUS4033",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인공지능비즈니스개론",
+      "code": "BUS9089",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "자료구조",
+      "code": "CIS3001",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "디지털공학",
+      "code": "ECE7002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공학설계입문",
+      "code": "ENV1005",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "지식재산전략",
+      "code": "IPC0004",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기술경제안보와지식재산",
+      "code": "IPC0009",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "도시공간정보분석",
+      "code": "RDV4018",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "데이터과학",
+      "code": "SAI0002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "통계패키지및실습",
+      "code": "STT1007",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "반응공학",
+      "code": "ACH3008",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "신경생물학",
+      "code": "BST4028",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털신호처리",
+      "code": "ECE3030",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "환경전기화학",
+      "code": "ENV4030",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지식재산과AI활용창업실무",
+      "code": "IPC0010",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "지식재산출원실무",
+      "code": "IPC0011",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "딥러닝",
+      "code": "AIC0023",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기술경영혁신론",
+      "code": "BUS4035",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "창의적문제해결과창업",
+      "code": "IDE2026",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지식재산캡스톤디자인",
+      "code": "IPC0008",
+      "credits": 3
+    }
+  ]
+}

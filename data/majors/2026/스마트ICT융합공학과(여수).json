@@ -1,0 +1,339 @@
+{
+  "id": "스마트ICT융합공학과(여수)",
+  "displayName": "스마트ICT융합공학과(여수)",
+  "defaultThresholds": {
+    "genReq": 3,
+    "genElec": 9,
+    "majorReq": 6,
+    "majorElec": 84,
+    "majorAdv": 0,
+    "genSelect": 18,
+    "total": 120,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 90,
+    "minorCredits": 0
+  },
+  "courses": [
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "",
+      "title": "전기전자회로실습",
+      "code": "SIT0004",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "",
+      "title": "어드밴처디자인1",
+      "code": "SIT0005",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "",
+      "title": "전자CAD실습",
+      "code": "SIT0011",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "",
+      "title": "어드벤처디자인2",
+      "code": "SIT0012",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "수학1",
+      "code": "CLT0082",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반물리1",
+      "code": "CLT0095",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "2DCAD",
+      "code": "SAD0004",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "R&D프로젝트수행기초",
+      "code": "SAD0027",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "직무이해와경력개발1",
+      "code": "SCP3017",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "ICT공학개론",
+      "code": "SIT0001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "스마트팩토리개론",
+      "code": "SIT0002",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "ICT프로그래밍1",
+      "code": "SIT0003",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "R&D프로젝트수행1",
+      "code": "SAD0028",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "직무이해와경력개발2",
+      "code": "SCP3015",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "회로이해및도면해석",
+      "code": "SEC3016",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "파이썬프로그래밍",
+      "code": "SIT0006",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "기초무선통신",
+      "code": "SIT0007",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "마이크로프로세서응용",
+      "code": "SIT0008",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "ICT프로그래밍2",
+      "code": "SIT0009",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "취업영어",
+      "code": "CLT0727",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "플랜트설계공학",
+      "code": "SEC2005",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "산업체직무훈련1",
+      "code": "MIC3016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "디지털시스템설계",
+      "code": "SIT0013",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "PLC제어기초",
+      "code": "SIT0014",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "IoT시스템설계",
+      "code": "SIT0015",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "R&D프로젝트수행2",
+      "code": "SAD0029",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "머신러닝",
+      "code": "SIT0016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "자동제어",
+      "code": "SIT0017",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "IoT시스템설계2",
+      "code": "SIT0018",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "",
+      "title": "사물인공지능",
+      "code": "SIT0022",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생산시스템구축실무",
+      "code": "SIT0026",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "R&D프로젝트수행3",
+      "code": "SAD0030",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "스마트센서네트워크1",
+      "code": "SIT0019",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "데이터통신",
+      "code": "SIT0020",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "딥러닝",
+      "code": "SIT0021",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산업체직무훈련2",
+      "code": "MIC3017",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "메카트로닉스기초",
+      "code": "SCP2011",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공장에너지관리",
+      "code": "SIT0023",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "스마트센서네트워크2",
+      "code": "SIT0025",
+      "credits": 3
+    }
+  ]
+}

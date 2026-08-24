@@ -1,0 +1,403 @@
+{
+  "id": "산림자원학과",
+  "displayName": "산림자원학과",
+  "defaultThresholds": {
+    "genReq": 14,
+    "genElec": 16,
+    "majorReq": 15,
+    "majorElec": 33,
+    "majorAdv": 21,
+    "genSelect": 31,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 48,
+    "minorCredits": 21
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "일반생물1",
+      "code": "CLT0097",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생활영어1",
+      "code": "CLT0666",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "기초통계학",
+      "code": "CLT0933",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "산림과학개론",
+      "code": "FRT1002",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "측량학및실습",
+      "code": "AGE2007",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "산림계측학및실습",
+      "code": "FRT2019",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "산림보호학",
+      "code": "FRT2020",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수목학실습",
+      "code": "FRT2024",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수목학",
+      "code": "FRT2002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "산림곤충학",
+      "code": "FRT2016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "영농정착이론및실습(임학)1",
+      "code": "FRT2021",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "산림수문학및실습",
+      "code": "FRT2023",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "산림경영학",
+      "code": "FRT3016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "조림학기초및실습",
+      "code": "FRT4032",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "영농정착이론및실습(임학)2",
+      "code": "FRT2022",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "사방공학",
+      "code": "FRT2025",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "산림경영학실습",
+      "code": "FRT3025",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산림휴양자원관리학",
+      "code": "FRT4015",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산림치유론및실습",
+      "code": "FRT4030",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "조림학본론및실습",
+      "code": "FRT4033",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "임도공학",
+      "code": "FRT2026",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "임목육종학및실습",
+      "code": "FRT3002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수목생리학",
+      "code": "FRT3022",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "산림자원현장실습1",
+      "code": "FRT3023",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "학술림현장실습",
+      "code": "FRT3027",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "산림정책학및실습",
+      "code": "FRT4016",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산림곤충학실습",
+      "code": "FRT2015",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "산림생태학및실습",
+      "code": "FRT3019",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산림자원현장실습2",
+      "code": "FRT3024",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "산림곤충생리학",
+      "code": "FRT3026",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "산림법률학및실습",
+      "code": "FRT4024",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "산림토양학및실습",
+      "code": "FRT4034",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "자원식물학및실습",
+      "code": "FRT2010",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "자연해설및실습",
+      "code": "FRT3017",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "야생동물학",
+      "code": "FRT4006",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "임업기계학",
+      "code": "FRT4010",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "산림자원캡스톤디자인1",
+      "code": "FRT4022",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수목관리학",
+      "code": "FRT4028",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "도시임업",
+      "code": "FRT4007",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산림지리정보학및실습",
+      "code": "FRT4009",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산림휴양연구방법론및실습",
+      "code": "FRT4018",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수목병리학",
+      "code": "FRT4020",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "산림자원캡스톤디자인2",
+      "code": "FRT4023",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영농정착계획서작성법(임학)",
+      "code": "FRT4031",
+      "credits": 1
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "비생물적수목피해",
+      "code": "FRT4035",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "산림환경학",
+      "code": "FRT4036",
+      "credits": 3
+    }
+  ]
+}

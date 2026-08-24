@@ -1,0 +1,355 @@
+{
+  "id": "철학과",
+  "displayName": "철학과",
+  "defaultThresholds": {
+    "genReq": 9,
+    "genElec": 21,
+    "majorReq": 0,
+    "majorElec": 39,
+    "majorAdv": 21,
+    "genSelect": 40,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 21
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "철학과삶",
+      "code": "CLT0041",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "논리학",
+      "code": "CLT0591",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "동양사상과현대의만남",
+      "code": "CLT0864",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "서양고대중세철학사",
+      "code": "PHL1001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "동양철학개론",
+      "code": "PHL1002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "윤리학",
+      "code": "ETS1007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "중국철학사",
+      "code": "PHL2002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "현대사회와비판이론",
+      "code": "PHL2010",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "논리와비판적사고",
+      "code": "PHL3005",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "플라톤과아리스토텔레스",
+      "code": "PHL3007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "인도불교철학",
+      "code": "PHL4025",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "서양문명:르네상스-계몽주의",
+      "code": "PHL4026",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "서양문명:모더니즘",
+      "code": "PHL4028",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "철학+디지털인문학",
+      "code": "PHL4030",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "서양근세철학사",
+      "code": "PHL2001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "인식론",
+      "code": "PHL2004",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "한국철학사",
+      "code": "PHL2005",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "현대법철학",
+      "code": "PHL2009",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "대승불교사상",
+      "code": "PHL4008",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "서양문명:낭만주의-인상주의",
+      "code": "PHL4027",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "서양문명:포스트모더니즘-현대",
+      "code": "PHL4029",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "인공지능기반철학큐레이팅",
+      "code": "PHL4035",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "독일관념론",
+      "code": "PHL2006",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "공맹철학",
+      "code": "PHL3002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "형이상학",
+      "code": "PHL3009",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "현대프랑스철학",
+      "code": "PHL3014",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "인도철학사",
+      "code": "PHL2003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "한국유학사상",
+      "code": "PHL3012",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "언어철학",
+      "code": "PHL3015",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "동아시아불교",
+      "code": "PHL3016",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "불교인식론",
+      "code": "PHL3024",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "중국고대철학",
+      "code": "PHL3027",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "20세기한국사상사",
+      "code": "PHL4024",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "중국성리학",
+      "code": "PHL4005",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "한국불교",
+      "code": "PHL4011",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "현상학과실존주의",
+      "code": "PHL4012",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "철학에세이연습",
+      "code": "PHL4032",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "영미철학",
+      "code": "PHL3008",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "경제철학",
+      "code": "PHL3028",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "사회철학",
+      "code": "PHL4001",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "노장철학",
+      "code": "PHL4004",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "역사철학",
+      "code": "PHL4006",
+      "credits": 3
+    }
+  ]
+}

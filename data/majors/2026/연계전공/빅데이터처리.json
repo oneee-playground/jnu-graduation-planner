@@ -1,0 +1,171 @@
+{
+  "id": "빅데이터처리",
+  "displayName": "빅데이터처리",
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 0,
+    "majorReq": 0,
+    "majorElec": 39,
+    "majorAdv": 0,
+    "genSelect": 0,
+    "total": 39,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 0
+  },
+  "courses": [
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "통계패키지및실습",
+      "code": "STT1007",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "빅데이터프로그래밍및실습",
+      "code": "STT9025",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "웹빅데이터분석및실습",
+      "code": "BDT0022",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "C프로그래밍기초및실습",
+      "code": "CIS1010",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "리눅스시스템",
+      "code": "CIS2010",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수리통계학1",
+      "code": "STT3001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "탐색적자료분석",
+      "code": "STT9026",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "통계계산및시뮬레이션",
+      "code": "BDT0019",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수리통계학2",
+      "code": "STT3005",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "회귀분석및실습",
+      "code": "STT3017",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인공지능",
+      "code": "CIS3003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "알고리즘",
+      "code": "CIS3016",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "다변량통계분석및실습",
+      "code": "STT3010",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "데이터마이닝및실습",
+      "code": "STT4006",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "빅데이터분석및실습",
+      "code": "STT9028",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "분산시스템",
+      "code": "CIS3012",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "빅데이터캡스톤디자인",
+      "code": "STT9006",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "빅데이터처리및실습",
+      "code": "STT9013",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "통계자료분석및실습",
+      "code": "STT9029",
+      "credits": 3
+    }
+  ]
+}

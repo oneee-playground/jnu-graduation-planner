@@ -1,0 +1,171 @@
+{
+  "id": "농촌관광",
+  "displayName": "농촌관광",
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 0,
+    "majorReq": 9,
+    "majorElec": 30,
+    "majorAdv": 0,
+    "genSelect": 0,
+    "total": 39,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 0
+  },
+  "courses": [
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "재배학",
+      "code": "CRP2007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "세계화와식량안보",
+      "code": "AEC2010",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "곤충생태학",
+      "code": "AGB4003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "측량학및실습",
+      "code": "AGE2007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "작물생태학",
+      "code": "CRP3009",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "곤충생리학",
+      "code": "AGB3003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "농업통계학",
+      "code": "AEC2007",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "산림정책학및실습",
+      "code": "FRT4016",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "원예자원학및실습",
+      "code": "HRT3019",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "농업유통론",
+      "code": "AEC3002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "농촌환경공학",
+      "code": "AGE3019",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산림생태학및실습",
+      "code": "FRT3019",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산림휴양자원관리학",
+      "code": "FRT4015",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "농업정책",
+      "code": "AEC4001",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "농촌계획학",
+      "code": "AGE4009",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "농촌관광학",
+      "code": "AGE4030",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "약용식물학",
+      "code": "CRP4001",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "농촌정주계획",
+      "code": "AGE4018",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "원예요양학및실습",
+      "code": "HRT4008",
+      "credits": 3
+    }
+  ]
+}

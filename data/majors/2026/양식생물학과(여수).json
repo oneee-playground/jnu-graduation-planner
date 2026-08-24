@@ -1,0 +1,379 @@
+{
+  "id": "양식생물학과(여수)",
+  "displayName": "양식생물학과(여수)",
+  "defaultThresholds": {
+    "genReq": 4,
+    "genElec": 26,
+    "majorReq": 15,
+    "majorElec": 33,
+    "majorAdv": 21,
+    "genSelect": 31,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 48,
+    "minorCredits": 21
+  },
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "해양수산전공탐색",
+      "code": "CLT1008",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "일반화학및실험",
+      "code": "ACP7010",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "해조학및실험",
+      "code": "ACP7013",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "양식개론및실습",
+      "code": "ACP7016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "동물학및실험",
+      "code": "ACP9025",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수산생물학및실험",
+      "code": "ACP9038",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수산해양학및실험(캡스톤디자인)",
+      "code": "ACP9064",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수족영양학및실험",
+      "code": "ALM7012",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유기화학및실험",
+      "code": "CHM7001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "발생학및실험",
+      "code": "ACP7002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "해조류양식학및실험",
+      "code": "ACP8010",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식물학및실험",
+      "code": "ACP9026",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "양식전공영어및실습",
+      "code": "ACP9037",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "실험생물학및실습(캡스톤디자인)",
+      "code": "ACP9045",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "무척추동물학및실험(캡스톤디자인)",
+      "code": "ACP9046",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "어류학및실험(캡스톤디자인)",
+      "code": "ACP9050",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "먹이생물배양실습(캡스톤디자인)",
+      "code": "ACP9063",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "양식생리학및실험",
+      "code": "ACP3001",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "스킨스쿠버다이빙",
+      "code": "ACP9023",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "해수어류양식학및실험",
+      "code": "ACP9029",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "양식종묘생산학및실습",
+      "code": "ACP9040",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "동물생리학및실험(캡스톤디자인)",
+      "code": "ACP9049",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "연안생물학및실험(캡스톤디자인)",
+      "code": "ACP9065",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수산경영학및실습(캡스톤디자인)",
+      "code": "ACP9066",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유전학및실험",
+      "code": "BUP8007",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "해양생태학및실험",
+      "code": "OCN3008",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산생물육종학및실험",
+      "code": "ACP3002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "세포학및실험",
+      "code": "ACP7003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "생물화학및실험",
+      "code": "ACP8004",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "양식생물질병학및실험(캡스톤디자인)",
+      "code": "ACP9051",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "담수어류양식학및실험(캡스톤디자인)",
+      "code": "ACP9054",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "양어사료학및실험(캡스톤디자인)",
+      "code": "ACP9061",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "무척추동물양식학및실습(캡스톤디자인)",
+      "code": "ACP9062",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수산법규및실습(캡스톤디자인)",
+      "code": "ACP9068",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "분자생물학및실험",
+      "code": "ACP9020",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "생물공학및실험",
+      "code": "ACP9021",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "수산물품질관리및실험",
+      "code": "ACP9022",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "양식기사교육및실습",
+      "code": "ACP9024",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "담수생물학및실험",
+      "code": "ACP9031",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수산양식및종합실습",
+      "code": "ACP9067",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산자원학및실험(캡스톤디자인)",
+      "code": "ACP9056",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "양식환경생태학및실험(캡스톤디자인)",
+      "code": "ACP9057",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "양식시스템학및실험(캡스톤디자인)",
+      "code": "ACP9058",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식물생리학및실험",
+      "code": "BIO3005",
+      "credits": 3
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "id": "전기공학과",
+  "displayName": "전기공학과",
+  "defaultThresholds": {
+    "genReq": 26,
+    "genElec": 12,
+    "majorReq": 16,
+    "majorElec": 32,
+    "majorAdv": 21,
+    "genSelect": 33,
+    "total": 140,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 48,
+    "minorCredits": 21
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "산업체현장실습",
+      "code": "EEE3022",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "현장실습",
+      "code": "EEE4020",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "수학1",
+      "code": "CLT0082",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반화학1",
+      "code": "CLT0084",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "화학실험1",
+      "code": "CLT0089",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반물리1",
+      "code": "CLT0095",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반물리실험1",
+      "code": "CLT0510",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "수학2",
+      "code": "CLT0083",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "일반물리2",
+      "code": "CLT0096",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "일반물리실험2",
+      "code": "CLT0511",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "생활응용컴퓨터",
+      "code": "CLT0670",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "공학설계입문",
+      "code": "ENV1005",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "회로이론1",
+      "code": "EEE2001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "벡터해석",
+      "code": "EEE2005",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "공학프로그래밍언어",
+      "code": "EEE2010",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "전기공학기초실험",
+      "code": "EEE2016",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "공업수학",
+      "code": "ENG1001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "전자기학1",
+      "code": "PHY2013",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "회로이론2",
+      "code": "EEE2002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "응용수학",
+      "code": "EEE2007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "전자회로",
+      "code": "EEE2014",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전기회로기초실험",
+      "code": "EEE2015",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "공학소프트웨어응용",
+      "code": "EEE4019",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "전자기학2",
+      "code": "PHY3014",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "마이크로프로세서응용설계",
+      "code": "ECE3050",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "전기기기1",
+      "code": "EEE3002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "자동제어공학",
+      "code": "EEE3024",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "전기공학세미나",
+      "code": "EEE3026",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "스마트전력계통공학1",
+      "code": "EEE3027",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "전자회로실험",
+      "code": "EEE3040",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "전력IoT및센서",
+      "code": "EEE3041",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털논리회로",
+      "code": "EEE3042",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전기물성론",
+      "code": "EEE2003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "전기기기2",
+      "code": "EEE3004",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "스마트전력계통공학2",
+      "code": "EEE3028",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전기에너지저장시스템",
+      "code": "EEE3036",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전력ICT1",
+      "code": "EEE3037",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "현대제어공학",
+      "code": "EEE3038",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전기자동차및제어",
+      "code": "EEE3039",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "전력전자1",
+      "code": "EEE3043",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "신재생에너지시스템공학",
+      "code": "EEE4021",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "디지털시스템공학",
+      "code": "EEE4037",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "조명디자인",
+      "code": "EEE4042",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "스마트그리드최신기술",
+      "code": "EEE4046",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "인공지능개론",
+      "code": "EEE4048",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "전력전자2",
+      "code": "EEE4049",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "전기공학종합설계",
+      "code": "EEE4050",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "전력ICT2",
+      "code": "EEE4051",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "고전압대전류공학",
+      "code": "EEE4018",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "배전계통공학",
+      "code": "EEE4031",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "디스플레이구동회로",
+      "code": "EEE4034",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전력계통운영실무",
+      "code": "EEE4045",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "데이터분석및최적화",
+      "code": "EEE4052",
+      "credits": 3
+    }
+  ]
+}

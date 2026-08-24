@@ -1,0 +1,491 @@
+{
+  "id": "교육학과",
+  "displayName": "교육학과",
+  "defaultThresholds": {
+    "genReq": 14,
+    "genElec": 18,
+    "majorReq": 46,
+    "majorElec": 26,
+    "majorAdv": 21,
+    "genSelect": 15,
+    "total": 140,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 72,
+    "minorCredits": 38
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육학개론",
+      "code": "EDU1009",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육평가",
+      "code": "EDU2057",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육사회",
+      "code": "EDU2058",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육행정및교육경영",
+      "code": "EDU2059",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육철학및교육사",
+      "code": "EDU2060",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육과정",
+      "code": "EDU2061",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육심리",
+      "code": "EDU2062",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육방법및교육공학",
+      "code": "EDU2063",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "교육의이해",
+      "code": "CLT0565",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "생활영어2",
+      "code": "CLT0667",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "교육심리학",
+      "code": "EDU9027",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "디지털교육",
+      "code": "EDU9058",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "에듀테크의이해",
+      "code": "CLT0944",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "교육학논리및논술교육",
+      "code": "EDU0247",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "인간발달과교육",
+      "code": "EDU1002",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "교육사회학",
+      "code": "EDU2011",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "교육공학",
+      "code": "EDU2064",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "평생교육개론",
+      "code": "EDU3023",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "학교상담론",
+      "code": "EDU3071",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "특수교육학개론",
+      "code": "EDU9006",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "교육조직론",
+      "code": "EDU9042",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "학습동기",
+      "code": "EDU9060",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "학교교육과정개발",
+      "code": "EDU9064",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "교육철학",
+      "code": "EDU3001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "교육학교육론",
+      "code": "EDU3003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "교직실무",
+      "code": "EDU3060",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "교육과정론",
+      "code": "EDU4002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "학교폭력예방및학생의이해",
+      "code": "EDU9031",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "비교국제교육학",
+      "code": "EDU9043",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "다문화교육및상담",
+      "code": "EDU9053",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "온라인학습의설계",
+      "code": "EDU9065",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "",
+      "title": "교육봉사활동",
+      "code": "EDU9005",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "교육사",
+      "code": "EDU2070",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교수-학습이론",
+      "code": "EDU3047",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "교육측정평가론",
+      "code": "EDU4040",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "교육학교재연구및지도법",
+      "code": "EDU4046",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "학교현장실습",
+      "code": "EDU9004",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "교육법의이해",
+      "code": "EDU9044",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "진로상담및진로지도",
+      "code": "EDU9049",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "지역교육과정개발",
+      "code": "EDU9063",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "청소년심리와교육",
+      "code": "EDU1014",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육통계",
+      "code": "EDU3070",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육정책론",
+      "code": "EDU4037",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교수설계와개발",
+      "code": "EDU9040",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "현대교육철학",
+      "code": "EDU9055",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "교육행정학",
+      "code": "EDU2012",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육연구방법",
+      "code": "EDU3078",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "학교심리검사",
+      "code": "EDU4049",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육콘텐츠설계와개발",
+      "code": "EDU9048",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "인구변화와교육",
+      "code": "EDU9061",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "교사교육과정연구",
+      "code": "EDU9062",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "성인학습및상담론",
+      "code": "EDU3026",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "학생상담실습",
+      "code": "EDU3077",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육재정의이해",
+      "code": "EDU4063",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "집단상담과지도",
+      "code": "EDU9054",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "AI기술의교육적적용",
+      "code": "EDU9057",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "교육문제의탐구",
+      "code": "EDU9066",
+      "credits": 3
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "id": "건축디자인학과(여수)",
+  "displayName": "건축디자인학과(여수)",
+  "defaultThresholds": {
+    "genReq": 17,
+    "genElec": 13,
+    "majorReq": 112,
+    "majorElec": 18,
+    "majorAdv": 0,
+    "genSelect": 0,
+    "total": 160,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 130,
+    "minorCredits": 112
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "논리학",
+      "code": "CLT0591",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생활영어1",
+      "code": "CLT0666",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "미디어와사회",
+      "code": "CLT0750",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "도시와문화예술",
+      "code": "CLT0793",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "예술감성과미학",
+      "code": "CLT0828",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "건축설계1",
+      "code": "ARC2006",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "건축개론",
+      "code": "ARC6001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "건축의장및표현연습",
+      "code": "ARC6004",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지역사회와건축문화",
+      "code": "ARC9105",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "서양건축사",
+      "code": "ARC2026",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "구조의이해",
+      "code": "ARC2030",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "건축설계2",
+      "code": "ARC3001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "디지털디자인1",
+      "code": "ARC7011",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "건축설계3",
+      "code": "ARC3046",
+      "credits": 6
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "건축과사회",
+      "code": "ARC8001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "디지털디자인2",
+      "code": "ARC8017",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "한국과동양건축",
+      "code": "ARC9099",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "환경과건축",
+      "code": "ARC9100",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "건축구조역학",
+      "code": "ARC3037",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "건축설계4",
+      "code": "ARC3047",
+      "credits": 6
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "건축계획",
+      "code": "ARC3055",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "인간행태와무장애공간",
+      "code": "ARC9081",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "단지계획",
+      "code": "ARC4012",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "건축법규",
+      "code": "ARC4030",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "건축설계5",
+      "code": "ARC4042",
+      "credits": 6
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "건축구조시스템",
+      "code": "ARC4047",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "건축설비",
+      "code": "ARC3032",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "근대건축사",
+      "code": "ARC3034",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "건축설계6",
+      "code": "ARC4043",
+      "credits": 6
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "디지털건축분석",
+      "code": "ARC9079",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지속가능한도시설계",
+      "code": "ARC9080",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "스마트건축도시분석",
+      "code": "ARC9117",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "건축설계7",
+      "code": "ARC4061",
+      "credits": 6
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "건축재료및활용",
+      "code": "ARC9102",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "친환경건축과생태도시",
+      "code": "ARC9103",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "스마트미디어건축",
+      "code": "ARC9114",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "현대건축론",
+      "code": "ARC4029",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "건축설계8",
+      "code": "ARC4062",
+      "credits": 6
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "건축실무",
+      "code": "ARC9011",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "고성능건축외피시스템",
+      "code": "ARC9106",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "첨단융합건축구조",
+      "code": "ARC9107",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "건축설계방법론",
+      "code": "ARC9108",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "첨단기술창업기획",
+      "code": "ARC9116",
+      "credits": 1
+    },
+    {
+      "year": 5,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "건축시공",
+      "code": "ARC9010",
+      "credits": 3
+    },
+    {
+      "year": 5,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "친환경빌딩시스템",
+      "code": "ARC9075",
+      "credits": 3
+    },
+    {
+      "year": 5,
+      "term": 1,
+      "reqCategory": "",
+      "title": "건축설계9",
+      "code": "ARC9115",
+      "credits": 6
+    },
+    {
+      "year": 5,
+      "term": 2,
+      "reqCategory": "",
+      "title": "건축설계10",
+      "code": "ARC5022",
+      "credits": 4
+    },
+    {
+      "year": 5,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "건축경영및실무",
+      "code": "ARC9104",
+      "credits": 3
+    }
+  ]
+}

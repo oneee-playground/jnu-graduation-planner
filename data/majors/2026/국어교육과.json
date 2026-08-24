@@ -1,0 +1,467 @@
+{
+  "id": "국어교육과",
+  "displayName": "국어교육과",
+  "defaultThresholds": {
+    "genReq": 8,
+    "genElec": 24,
+    "majorReq": 46,
+    "majorElec": 27,
+    "majorAdv": 21,
+    "genSelect": 24,
+    "total": 150,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 73,
+    "minorCredits": 38
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육학개론",
+      "code": "EDU1009",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육평가",
+      "code": "EDU2057",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육사회",
+      "code": "EDU2058",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육행정및교육경영",
+      "code": "EDU2059",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육철학및교육사",
+      "code": "EDU2060",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육과정",
+      "code": "EDU2061",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육심리",
+      "code": "EDU2062",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "교육방법및교육공학",
+      "code": "EDU2063",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생활영어1",
+      "code": "CLT0666",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털교육",
+      "code": "EDU9058",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "현대문학작품강독",
+      "code": "EKL2014",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "화법교육론",
+      "code": "EKL8020",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "매체와국어교육",
+      "code": "EKL8022",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "고전문학작품강독",
+      "code": "EKL3017",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "국어학개론",
+      "code": "KLL1001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "국문학개론",
+      "code": "KLL1006",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "특수교육학개론",
+      "code": "EDU9006",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "국어교육론",
+      "code": "EKL1003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "문학교육론",
+      "code": "EKL2001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수필교육론",
+      "code": "EKL2006",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "사회언어학교육",
+      "code": "EKL3019",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국어음운론",
+      "code": "KLL1003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "국어문법론",
+      "code": "KLL2001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "국문학사",
+      "code": "KLL4011",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "시교육론",
+      "code": "EKL2012",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "시조가사교육론",
+      "code": "EKL2013",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "문법교육론",
+      "code": "EKL3011",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "문예창작",
+      "code": "EKL3016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "어문규범교육론",
+      "code": "EKL3018",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "작문교육론",
+      "code": "EKL8021",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "고전소설교육론",
+      "code": "EKL8024",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "",
+      "title": "교육봉사활동",
+      "code": "EDU9005",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "학교폭력예방및학생의이해",
+      "code": "EDU9031",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "소설교육론",
+      "code": "EKL2011",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "한국문학비평과교육",
+      "code": "EKL3015",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국어의미교육론",
+      "code": "EKL4009",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "국어사자료강독",
+      "code": "EKL4010",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "고전문학교육특강",
+      "code": "EKL8019",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "한문문학교육",
+      "code": "EKL8025",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "교직실무",
+      "code": "EDU3060",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "독서교육론",
+      "code": "EKL3014",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "희곡교육론",
+      "code": "EKL4003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "현대문학사",
+      "code": "EKL4008",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "현대문학교육특강",
+      "code": "EKL8018",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "구비문학교육",
+      "code": "EKL8023",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "국어사",
+      "code": "KLL3006",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "국어교재연구및지도법",
+      "code": "EDU0087",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "학교현장실습",
+      "code": "EDU9004",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "문학교육연습",
+      "code": "EKL3006",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "국어논리및논술교육",
+      "code": "EKL4004",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "향가여요교육론",
+      "code": "EKL4007",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "문자학",
+      "code": "KLL4001",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "한국작가작품과교육",
+      "code": "EKL5029",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "문법교육의실제",
+      "code": "EKL6001",
+      "credits": 3
+    }
+  ]
+}

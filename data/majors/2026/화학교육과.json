@@ -1,0 +1,475 @@
+{
+  "id": "화학교육과",
+  "displayName": "화학교육과",
+  "defaultThresholds": {
+    "genReq": 8,
+    "genElec": 24,
+    "majorReq": 46,
+    "majorElec": 27,
+    "majorAdv": 21,
+    "genSelect": 24,
+    "total": 150,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 73,
+    "minorCredits": 38
+  },
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반화학1",
+      "code": "CLT0084",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "일반생물탐구실험1",
+      "code": "EBI1002",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "일반화학탐구실험1",
+      "code": "ECH1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육학개론",
+      "code": "EDU1009",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지구과학탐구실험1",
+      "code": "EES1002",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "일반물리탐구실험1",
+      "code": "EPH1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "일반화학2",
+      "code": "CLT0085",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "일반생물탐구실험2",
+      "code": "EBI1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "일반화학탐구실험2",
+      "code": "ECH1002",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육철학및교육사",
+      "code": "EDU2060",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지구과학탐구실험2",
+      "code": "EES1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "일반물리탐구실험2",
+      "code": "EPH1002",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "물리화학교육1",
+      "code": "ECH2007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "물리화학탐구실험1",
+      "code": "ECH2010",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "분석화학교육1",
+      "code": "ECH2012",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "분석화학탐구실험1",
+      "code": "ECH2017",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "과학의본성과화학교육",
+      "code": "ECH5035",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "과학철학및과학교육",
+      "code": "EDU2055",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육사회",
+      "code": "EDU2058",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육심리",
+      "code": "EDU2062",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "물리화학탐구실험2",
+      "code": "ECH2003",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "유기화학교육1",
+      "code": "ECH2005",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "물리화학교육2",
+      "code": "ECH2008",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "분석화학교육2",
+      "code": "ECH2011",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "물리화학교육연습1",
+      "code": "ECH2015",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "분석화학탐구실험2",
+      "code": "ECH2018",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "화학교육론",
+      "code": "ECH3001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육행정및교육경영",
+      "code": "EDU2059",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육과정",
+      "code": "EDU2061",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "유기화학탐구실험1",
+      "code": "ECH3008",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "유기화학교육2",
+      "code": "ECH3011",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "물리화학교육3",
+      "code": "ECH3013",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "물리화학교육연습2",
+      "code": "ECH3019",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기기분석교육",
+      "code": "ECH4008",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "화학교재연구및지도법",
+      "code": "ECH4016",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육평가",
+      "code": "EDU2057",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육방법및교육공학",
+      "code": "EDU2063",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "학교현장실습",
+      "code": "EDU9004",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "화학교육과정및평가",
+      "code": "ECH3006",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "유기화학탐구실험2",
+      "code": "ECH3007",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "유기화학교육3",
+      "code": "ECH3010",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "무기화학교육1",
+      "code": "ECH3012",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "물리화학교육4",
+      "code": "ECH5032",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "화학교육실험",
+      "code": "ECH5036",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "교육봉사활동",
+      "code": "EDU9005",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "특수교육학개론",
+      "code": "EDU9006",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "학교폭력예방및학생의이해",
+      "code": "EDU9031",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "디지털교육",
+      "code": "EDU9058",
+      "credits": 1
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "화학논리및논술교육",
+      "code": "ECH3021",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "고급유기화학교육",
+      "code": "ECH4006",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "무기화학탐구실험",
+      "code": "ECH4009",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "무기화학교육2",
+      "code": "ECH4010",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "교직실무",
+      "code": "EDU3060",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "고급물리화학교육",
+      "code": "ECH4004",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "고급분석화학교육",
+      "code": "ECH4007",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "환경무기촉매화학교육",
+      "code": "ECH5034",
+      "credits": 3
+    }
+  ]
+}

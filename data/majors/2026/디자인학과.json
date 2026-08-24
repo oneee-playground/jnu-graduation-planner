@@ -1,0 +1,491 @@
+{
+  "id": "디자인학과",
+  "displayName": "디자인학과",
+  "defaultThresholds": {
+    "genReq": 12,
+    "genElec": 18,
+    "majorReq": 18,
+    "majorElec": 60,
+    "majorAdv": 0,
+    "genSelect": 32,
+    "total": 140,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 78,
+    "minorCredits": 30
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "심리학개론",
+      "code": "CLT0046",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "과학기술과지식재산",
+      "code": "CLT0582",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생활영어1",
+      "code": "CLT0666",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "토론과민주지성",
+      "code": "CLT0889",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "디자인교육론",
+      "code": "EDU9050",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "디자인논리및논술교육",
+      "code": "EDU9051",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "디자인교재연구및지도법",
+      "code": "EDU9052",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "평면조형",
+      "code": "CDS0001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기초그래픽디자인",
+      "code": "CDS0003",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "디자인색채",
+      "code": "CDS0004",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디자인전공개론",
+      "code": "CDS0005",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "디자인콘셉트",
+      "code": "CDS0060",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "입체조형",
+      "code": "CDS0006",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "발상과표현",
+      "code": "CDS0007",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "디지털그래픽디자인",
+      "code": "CDS0008",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "디자인원리와권리",
+      "code": "CDS0083",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "타이포그래피",
+      "code": "CDS0011",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "영상애니메이션디자인",
+      "code": "CDS0016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "서비스디자인",
+      "code": "CDS0063",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디자인리서치",
+      "code": "CDS0072",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "미디어융합콘텐츠디자인",
+      "code": "CDS0081",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "캐릭터디자인",
+      "code": "CDS0084",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "디지털아트그래픽1",
+      "code": "CDS0086",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디자인교수학습방법",
+      "code": "FNA2078",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "사진디자인1",
+      "code": "VCD9025",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디자인교육론",
+      "code": "VCD9027",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "에디토리얼디자인",
+      "code": "CDS0019",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "UI/UX디자인",
+      "code": "CDS0021",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "디자인교육프로그램개발",
+      "code": "CDS0059",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영상스튜디오디자인",
+      "code": "CDS0080",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "일러스트레이션",
+      "code": "CDS0085",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "디지털아트그래픽2",
+      "code": "CDS0087",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "디자인AI솔루션",
+      "code": "CDS0090",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "사진디자인2",
+      "code": "VCD9026",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "시각콘텐츠디자인",
+      "code": "CDS0027",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "영상미디어디자인",
+      "code": "CDS0028",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "마케팅커뮤니케이션디자인1",
+      "code": "CDS0046",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "웹어플리케이션디자인(캡스톤디자인)",
+      "code": "CDS0073",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "퍼블릭디자인",
+      "code": "CDS0078",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "커머셜포토",
+      "code": "FNA2104",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "가상콘텐츠디자인",
+      "code": "CDS0035",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "브랜드디자인",
+      "code": "CDS0038",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "마케팅커뮤니케이션디자인2",
+      "code": "CDS0052",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "사진편집디자인",
+      "code": "CDS0062",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "3D디자인",
+      "code": "CDS0070",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "인터랙션디자인(캡스톤디자인)",
+      "code": "CDS0074",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "패키지디자인",
+      "code": "VCD8035",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "디지털아트디자인워크숍1",
+      "code": "CDS0042",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "브랜드아이덴티티디자인1",
+      "code": "CDS0043",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "영상이미지디자인1",
+      "code": "CDS0044",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "서비스마케팅디자인1",
+      "code": "CDS0068",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "패키지디자인세미나1",
+      "code": "CDS0076",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "문제해결디자인1",
+      "code": "CDS0088",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "디지털아트디자인워크숍2",
+      "code": "CDS0048",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "브랜드아이덴티티디자인2",
+      "code": "CDS0049",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "영상이미지디자인2",
+      "code": "CDS0050",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "서비스마케팅디자인2",
+      "code": "CDS0069",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "패키지디자인세미나2",
+      "code": "CDS0077",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "문제해결디자인2",
+      "code": "CDS0089",
+      "credits": 3
+    }
+  ]
+}

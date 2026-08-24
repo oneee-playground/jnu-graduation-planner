@@ -1,0 +1,611 @@
+{
+  "id": "생물교육과",
+  "displayName": "생물교육과",
+  "defaultThresholds": {
+    "genReq": 8,
+    "genElec": 24,
+    "majorReq": 46,
+    "majorElec": 27,
+    "majorAdv": 21,
+    "genSelect": 24,
+    "total": 150,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 73,
+    "minorCredits": 38
+  },
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반생물1",
+      "code": "CLT0097",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "일반생물탐구실험1",
+      "code": "EBI1002",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "일반화학탐구실험1",
+      "code": "ECH1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육학개론",
+      "code": "EDU1009",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지구과학탐구실험1",
+      "code": "EES1002",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "일반물리탐구실험1",
+      "code": "EPH1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "일반생물2",
+      "code": "CLT0098",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "일반생물탐구실험2",
+      "code": "EBI1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "일반화학탐구실험2",
+      "code": "ECH1002",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육철학및교육사",
+      "code": "EDU2060",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지구과학탐구실험2",
+      "code": "EES1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "일반물리탐구실험2",
+      "code": "EPH1002",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "유전학",
+      "code": "BIO2020",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식물분류학실험",
+      "code": "BIO2024",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "해안생물탐사",
+      "code": "BIO2028",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "세포학",
+      "code": "BIO2031",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "세포학실험",
+      "code": "BIO2032",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "동물분류학",
+      "code": "BIO3013",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "동물분류학실험",
+      "code": "BIO3014",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식물분류학",
+      "code": "BIO3020",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유전학실험",
+      "code": "BIO3022",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "생물학탐구실습",
+      "code": "EBI5035",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "과학철학및과학교육",
+      "code": "EDU2055",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육사회",
+      "code": "EDU2058",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육심리",
+      "code": "EDU2062",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "특수교육학개론",
+      "code": "EDU9006",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식물형태학실험",
+      "code": "BIO2022",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "생물화학",
+      "code": "BIO2030",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식물형태학",
+      "code": "BIO3015",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "분자생물학",
+      "code": "BIO3067",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "진화생물학",
+      "code": "BIO8008",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "생물교육론",
+      "code": "EBI3001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "생물논리및논술교육",
+      "code": "EBI4009",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육행정및교육경영",
+      "code": "EDU2059",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육과정",
+      "code": "EDU2061",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "야외실습",
+      "code": "BIO2007",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "동물발생학",
+      "code": "BIO2023",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "동물발생학실험",
+      "code": "BIO2025",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "생물학탐구원리",
+      "code": "BIO3006",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식물발생학",
+      "code": "BIO3057",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식물발생학실험",
+      "code": "BIO3058",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "생물학사와생물교육",
+      "code": "EBI4002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "생물교재연구및지도법",
+      "code": "EBI4008",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육평가",
+      "code": "EDU2057",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육방법및교육공학",
+      "code": "EDU2063",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "유전공학",
+      "code": "GEN2003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "조류학",
+      "code": "BIO3007",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "조류학실험",
+      "code": "BIO3008",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생물학과인간",
+      "code": "BIO3011",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "곤충학",
+      "code": "BIO3027",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "동물생리학실험",
+      "code": "BIO3036",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식물생리학",
+      "code": "BIO3046",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "바이러스학",
+      "code": "BIO3048",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "동물생리학",
+      "code": "BIO3049",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "면역학",
+      "code": "BIO3053",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "곤충학실험",
+      "code": "BIO3060",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "척추동물해부학",
+      "code": "BIO4018",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "교직실무",
+      "code": "EDU3060",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "교육봉사활동",
+      "code": "EDU9005",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "학교폭력예방및학생의이해",
+      "code": "EDU9031",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "디지털교육",
+      "code": "EDU9058",
+      "credits": 1
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "미생물학실험",
+      "code": "BIO3001",
+      "credits": 1
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "생태학",
+      "code": "BIO3003",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "생태학실험",
+      "code": "BIO3004",
+      "credits": 1
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "환경생물학",
+      "code": "BIO4001",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "유전체학",
+      "code": "BIO4024",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "미생물학",
+      "code": "CHE3029",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "학교현장실습",
+      "code": "EDU9004",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "미생물생리학",
+      "code": "BIO3031",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생물통계학",
+      "code": "BIO3052",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "균류학",
+      "code": "BIO4004",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생명의다양성과변화",
+      "code": "BIO4007",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "과학학습평가",
+      "code": "EDU3072",
+      "credits": 3
+    }
+  ]
+}

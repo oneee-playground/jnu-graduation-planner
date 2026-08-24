@@ -1,0 +1,532 @@
+{
+  "id": "간호학과",
+  "displayName": "간호학과",
+  "defaultThresholds": {
+    "genReq": 5,
+    "genElec": 24,
+    "majorReq": 89,
+    "majorElec": 9,
+    "majorAdv": 0,
+    "genSelect": 3,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 98,
+    "minorCredits": 0
+  },
+  "noSecondMajor": true,
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "간호학개론",
+      "code": "NSS1007",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "융합사고와창의적문제해결",
+      "code": "NSS4132",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "일반생물2",
+      "code": "CLT0098",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "해부학",
+      "code": "MED1016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "간호정보학",
+      "code": "NSS2006",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "기본간호학실습1",
+      "code": "NSS2030",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "기본간호학1",
+      "code": "NSS2044",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "인간이해와의사소통",
+      "code": "NSS4103",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "병태생리학1",
+      "code": "NSS4128",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "병태생리학2",
+      "code": "NSS4129",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "헬스케어데이터분석",
+      "code": "NSS4134",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "미생물학",
+      "code": "PHM1021",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "공중보건",
+      "code": "NSS1002",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "보완대체요법",
+      "code": "NSS1006",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "아동건강간호학1",
+      "code": "NSS2026",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "기본간호학실습2",
+      "code": "NSS2032",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "건강사정",
+      "code": "NSS2038",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "건강사정실습",
+      "code": "NSS2039",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "약리학",
+      "code": "NSS2048",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "정신건강간호학1",
+      "code": "NSS3031",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "성인건강간호학1",
+      "code": "NSS4116",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "기본간호학2",
+      "code": "NSS4125",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "글로컬시티즌십",
+      "code": "NSS4133",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "전필",
+      "title": "여성건강간호학실습",
+      "code": "NSS3059",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "전필",
+      "title": "정신건강간호학실습",
+      "code": "NSS4119",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "간호와영양",
+      "code": "NSS2041",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "임상입문실습",
+      "code": "NSS2043",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "노인간호학",
+      "code": "NSS3002",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "여성건강간호학1",
+      "code": "NSS3008",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "성인건강간호학2",
+      "code": "NSS3026",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "정신건강간호학2",
+      "code": "NSS3030",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "노인간호학실습",
+      "code": "NSS4069",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "성인건강간호학실습1",
+      "code": "NSS4093",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "성인건강간호학실습2",
+      "code": "NSS4094",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "보건교육론",
+      "code": "EDU4045",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "지역사회건강간호학1",
+      "code": "NSS3037",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "여성건강간호학2",
+      "code": "NSS3060",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "간호관리학1",
+      "code": "NSS4079",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "성인건강간호학실습3",
+      "code": "NSS4095",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "통합시뮬레이션실습1",
+      "code": "NSS4114",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "성인건강간호학3",
+      "code": "NSS4117",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "간호와AI",
+      "code": "NSS4126",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "근거기반간호연구",
+      "code": "NSS4130",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "지역사회건강간호학2",
+      "code": "NSS3043",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "아동건강간호학실습",
+      "code": "NSS3044",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "성인건강간호학4",
+      "code": "NSS4059",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "간호관리학실습",
+      "code": "NSS4073",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "지역사회건강간호학실습",
+      "code": "NSS4076",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "성인건강간호학실습4",
+      "code": "NSS4096",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "간호관리학2",
+      "code": "NSS4099",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "아동건강간호학2",
+      "code": "NSS4110",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "문화와간호",
+      "code": "NSS4120",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "위기가족간호상담",
+      "code": "NSS4121",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "보건의료법과생명윤리",
+      "code": "NSS4104",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "중환자및응급간호학",
+      "code": "NSS4106",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "중환자및응급간호학실습",
+      "code": "NSS4107",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지역사회정신건강간호실습",
+      "code": "NSS4108",
+      "credits": 1
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "보건정책과간호리더십",
+      "code": "NSS4109",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "통합시뮬레이션실습2",
+      "code": "NSS4115",
+      "credits": 1
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "커뮤니케이션의적용",
+      "code": "NSS4122",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "보건프로그램개발및평가",
+      "code": "NSS4123",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "근거기반간호실습",
+      "code": "NSS4127",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "공감간호디자인",
+      "code": "NSS4131",
+      "credits": 2
+    }
+  ]
+}

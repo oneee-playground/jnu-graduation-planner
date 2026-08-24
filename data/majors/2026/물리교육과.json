@@ -1,0 +1,611 @@
+{
+  "id": "물리교육과",
+  "displayName": "물리교육과",
+  "defaultThresholds": {
+    "genReq": 6,
+    "genElec": 26,
+    "majorReq": 46,
+    "majorElec": 27,
+    "majorAdv": 21,
+    "genSelect": 24,
+    "total": 150,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 73,
+    "minorCredits": 38
+  },
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반물리1",
+      "code": "CLT0095",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "일반생물탐구실험1",
+      "code": "EBI1002",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "일반화학탐구실험1",
+      "code": "ECH1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육학개론",
+      "code": "EDU1009",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지구과학탐구실험1",
+      "code": "EES1002",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "일반물리탐구실험1",
+      "code": "EPH1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "일반물리연습1",
+      "code": "EPH1003",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "물리수학1",
+      "code": "PHY2002",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "일반물리2",
+      "code": "CLT0096",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "일반생물탐구실험2",
+      "code": "EBI1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "일반화학탐구실험2",
+      "code": "ECH1002",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육철학및교육사",
+      "code": "EDU2060",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지구과학탐구실험2",
+      "code": "EES1001",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "일반물리탐구실험2",
+      "code": "EPH1002",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "일반물리연습2",
+      "code": "EPH1004",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "물리수학2",
+      "code": "PHY2007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "과학철학및과학교육",
+      "code": "EDU2055",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육사회",
+      "code": "EDU2058",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육심리",
+      "code": "EDU2062",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "물리교육실험1",
+      "code": "EPH2007",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "역학교육1",
+      "code": "EPH2008",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "역학교육연습",
+      "code": "EPH2013",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "물리학기초",
+      "code": "EPH8019",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기초전자회로실험",
+      "code": "EPH8020",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "물리수학연습",
+      "code": "PHY2017",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "전산물리학및실습",
+      "code": "PHY2018",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육행정및교육경영",
+      "code": "EDU2059",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육과정",
+      "code": "EDU2061",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "디지털교육",
+      "code": "EDU9058",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "현대물리교육1",
+      "code": "EPH2003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "역학교육2",
+      "code": "EPH2005",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "물리교육실험2",
+      "code": "EPH2009",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "전자기학교육1",
+      "code": "EPH2011",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "역학교육연습2",
+      "code": "EPH2014",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "물리교육론",
+      "code": "EPH3001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전자기교육연습",
+      "code": "EPH3013",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "물리교육과멀티미디어",
+      "code": "EPH3014",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "",
+      "title": "교육봉사활동",
+      "code": "EDU9005",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육평가",
+      "code": "EDU2057",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육방법및교육공학",
+      "code": "EDU2063",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "물리학습평가",
+      "code": "EDU3064",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "학교현장실습",
+      "code": "EDU9004",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "현대물리교육2",
+      "code": "EPH2006",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "물리교재연구및지도법",
+      "code": "EPH3003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "전자기학교육2",
+      "code": "EPH3004",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "물리교육실험3",
+      "code": "EPH3007",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "열.통계물리교육1",
+      "code": "EPH3008",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "열.통계물리교육연습",
+      "code": "EPH3012",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전자기교육연습2",
+      "code": "EPH3025",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "물리교육과정과수업실습",
+      "code": "EDU3063",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "학교폭력예방및학생의이해",
+      "code": "EDU9031",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "물리교육실험4",
+      "code": "EPH3010",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "열.통계물리교육2",
+      "code": "EPH3011",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "실험데이터분석",
+      "code": "EPH3015",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "양자물리교육연습",
+      "code": "EPH3019",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "양자물리교육1",
+      "code": "EPH3020",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "파동광학교육연습",
+      "code": "EPH3024",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "물리논리및논술교육",
+      "code": "EPH3026",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "파동과광학교육",
+      "code": "EPH4008",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전자물리학",
+      "code": "PHY3016",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "교직실무",
+      "code": "EDU3060",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "물리교육실험5",
+      "code": "EPH4006",
+      "credits": 1
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "양자물리교육2",
+      "code": "EPH4011",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "핵및입자물리교육",
+      "code": "EPH4012",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "물리영재교육1",
+      "code": "EPH4013",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "물리학습자료개발과수업실행",
+      "code": "EPH8018",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전자물리학응용",
+      "code": "PHY4003",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "응집물질물리학",
+      "code": "PHY4005",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "특수교육학개론",
+      "code": "EDU9006",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "물리탐구학습론",
+      "code": "EPH4003",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "물리교육세미나",
+      "code": "EPH4005",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "물리교육실험6",
+      "code": "EPH4007",
+      "credits": 1
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "상대론교육",
+      "code": "EPH8021",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "응집물질물리학특론",
+      "code": "PHY4006",
+      "credits": 3
+    }
+  ]
+}

@@ -1,0 +1,1285 @@
+{
+  "id": "국악학과",
+  "displayName": "국악학과",
+  "defaultThresholds": {
+    "genReq": 6,
+    "genElec": 24,
+    "majorReq": 68,
+    "majorElec": 10,
+    "majorAdv": 0,
+    "genSelect": 22,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 78,
+    "minorCredits": 0
+  },
+  "noSecondMajor": true,
+  "tracks": [
+    {
+      "name": "국악기악",
+      "thresholds": {
+        "genReq": 6,
+        "genElec": 24,
+        "majorReq": 68,
+        "majorElec": 10,
+        "majorAdv": 0,
+        "genSelect": 22,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 78,
+        "minorCredits": 0
+      }
+    },
+    {
+      "name": "국악성악",
+      "thresholds": {
+        "genReq": 6,
+        "genElec": 24,
+        "majorReq": 68,
+        "majorElec": 10,
+        "majorAdv": 0,
+        "genSelect": 22,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 78,
+        "minorCredits": 0
+      }
+    },
+    {
+      "name": "국악작곡이론",
+      "thresholds": {
+        "genReq": 6,
+        "genElec": 24,
+        "majorReq": 68,
+        "majorElec": 10,
+        "majorAdv": 0,
+        "genSelect": 22,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 78,
+        "minorCredits": 0
+      }
+    }
+  ],
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생활영어1",
+      "code": "CLT0666",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "음악교재연구및지도법",
+      "code": "EMS3024",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "음악논리및논술교육",
+      "code": "EMS4029",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악기악전공실기1",
+      "code": "KTM1059",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악관현악1",
+      "code": "KTM1065",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실내악1(정악)",
+      "code": "KTM1075",
+      "credits": 1,
+      "note": "국악기악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "제2실기1",
+      "code": "KTM1077",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "시창청음1",
+      "code": "KTM1083",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "장구반주법1",
+      "code": "KTM1085",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악감상및비평1",
+      "code": "KTM1088",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "양악사및이론1",
+      "code": "KTM1093",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악개론1",
+      "code": "KTM2042",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악기악전공실기2",
+      "code": "KTM1060",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악관현악2",
+      "code": "KTM1066",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "실내악2(가곡)",
+      "code": "KTM1076",
+      "credits": 1,
+      "note": "국악기악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "제2실기2",
+      "code": "KTM1078",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "시창청음2",
+      "code": "KTM1084",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "장구반주법2",
+      "code": "KTM1086",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악감상및비평2",
+      "code": "KTM1089",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "양악사및이론2",
+      "code": "KTM1094",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악개론2",
+      "code": "KTM2043",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "음악교육론",
+      "code": "EMS2022",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악기악전공실기3",
+      "code": "KTM2070",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악관현악3",
+      "code": "KTM2076",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실내악3(민요)",
+      "code": "KTM2086",
+      "credits": 1,
+      "note": "국악기악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "제2실기3",
+      "code": "KTM2088",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "장구반주법3",
+      "code": "KTM2096",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악감상및비평3",
+      "code": "KTM2098",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "민속음악론1",
+      "code": "KTM2100",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "아악연구1",
+      "code": "KTM3042",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악사1",
+      "code": "KTM3068",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "채보1",
+      "code": "KTM3106",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악교육론",
+      "code": "KTM4061",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "작곡기초이론1",
+      "code": "KTM4135",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악기악전공실기4",
+      "code": "KTM2071",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악관현악4",
+      "code": "KTM2077",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "실내악4(산조)",
+      "code": "KTM2087",
+      "credits": 1,
+      "note": "국악기악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "제2실기4",
+      "code": "KTM2089",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "장구반주법4",
+      "code": "KTM2097",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악감상및비평4",
+      "code": "KTM2099",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "민속음악론2",
+      "code": "KTM2101",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "아악연구2",
+      "code": "KTM3043",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악사2",
+      "code": "KTM3069",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악교수학습프로그램개발",
+      "code": "KTM3070",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "채보2",
+      "code": "KTM3107",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "작곡기초이론2",
+      "code": "KTM4136",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노반주법1",
+      "code": "KTM1079",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악교육교재･교구개발및활용",
+      "code": "KTM3071",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악기악전공실기5",
+      "code": "KTM3080",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악관현악5",
+      "code": "KTM3086",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실내악5(시나위)",
+      "code": "KTM3096",
+      "credits": 1,
+      "note": "국악기악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "기악및성악실습1(민요)",
+      "code": "KTM3108",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악시창1",
+      "code": "KTM3117",
+      "credits": 1,
+      "note": "국악기악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악분석1",
+      "code": "KTM4003",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악과컴퓨터",
+      "code": "KTM4127",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "판소리연구",
+      "code": "KTM4128",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노반주법2",
+      "code": "KTM1080",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악기악전공실기6",
+      "code": "KTM3081",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악관현악6",
+      "code": "KTM3087",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "실내악6(시나위)",
+      "code": "KTM3097",
+      "credits": 1,
+      "note": "국악기악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기악및성악실습2(민요)",
+      "code": "KTM3109",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기획·제작및시연",
+      "code": "KTM3112",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악시창2",
+      "code": "KTM3118",
+      "credits": 1,
+      "note": "국악기악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악분석2",
+      "code": "KTM4012",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "아시아의음악",
+      "code": "KTM4126",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산조연구",
+      "code": "KTM4129",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노반주법3",
+      "code": "KTM2090",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악기악전공실기7",
+      "code": "KTM4086",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악관현악7",
+      "code": "KTM4092",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실내악7(창작)",
+      "code": "KTM4102",
+      "credits": 1,
+      "note": "국악기악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독보실습1",
+      "code": "KTM4110",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "기악및성악실습3(단소)",
+      "code": "KTM4112",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "문화현장실습",
+      "code": "KTM4125",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "음악미학및철학",
+      "code": "KTM4130",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화성학1",
+      "code": "KTM4131",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노반주법4",
+      "code": "KTM2091",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "지휘법",
+      "code": "KTM4046",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악기악전공실기8",
+      "code": "KTM4087",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악관현악8",
+      "code": "KTM4093",
+      "credits": 2,
+      "note": "국악기악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "실내악8(창작)",
+      "code": "KTM4103",
+      "credits": 1,
+      "note": "국악기악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독보실습2",
+      "code": "KTM4111",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기악및성악실습4(단소)",
+      "code": "KTM4113",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "화성학2",
+      "code": "KTM4132",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "음악학연구",
+      "code": "MSC4070",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악성악전공실기1",
+      "code": "KTM1061",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악합창1",
+      "code": "KTM1067",
+      "credits": 1,
+      "note": "국악성악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "창극연구1",
+      "code": "KTM1069",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악성악전공실기2",
+      "code": "KTM1062",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악합창2",
+      "code": "KTM1068",
+      "credits": 1,
+      "note": "국악성악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "창극연구2",
+      "code": "KTM1070",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악성악전공실기3",
+      "code": "KTM2072",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악합창3",
+      "code": "KTM2078",
+      "credits": 1,
+      "note": "국악성악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "창극연구3",
+      "code": "KTM2080",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악성악전공실기4",
+      "code": "KTM2073",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악합창4",
+      "code": "KTM2079",
+      "credits": 1,
+      "note": "국악성악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "창극연구4",
+      "code": "KTM2081",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악성악전공실기5",
+      "code": "KTM3082",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악합창및세미나5",
+      "code": "KTM3088",
+      "credits": 1,
+      "note": "국악성악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "창극연구5",
+      "code": "KTM3090",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초견실습1",
+      "code": "KTM3119",
+      "credits": 1,
+      "note": "국악성악, 국악작곡이론"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악성악전공실기6",
+      "code": "KTM3083",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악합창및세미나6",
+      "code": "KTM3089",
+      "credits": 1,
+      "note": "국악성악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "창극연구6",
+      "code": "KTM3091",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초견실습2",
+      "code": "KTM3120",
+      "credits": 1,
+      "note": "국악성악, 국악작곡이론"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악성악전공실기7",
+      "code": "KTM4088",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악합창및세미나7",
+      "code": "KTM4094",
+      "credits": 1,
+      "note": "국악성악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "창극연구7",
+      "code": "KTM4096",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악성악전공실기8",
+      "code": "KTM4089",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악합창및세미나8",
+      "code": "KTM4095",
+      "credits": 1,
+      "note": "국악성악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "창극연구8",
+      "code": "KTM4097",
+      "credits": 2,
+      "note": "국악성악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악작곡이론전공실기1",
+      "code": "KTM1063",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악작곡이론세미나1",
+      "code": "KTM1091",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악작곡이론전공실기2",
+      "code": "KTM1064",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악작곡이론세미나2",
+      "code": "KTM1092",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악작곡이론전공실기3",
+      "code": "KTM2074",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악작곡이론세미나3",
+      "code": "KTM2106",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악작곡이론전공실기4",
+      "code": "KTM2075",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악작곡이론세미나4",
+      "code": "KTM2107",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악작곡이론전공실기5",
+      "code": "KTM3084",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악작곡이론세미나5",
+      "code": "KTM3113",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "음악문헌연구1",
+      "code": "KTM3115",
+      "credits": 1,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "부전공실기1",
+      "code": "KTM4122",
+      "credits": 1,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악작곡이론전공실기6",
+      "code": "KTM3085",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악작곡이론세미나6",
+      "code": "KTM3114",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "음악문헌연구2",
+      "code": "KTM3116",
+      "credits": 1,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "부전공실기2",
+      "code": "KTM4121",
+      "credits": 1,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악작곡이론전공실기7",
+      "code": "KTM4090",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국악작곡이론세미나7",
+      "code": "KTM4117",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "음악문헌연구3",
+      "code": "KTM4119",
+      "credits": 1,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "부전공실기3",
+      "code": "KTM4123",
+      "credits": 1,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악작곡이론전공실기8",
+      "code": "KTM4091",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국악작곡이론세미나8",
+      "code": "KTM4118",
+      "credits": 2,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "음악문헌연구4",
+      "code": "KTM4120",
+      "credits": 1,
+      "note": "국악작곡이론"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "부전공실기4",
+      "code": "KTM4124",
+      "credits": 1,
+      "note": "국악작곡이론"
+    }
+  ]
+}

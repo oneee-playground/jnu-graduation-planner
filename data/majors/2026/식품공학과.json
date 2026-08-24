@@ -1,0 +1,419 @@
+{
+  "id": "식품공학과",
+  "displayName": "식품공학과",
+  "defaultThresholds": {
+    "genReq": 17,
+    "genElec": 17,
+    "majorReq": 16,
+    "majorElec": 32,
+    "majorAdv": 21,
+    "genSelect": 27,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 48,
+    "minorCredits": 24
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "농업교육론",
+      "code": "EDU0096",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "농업교재연구및지도법",
+      "code": "EDU0097",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "농업논리및논술교육",
+      "code": "EDU9012",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식품공학전공현장실습1",
+      "code": "FST9034",
+      "credits": 2
+    },
+    {
+      "year": 0,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품공학전공현장실습2",
+      "code": "FST9035",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반화학1",
+      "code": "CLT0084",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반생물1",
+      "code": "CLT0097",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "생활영어1",
+      "code": "CLT0666",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "일반미생물학",
+      "code": "BIO2017",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "일반화학2",
+      "code": "CLT0085",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "일반생물2",
+      "code": "CLT0098",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식품과학개론",
+      "code": "FST6001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "유기화학1",
+      "code": "FST2010",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "식품분석학및실험1",
+      "code": "FST9039",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기본식품생화학",
+      "code": "FST9049",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식품공학직무이해와직업탐색",
+      "code": "FST9058",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "AI식품공학",
+      "code": "FST9067",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "식품미생물학및실험",
+      "code": "BIO7001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "유기화학2",
+      "code": "FST2011",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식품분석학및실험2",
+      "code": "FST2014",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "식품발효공학",
+      "code": "FST9046",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "그린바이오신소재학",
+      "code": "FST9059",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "AI식품통계학",
+      "code": "FST9066",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식품안전성학",
+      "code": "FST8005",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식품효소공학",
+      "code": "FST9028",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식품소재이용학",
+      "code": "FST9036",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식품가공및공학실험",
+      "code": "FST9048",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "응용식품가공학",
+      "code": "FST9064",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "스마트응용식품공정",
+      "code": "FST9068",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식품화학",
+      "code": "FDN2001",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식품품질관리학",
+      "code": "FST3002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "영양화학",
+      "code": "FST3003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식품생물공학",
+      "code": "FST4005",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식품포장학",
+      "code": "FST4008",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "응용식품생화학",
+      "code": "FST9050",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식품바이오창업및실습",
+      "code": "FST9056",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품물성학",
+      "code": "FST9065",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식품관능검사학",
+      "code": "FST4018",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "산업미생물학",
+      "code": "FST9045",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "응용생물공학",
+      "code": "FST9047",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식품독성학",
+      "code": "FST9054",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식품공학전공현장실습3",
+      "code": "FST9060",
+      "credits": 5
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식품공학캡스톤디자인실습1",
+      "code": "FST9062",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식품데이터융합인공지능실습",
+      "code": "FST9069",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "유지식품학",
+      "code": "FST4003",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품기기분석학",
+      "code": "FST9038",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품위생법규",
+      "code": "FST9055",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품공학전공현장실습4",
+      "code": "FST9061",
+      "credits": 5
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식품공학캡스톤디자인실습2",
+      "code": "FST9063",
+      "credits": 3
+    }
+  ]
+}

@@ -47,6 +47,12 @@ export interface MajorSelection {
 /** Base path for fetched data, relative to the page. */
 const DATA_BASE = 'data';
 
+/** Catalog year (matches data/majors/<year>/ on disk). */
+const MAJORS_YEAR = '2026';
+
+/** Base path for the year-scoped major catalogs (index + per-major JSON). */
+const MAJORS_BASE = `${DATA_BASE}/majors/${MAJORS_YEAR}`;
+
 const genEduCache = new Map<number, GenEduVersionData>();
 let microDegreeCache: MicroDegree[] | undefined;
 const catalogCache = new Map<string, MajorCatalog>();
@@ -122,12 +128,27 @@ export async function loadMicroDegree(): Promise<MicroDegree[]> {
   return microDegreeCache;
 }
 
-/** Fetches the catalog index (list of selectable majors). */
+/** Fetches the 주전공 catalog index (list of selectable primary majors). */
 export async function loadCatalogIndex(): Promise<CatalogIndexEntry[]> {
-  const res = await fetch(`${DATA_BASE}/majors/index.json`);
+  const res = await fetch(`${MAJORS_BASE}/index.json`);
   if (!res.ok)
     throw new Error(`전공 목록을 불러오지 못했습니다 (${res.status})`);
   return (await res.json()) as CatalogIndexEntry[];
+}
+
+/**
+ * Fetches the 연계전공 index (부/복수/연계 행 전용). Each entry's `file` is
+ * rewritten to include the `연계전공/` subdir so {@link loadCatalog} can fetch
+ * it through the same `data/majors/<file>` path as a 주전공 catalog.
+ */
+export async function loadLinkedCatalogIndex(): Promise<CatalogIndexEntry[]> {
+  const res = await fetch(
+    `${MAJORS_BASE}/${encodeURIComponent('연계전공')}/index.json`,
+  );
+  if (!res.ok)
+    throw new Error(`연계전공 목록을 불러오지 못했습니다 (${res.status})`);
+  const entries = (await res.json()) as CatalogIndexEntry[];
+  return entries.map((e) => ({ ...e, file: `연계전공/${e.file}` }));
 }
 
 /** Fetches + caches a single catalog by index entry. */
@@ -136,7 +157,13 @@ export async function loadCatalog(
 ): Promise<MajorCatalog> {
   const cached = catalogCache.get(entry.id);
   if (cached) return cached;
-  const res = await fetch(`${DATA_BASE}/majors/${entry.file}`);
+  // entry.file may include a subdir (e.g. "연계전공/세무학.json"); encode each
+  // path segment so Korean names and any spaces survive the fetch URL.
+  const path = entry.file
+    .split('/')
+    .map((seg) => encodeURIComponent(seg))
+    .join('/');
+  const res = await fetch(`${MAJORS_BASE}/${path}`);
   if (!res.ok) {
     throw new Error(`전공(${entry.displayName}) 데이터를 불러오지 못했습니다`);
   }
@@ -198,6 +225,7 @@ declare global {
   interface Window {
     JnuPlanner: {
       loadCatalogIndex: typeof loadCatalogIndex;
+      loadLinkedCatalogIndex: typeof loadLinkedCatalogIndex;
       loadCatalog: typeof loadCatalog;
       buildConfig: typeof buildConfig;
       generateAndDownload: typeof generateAndDownload;
@@ -207,6 +235,7 @@ declare global {
 
 window.JnuPlanner = {
   loadCatalogIndex,
+  loadLinkedCatalogIndex,
   loadCatalog,
   buildConfig,
   generateAndDownload,

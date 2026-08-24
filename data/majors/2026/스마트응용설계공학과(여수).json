@@ -1,0 +1,427 @@
+{
+  "id": "스마트응용설계공학과(여수)",
+  "displayName": "스마트응용설계공학과(여수)",
+  "defaultThresholds": {
+    "genReq": 3,
+    "genElec": 9,
+    "majorReq": 12,
+    "majorElec": 78,
+    "majorAdv": 0,
+    "genSelect": 18,
+    "total": 120,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 90,
+    "minorCredits": 0
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "캡스톤디자인",
+      "code": "SAD0026",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "",
+      "title": "플랜트CAD1",
+      "code": "SAD0005",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "",
+      "title": "어드벤처디자인",
+      "code": "SAD0006",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "",
+      "title": "플랜트CAD2",
+      "code": "SAD0011",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "",
+      "title": "CAM",
+      "code": "SAD0012",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "수학1",
+      "code": "CLT0082",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반물리1",
+      "code": "CLT0095",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "정역학",
+      "code": "SAD0001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기계공작법",
+      "code": "SAD0002",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "C프로그래밍",
+      "code": "SAD0003",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "2DCAD",
+      "code": "SAD0004",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "R&D프로젝트수행기초",
+      "code": "SAD0027",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "직무이해와경력개발1",
+      "code": "SCP3017",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "열역학",
+      "code": "SAD0007",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "재료역학",
+      "code": "SAD0008",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "기구학",
+      "code": "SAD0009",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "도면이해및실무",
+      "code": "SAD0010",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "R&D프로젝트수행1",
+      "code": "SAD0028",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "직무이해와경력개발2",
+      "code": "SCP3015",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "공업수학",
+      "code": "SEC1001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전기기기",
+      "code": "SEC2009",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "산업체직무훈련1",
+      "code": "MIC3016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "유체역학",
+      "code": "SAD0014",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "플랜트계측공학",
+      "code": "SAD0015",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "빅데이터이해",
+      "code": "SAD0031",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전기기기진단",
+      "code": "SEC2002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "플랜트설계공학",
+      "code": "SEC2005",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "PLC제어기초",
+      "code": "SIT0014",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "취업영어",
+      "code": "CLT0727",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "동역학",
+      "code": "SAD0013",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "플랜트요소설계",
+      "code": "SAD0016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "유한요소해석",
+      "code": "SAD0017",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수치해석",
+      "code": "SAD0018",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "R&D프로젝트수행2",
+      "code": "SAD0029",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "플랜트유체기계",
+      "code": "SAD0032",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "센서기초공학",
+      "code": "SAD0036",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "",
+      "title": "플랜트용접공학",
+      "code": "SAD0022",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "기계재료",
+      "code": "SAD0019",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "플랜트열시스템",
+      "code": "SAD0020",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "자동제어",
+      "code": "SAD0021",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "R&D프로젝트수행3",
+      "code": "SAD0030",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "동적시스템설계",
+      "code": "SAD0033",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유체시스템해석설계",
+      "code": "SAD0034",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산업체직무훈련2",
+      "code": "MIC3017",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "플랜트진동",
+      "code": "SAD0023",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공기조화및냉동",
+      "code": "SAD0024",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "에너지시스템공학",
+      "code": "SAD0025",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "내연기관",
+      "code": "SAD0035",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "로봇공학",
+      "code": "SEC2008",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공장에너지관리",
+      "code": "SIT0023",
+      "credits": 3
+    }
+  ]
+}

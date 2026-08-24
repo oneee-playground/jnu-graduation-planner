@@ -1,0 +1,722 @@
+{
+  "id": "독일언어문학과",
+  "displayName": "독일언어문학과",
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 30,
+    "majorReq": 0,
+    "majorElec": 39,
+    "majorAdv": 21,
+    "genSelect": 40,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 21
+  },
+  "tracks": [
+    {
+      "name": "독어교수법 (데이터 없음)"
+    },
+    {
+      "name": "독어독문학",
+      "thresholds": {
+        "genReq": 0,
+        "genElec": 30,
+        "majorReq": 0,
+        "majorElec": 39,
+        "majorAdv": 21,
+        "genSelect": 40,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 39,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "독일지역학",
+      "thresholds": {
+        "genReq": 0,
+        "genElec": 30,
+        "majorReq": 0,
+        "majorElec": 39,
+        "majorAdv": 21,
+        "genSelect": 40,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 39,
+        "minorCredits": 21
+      }
+    }
+  ],
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일어권문화",
+      "code": "GLL1004",
+      "credits": 3,
+      "note": "독어독문학, 독일지역학"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기초독일어연습",
+      "code": "GLL2031",
+      "credits": 3,
+      "note": "독어독문학, 독일지역학"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "전공독일어1",
+      "code": "GLL2050",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기초독일어회화",
+      "code": "GLL4058",
+      "credits": 3,
+      "note": "독어독문학, 독일지역학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일문학사",
+      "code": "GLL1006",
+      "credits": 3,
+      "note": "독어독문학, 독일지역학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전공독일어2",
+      "code": "GLL2052",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "생활독일어연습",
+      "code": "GLL4023",
+      "credits": 3,
+      "note": "독어독문학, 독일지역학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "생활독일어회화",
+      "code": "GLL4059",
+      "credits": 3,
+      "note": "독어독문학, 독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일서정시와음악",
+      "code": "GLL2003",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일어문장이해",
+      "code": "GLL2033",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일동화의이해",
+      "code": "GLL2039",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유럽문화의이해",
+      "code": "GLL2040",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일어회화",
+      "code": "GLL2045",
+      "credits": 3,
+      "note": "독어독문학, 독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일청소년문학",
+      "code": "GLL3028",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "노래로배우는독일어",
+      "code": "GLL4049",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영상으로보는독일사회",
+      "code": "GLL4052",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일어문장연습",
+      "code": "GLL2035",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생활독일어회화작문",
+      "code": "GLL2038",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "미술로읽는독일문화",
+      "code": "GLL2042",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일낭만주의",
+      "code": "GLL3008",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일소설의이해",
+      "code": "GLL3016",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "소설로보는독일사회",
+      "code": "GLL3036",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일공연예술",
+      "code": "GLL4051",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현대독일문학",
+      "code": "GLL4057",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "문학과에로스",
+      "code": "GLL4065",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일문학번역연습1",
+      "code": "GLL4078",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일문학번역연습2",
+      "code": "GLL2026",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일고전주의",
+      "code": "GLL3052",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일미디어문화",
+      "code": "GLL4050",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일기행문학",
+      "code": "GLL4054",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일희곡의이해",
+      "code": "GLL4055",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일지성사의이해",
+      "code": "GLL4066",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일여성문학",
+      "code": "GLL3011",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "소설로배우는독일어",
+      "code": "GLL3029",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "문학과영상예술",
+      "code": "GLL3034",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "신화와독일문학",
+      "code": "GLL4053",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일시의이해",
+      "code": "GLL4056",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일명작의고향",
+      "code": "GLL2016",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "최근독일문학1",
+      "code": "GLL4064",
+      "credits": 3,
+      "note": "독어독문학"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "독일어교육론",
+      "code": "EDU0105",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "독일어교재연구및지도법",
+      "code": "EDU0106",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "독일어논리및논술교육",
+      "code": "EDU0258",
+      "credits": 2,
+      "note": "독일지역학"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "독일어문법",
+      "code": "GLL1005",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "중급독문법",
+      "code": "GLL4060",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일어강독",
+      "code": "GLL2047",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일어학개론",
+      "code": "GLL2048",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일경제이해",
+      "code": "GLL4063",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일정치와사회",
+      "code": "GLL4067",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일명시감상",
+      "code": "GLL2018",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일어작문",
+      "code": "GLL2046",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일어독해",
+      "code": "GLL3056",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일지역사정",
+      "code": "GLL4035",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일생활의이해",
+      "code": "GLL4036",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일과EU의통상제도",
+      "code": "GLL4044",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일국제관계",
+      "code": "GLL4068",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일시장마케팅",
+      "code": "GLL3059",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일어문화권의이해",
+      "code": "GLL4009",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일산업및시장조사",
+      "code": "GLL4045",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일통상실무",
+      "code": "GLL4047",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중급독일어회화",
+      "code": "GLL4069",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중급독일어연습",
+      "code": "GLL4070",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일기업문화",
+      "code": "GLL4043",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일경영실무",
+      "code": "GLL4046",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "비즈니스독일어",
+      "code": "GLL4062",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "상급독일어회화",
+      "code": "GLL4075",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "상급독일어연습",
+      "code": "GLL4076",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일어번역실습",
+      "code": "GLL4077",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일어권문학개론",
+      "code": "GLL2049",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "이문화간의사소통이해",
+      "code": "GLL3051",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "고급독일어회화",
+      "code": "GLL4071",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "고급독일어연습",
+      "code": "GLL4072",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "이문화간의사소통훈련",
+      "code": "GLL3054",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "취업독일어회화",
+      "code": "GLL4073",
+      "credits": 3,
+      "note": "독일지역학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "취업독일어연습",
+      "code": "GLL4074",
+      "credits": 3,
+      "note": "독일지역학"
+    }
+  ]
+}

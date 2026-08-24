@@ -1,0 +1,267 @@
+{
+  "id": "국제개발협력학융합전공",
+  "displayName": "국제개발협력학융합전공",
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 30,
+    "majorReq": 6,
+    "majorElec": 33,
+    "majorAdv": 21,
+    "genSelect": 40,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 0
+  },
+  "courses": [
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "바이오시스템전자회로및실습",
+      "code": "AGE4076",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "아프리카ODA",
+      "code": "IDC0003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "인공지능(AI)과행정",
+      "code": "PBA9021",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국제개발협력의이해",
+      "code": "POS4029",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "여행지리교육",
+      "code": "EGG5053",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생애주기영양학",
+      "code": "FDN3001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인간행동과사회환경",
+      "code": "HMM3032",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "디자인사고와ODA",
+      "code": "IDC0001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "평화재건과난민국제구호",
+      "code": "IDC0004",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국제기구및NGO",
+      "code": "POS2016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "북한정치",
+      "code": "POS2021",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "디아스포라의정치경제",
+      "code": "POS2027",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식물생리학",
+      "code": "BIO3046",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털농업공학",
+      "code": "BSE0012",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "인공지능기계학습",
+      "code": "ECE8016",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "북한SOC와농수산ODA",
+      "code": "IDC0005",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "데이터베이스론",
+      "code": "LIS3004",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "국제지역분쟁론",
+      "code": "POS3016",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "남북한관계론",
+      "code": "POS4002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "해외지역개발론",
+      "code": "RDV3006",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "머신러닝",
+      "code": "ROB0001",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "인공지능시스템",
+      "code": "SAI0028",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인공지능개론",
+      "code": "BSE0013",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "국제정치경제학",
+      "code": "ECN4006",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "서양현대사",
+      "code": "EHI5049",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "글로컬평화공동체실습",
+      "code": "IDC0002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "BigData와히말라야",
+      "code": "IDC0006",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "빅데이터와프랑스문화",
+      "code": "FLL4063",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유기농산물인증론및실습",
+      "code": "GEN4021",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "Smart병원과국제협력",
+      "code": "IDC0007",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "사회문제와R데이터분석",
+      "code": "LIS4051",
+      "credits": 3
+    }
+  ]
+}

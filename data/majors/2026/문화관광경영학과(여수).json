@@ -1,0 +1,331 @@
+{
+  "id": "문화관광경영학과(여수)",
+  "displayName": "문화관광경영학과(여수)",
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 30,
+    "majorReq": 0,
+    "majorElec": 39,
+    "majorAdv": 21,
+    "genSelect": 40,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 21
+  },
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "문화관광콘텐츠이해",
+      "code": "CTM0002",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "관광영어",
+      "code": "CTM0042",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "관광학개론",
+      "code": "TOU1001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관광법규",
+      "code": "CTM0003",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "관광자원론",
+      "code": "CTM0004",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "스토리텔링과문화관광",
+      "code": "CTM0030",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "MICE산업론",
+      "code": "CTM0051",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관광지리학",
+      "code": "CTM0006",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "관광교통론",
+      "code": "CTM0032",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "문화예술과관광",
+      "code": "CTM0033",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관광경영학의이론과사례",
+      "code": "CTM0044",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "관광정책론",
+      "code": "CTM0049",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "문화관광해설론",
+      "code": "CTM0052",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "동아시아차문화이해",
+      "code": "CTM0053",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "동아시아언어학이해",
+      "code": "CTM0055",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "도시관광론",
+      "code": "CTM0007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "관광마케팅",
+      "code": "CTM0008",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "관광전략경영론",
+      "code": "CTM0021",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지역사회와축제경영",
+      "code": "CTM0034",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "동아시아문화의이해",
+      "code": "CTM0054",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "3D프린팅관광굿즈제작소",
+      "code": "CTM0056",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "여가론",
+      "code": "CTM0013",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "관광시장조사론",
+      "code": "CTM0015",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "관광캡스톤디자인",
+      "code": "CTM0016",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "관광경제론",
+      "code": "CTM0039",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "이벤트컨벤션마케팅",
+      "code": "CTM0018",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "관광데이터분석",
+      "code": "CTM0029",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "관광회계와재무관리",
+      "code": "CTM0043",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "관광자행동론",
+      "code": "CTM0046",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 0,
+      "reqCategory": "",
+      "title": "현장실습1",
+      "code": "CTM0027",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 0,
+      "reqCategory": "",
+      "title": "현장실습2",
+      "code": "CTM0028",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관광창업론",
+      "code": "CTM0012",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "컨벤션기획실무론",
+      "code": "CTM0017",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "문화관광서비스경영",
+      "code": "CTM0038",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "관광개발론",
+      "code": "CTM0040",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랜차이즈경영론",
+      "code": "CTM0047",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "도시재생과관광",
+      "code": "CTM0041",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "동아시아문화관광론",
+      "code": "CTM0048",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "관광마케팅프리젠테이션",
+      "code": "CTM0050",
+      "credits": 3
+    }
+  ]
+}

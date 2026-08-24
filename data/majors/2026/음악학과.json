@@ -1,0 +1,1526 @@
+{
+  "id": "음악학과",
+  "displayName": "음악학과",
+  "defaultThresholds": {
+    "genReq": 8,
+    "genElec": 22,
+    "majorReq": 50,
+    "majorElec": 20,
+    "majorAdv": 0,
+    "genSelect": 30,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 70,
+    "minorCredits": 0
+  },
+  "noSecondMajor": true,
+  "tracks": [
+    {
+      "name": "관현악",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 50,
+        "majorElec": 20,
+        "majorAdv": 0,
+        "genSelect": 30,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 70,
+        "minorCredits": 0
+      }
+    },
+    {
+      "name": "성악",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 50,
+        "majorElec": 20,
+        "majorAdv": 0,
+        "genSelect": 30,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 70,
+        "minorCredits": 0
+      }
+    },
+    {
+      "name": "작곡",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 50,
+        "majorElec": 20,
+        "majorAdv": 0,
+        "genSelect": 30,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 70,
+        "minorCredits": 0
+      }
+    },
+    {
+      "name": "피아노",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 50,
+        "majorElec": 20,
+        "majorAdv": 0,
+        "genSelect": 30,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 70,
+        "minorCredits": 0
+      }
+    }
+  ],
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생활응용컴퓨터",
+      "code": "CLT0670",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화성학1",
+      "code": "MSC1005",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관현악합주1",
+      "code": "MSC1027",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "음악이론및시창청음1",
+      "code": "MSC1069",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관현악전공실기1",
+      "code": "MSC1097",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관악합주1(관악전공)",
+      "code": "MSC1105",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현악합주1(현악전공)",
+      "code": "MSC1107",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "오케스트라레퍼토리1",
+      "code": "MSC1111",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "클래스관악1",
+      "code": "MSC4127",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "클래스현악1",
+      "code": "MSC4129",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "클래스성악1",
+      "code": "MSC4131",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "화성학2",
+      "code": "MSC1009",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관현악합주2",
+      "code": "MSC1035",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "음악이론및시창청음2",
+      "code": "MSC1070",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관현악전공실기2",
+      "code": "MSC1098",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관악합주2(관악전공)",
+      "code": "MSC1106",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현악합주2(현악전공)",
+      "code": "MSC1108",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "오케스트라레퍼토리2",
+      "code": "MSC1112",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "클래스관악2",
+      "code": "MSC4128",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "클래스현악2",
+      "code": "MSC4130",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "클래스성악2",
+      "code": "MSC4132",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "악기론1",
+      "code": "MSC1077",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "오케스트라레퍼토리3",
+      "code": "MSC1113",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "건반화성1",
+      "code": "MSC2003",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관현악합주3",
+      "code": "MSC2027",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "대위법1",
+      "code": "MSC2079",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "음악소프트웨어1",
+      "code": "MSC2090",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "클래스피아노1",
+      "code": "MSC2093",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관현악전공실기3",
+      "code": "MSC2118",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실내악1",
+      "code": "MSC2126",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관악합주3(관악전공)",
+      "code": "MSC2130",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현악합주3(현악전공)",
+      "code": "MSC2132",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "서양음악사1",
+      "code": "MSC3003",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "악기론2",
+      "code": "MSC1079",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "오케스트라레퍼토리4",
+      "code": "MSC1114",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "건반화성2",
+      "code": "MSC2010",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관현악합주4",
+      "code": "MSC2031",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "대위법2",
+      "code": "MSC2080",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "음악소프트웨어2",
+      "code": "MSC2091",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "클래스피아노2",
+      "code": "MSC2095",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관현악전공실기4",
+      "code": "MSC2119",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "실내악2",
+      "code": "MSC2127",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관악합주4(관악전공)",
+      "code": "MSC2131",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현악합주4(현악전공)",
+      "code": "MSC2133",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "서양음악사2",
+      "code": "MSC3019",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "음악형식론",
+      "code": "MSC4126",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "오케스트라레퍼토리5",
+      "code": "MSC1115",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "연주1",
+      "code": "MSC2128",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관현악문헌1",
+      "code": "MSC3008",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관현악합주5",
+      "code": "MSC3038",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "음악분석1",
+      "code": "MSC3103",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "컴퓨터음악이론및실습1",
+      "code": "MSC3104",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "멀티미디어음악",
+      "code": "MSC3107",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "재즈음악",
+      "code": "MSC3109",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관현악전공실기5",
+      "code": "MSC3135",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실내악3",
+      "code": "MSC3143",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관악합주5(관악전공)",
+      "code": "MSC3147",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현악합주5(현악전공)",
+      "code": "MSC3149",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "서양음악사3",
+      "code": "MSC4003",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "오케스트라레퍼토리6",
+      "code": "MSC1116",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "연주2",
+      "code": "MSC2129",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관현악문헌2",
+      "code": "MSC3023",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관현악합주6",
+      "code": "MSC3041",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "음악분석2",
+      "code": "MSC3105",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "컴퓨터음악이론및실습2",
+      "code": "MSC3108",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관현악전공실기6",
+      "code": "MSC3136",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "실내악4",
+      "code": "MSC3144",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관악합주6(관악전공)",
+      "code": "MSC3148",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현악합주6(현악전공)",
+      "code": "MSC3150",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "서양음악사4",
+      "code": "MSC4014",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "편곡법1",
+      "code": "MSC3077",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "지휘법1",
+      "code": "MSC4006",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관현악전공실기7",
+      "code": "MSC4106",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실내악5",
+      "code": "MSC4114",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관현악합주7",
+      "code": "MSC4116",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관악합주7(관악전공)",
+      "code": "MSC4118",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현악합주7(현악전공)",
+      "code": "MSC4120",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "편곡법2",
+      "code": "MSC3078",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "지휘법2",
+      "code": "MSC4017",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "예술경영",
+      "code": "MSC4086",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관현악전공실기8",
+      "code": "MSC4107",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "실내악6",
+      "code": "MSC4115",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관현악합주8",
+      "code": "MSC4117",
+      "credits": 2,
+      "note": "관현악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관악합주8(관악전공)",
+      "code": "MSC4119",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현악합주8(현악전공)",
+      "code": "MSC4121",
+      "credits": 1,
+      "note": "관현악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "이태리어딕션1",
+      "code": "MSC1080",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "성악전공실기1",
+      "code": "MSC1099",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "합창1",
+      "code": "MSC1109",
+      "credits": 1,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "이태리어딕션2",
+      "code": "MSC1081",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "성악전공실기2",
+      "code": "MSC1100",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "합창2",
+      "code": "MSC1110",
+      "credits": 1,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "이태리가곡",
+      "code": "MSC4124",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "음악학개론1",
+      "code": "MSC1060",
+      "credits": 2,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "독일어딕션1",
+      "code": "MSC2096",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "성악전공실기3",
+      "code": "MSC2120",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "합창3",
+      "code": "MSC2134",
+      "credits": 1,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "성악앙상블1",
+      "code": "MSC3010",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "음악학개론2",
+      "code": "MSC1061",
+      "credits": 2,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일어딕션2",
+      "code": "MSC2097",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "성악전공실기4",
+      "code": "MSC2121",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "합창4",
+      "code": "MSC2135",
+      "credits": 1,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "성악앙상블2",
+      "code": "MSC3025",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "독일가곡",
+      "code": "MSC4125",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "성악문헌1",
+      "code": "MSC3009",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어딕션",
+      "code": "MSC3115",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "성악전공실기5",
+      "code": "MSC3137",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "합창5",
+      "code": "MSC3151",
+      "credits": 1,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "성악문헌2",
+      "code": "MSC3024",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스가곡",
+      "code": "MSC3106",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "성악전공실기6",
+      "code": "MSC3138",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "합창6",
+      "code": "MSC3152",
+      "credits": 1,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노교수법1",
+      "code": "MSC4061",
+      "credits": 2,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영미가곡",
+      "code": "MSC4089",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "오페라워크숍1",
+      "code": "MSC4090",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "성악전공실기7",
+      "code": "MSC4108",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "합창7",
+      "code": "MSC4122",
+      "credits": 1,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "한국가곡연구",
+      "code": "MSC4007",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "음악교육론",
+      "code": "MSC4013",
+      "credits": 2,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노교수법2",
+      "code": "MSC4062",
+      "credits": 2,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "오페라워크숍2",
+      "code": "MSC4091",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "성악전공실기8",
+      "code": "MSC4109",
+      "credits": 2,
+      "note": "성악"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "합창8",
+      "code": "MSC4123",
+      "credits": 1,
+      "note": "성악, 작곡, 피아노"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "작곡전공실기1",
+      "code": "MSC1101",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "작곡전공실기2",
+      "code": "MSC1102",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "작곡법1",
+      "code": "MSC2087",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "작곡전공실기3",
+      "code": "MSC2122",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "작곡법2",
+      "code": "MSC2088",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "작곡전공실기4",
+      "code": "MSC2123",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현대작곡기법및분석1",
+      "code": "MSC3111",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "작곡전공실기5",
+      "code": "MSC3139",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현대작곡기법및분석2",
+      "code": "MSC3112",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "작곡전공실기6",
+      "code": "MSC3140",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "음악치료법1",
+      "code": "MSC4009",
+      "credits": 2,
+      "note": "작곡, 피아노"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관현악법1",
+      "code": "MSC4084",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노구조및관리1",
+      "code": "MSC4087",
+      "credits": 2,
+      "note": "작곡, 피아노"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "작곡전공실기7",
+      "code": "MSC4110",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "음악치료법2",
+      "code": "MSC4019",
+      "credits": 2,
+      "note": "작곡, 피아노"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관현악법2",
+      "code": "MSC4085",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노구조및관리2",
+      "code": "MSC4088",
+      "credits": 2,
+      "note": "작곡, 피아노"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "작곡전공실기8",
+      "code": "MSC4111",
+      "credits": 2,
+      "note": "작곡"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노전공실기1",
+      "code": "MSC1103",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노앙상블1",
+      "code": "MSC2065",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노전공실기2",
+      "code": "MSC1104",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노앙상블2",
+      "code": "MSC2066",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "성악반주",
+      "code": "MSC2092",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노전공실기3",
+      "code": "MSC2124",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기악반주",
+      "code": "MSC2094",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노전공실기4",
+      "code": "MSC2125",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노실내악1",
+      "code": "MSC2070",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노문헌1(바로크)",
+      "code": "MSC3068",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노전공실기5",
+      "code": "MSC3141",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노실내악2",
+      "code": "MSC2071",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노문헌2(고전주의)",
+      "code": "MSC3122",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노전공실기6",
+      "code": "MSC3142",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노문헌3(낭만주의)",
+      "code": "MSC4095",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "피아노전공실기7",
+      "code": "MSC4112",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노문헌4(현대)",
+      "code": "MSC4065",
+      "credits": 2,
+      "note": "피아노"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "피아노전공실기8",
+      "code": "MSC4113",
+      "credits": 2,
+      "note": "피아노"
+    }
+  ]
+}

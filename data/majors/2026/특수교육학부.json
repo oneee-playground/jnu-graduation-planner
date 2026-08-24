@@ -1,0 +1,969 @@
+{
+  "id": "특수교육학부",
+  "displayName": "특수교육학부",
+  "defaultThresholds": {
+    "genReq": 5,
+    "genElec": 25,
+    "majorReq": 29,
+    "majorElec": 59,
+    "majorAdv": 21,
+    "genSelect": 11,
+    "total": 150,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 88,
+    "minorCredits": 0
+  },
+  "tracks": [
+    {
+      "name": "유아특수교육",
+      "thresholds": {
+        "genReq": 5,
+        "genElec": 25,
+        "majorReq": 29,
+        "majorElec": 59,
+        "majorAdv": 21,
+        "genSelect": 11,
+        "total": 150,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 88,
+        "minorCredits": 0
+      }
+    },
+    {
+      "name": "중등특수교육",
+      "thresholds": {
+        "genReq": 5,
+        "genElec": 25,
+        "majorReq": 35,
+        "majorElec": 44,
+        "majorAdv": 21,
+        "genSelect": 20,
+        "total": 150,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 79,
+        "minorCredits": 0
+      }
+    },
+    {
+      "name": "초등특수교육",
+      "thresholds": {
+        "genReq": 5,
+        "genElec": 25,
+        "majorReq": 32,
+        "majorElec": 56,
+        "majorAdv": 21,
+        "genSelect": 11,
+        "total": 150,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 88,
+        "minorCredits": 0
+      }
+    }
+  ],
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생활영어2",
+      "code": "CLT0667",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "특수교육학개론",
+      "code": "EDU9006",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "아동발달과교육",
+      "code": "SPE9027",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육심리",
+      "code": "EDU2062",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육사회",
+      "code": "EDU2058",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털교육",
+      "code": "EDU9058",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유아교육론",
+      "code": "EEC2013",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "지적장애유아교육",
+      "code": "SPE9037",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수유아사회교육",
+      "code": "SPE9040",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수유아진단및평가",
+      "code": "SPE9041",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수유아동작및놀이지도",
+      "code": "SPE9053",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수유아관찰및행동연구",
+      "code": "SPE9064",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "정서및행동장애유아교육",
+      "code": "ECS2012",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육과정",
+      "code": "EDU2061",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수학교교육과정",
+      "code": "SPE3017",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "지체장애유아교육",
+      "code": "SPE7032",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "유아특수교과교육론",
+      "code": "SPE8034",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수유아언어교육",
+      "code": "SPE9042",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수유아통합및개별화가족지원",
+      "code": "SPE9043",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "시각장애유아교육",
+      "code": "ECS2002",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "청각장애유아교육",
+      "code": "ECS3010",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "학습장애유아교육",
+      "code": "ECS3028",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유아특수교사론",
+      "code": "ECS4011",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유아특수교육법규와정책",
+      "code": "ECS4013",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수유아행동수정",
+      "code": "SPE9045",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수유아미술교육",
+      "code": "SPE9059",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "유아특수교재연구및지도법",
+      "code": "ECS3018",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "의사소통장애유아교육",
+      "code": "SPE8035",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "자폐성장애유아교육",
+      "code": "SPE9032",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수유아과학교육",
+      "code": "SPE9046",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수유아부모교육",
+      "code": "SPE9047",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수유아교육공학",
+      "code": "SPE9049",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수유아음악교육",
+      "code": "SPE9050",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "유아특수교육과정",
+      "code": "SPE9054",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유아특수학급및기관경영",
+      "code": "ECS3003",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교육방법및교육공학",
+      "code": "EDU2063",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유아특수교육논리및논술교육",
+      "code": "EDU3059",
+      "credits": 2,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "학교현장실습",
+      "code": "EDU9004",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "교육봉사활동",
+      "code": "EDU9005",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "학교폭력예방및학생의이해",
+      "code": "EDU9031",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수유아수학교육",
+      "code": "SPE9048",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육평가",
+      "code": "EDU2057",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육행정및교육경영",
+      "code": "EDU2059",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "교육철학및교육사",
+      "code": "EDU2060",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "교직실무",
+      "code": "EDU3060",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수유아건강및안전교육",
+      "code": "SPE9051",
+      "credits": 3,
+      "note": "유아특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중등청각장애아교육",
+      "code": "SPE7018",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수교육법규및정책",
+      "code": "SPE7020",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수아진단및평가",
+      "code": "SPE8015",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "지적장애중등교육",
+      "code": "SPE9039",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중등중복지체장애아교육",
+      "code": "SPE7015",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중등정서및행동장애아교육",
+      "code": "SPE7017",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "진로및직업교육",
+      "code": "SPE9056",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중등특수수학교육",
+      "code": "SPE9057",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "자폐성장애중등학생교육",
+      "code": "SPE9063",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "행동수정",
+      "code": "SPE3014",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중등학습장애아교육",
+      "code": "SPE8019",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중등시각장애아교육",
+      "code": "SPE8025",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중등특수교육공학",
+      "code": "SPE9055",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중등특수국어교육",
+      "code": "SPE9058",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중등의사소통장애아교육",
+      "code": "SPE7016",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중등특수교재연구및지도법",
+      "code": "SPE8013",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수아생활지도및상담",
+      "code": "SPE8014",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중등특수교과교육론",
+      "code": "SPE8020",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중등특수학교및특수학급경영",
+      "code": "SPE8023",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중등특수교육논리및논술교육",
+      "code": "EDU3066",
+      "credits": 2,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "통합교육및개별화교육의이론과실제",
+      "code": "SPE7019",
+      "credits": 3,
+      "note": "중등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수아심리검사및진단",
+      "code": "SPE2016",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초등특수국어교육",
+      "code": "SPE7023",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초등청각장애아교육",
+      "code": "SPE7027",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초등특수통합교과",
+      "code": "SPE9034",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "지적장애초등교육",
+      "code": "SPE9035",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초등특수미술교육",
+      "code": "SPE9060",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초등중복지체장애아교육",
+      "code": "SPE7022",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초등정서및행동장애아교육",
+      "code": "SPE7024",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초등특수음악교육",
+      "code": "SPE7026",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초등특수과학교육",
+      "code": "SPE9019",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초등특수체육교육",
+      "code": "SPE9020",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "자폐성장애초등학생교육",
+      "code": "SPE9062",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초등학교교육과정",
+      "code": "SPE2005",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수교육법규와정책",
+      "code": "SPE3006",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초등시각장애아교육",
+      "code": "SPE8028",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초등학습장애아교육",
+      "code": "SPE8030",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특수아행동수정",
+      "code": "SPE8033",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초등특수실과교육",
+      "code": "SPE9021",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초등특수사회교육",
+      "code": "SPE9061",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수아상담",
+      "code": "PSY4016",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수아부모교육",
+      "code": "SPE3008",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초등의사소통장애아교육",
+      "code": "SPE8026",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초등특수학교및특수학급경영",
+      "code": "SPE8029",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초등특수교재연구및지도법",
+      "code": "SPE8031",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초등특수수학교육",
+      "code": "SPE8032",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "특수아교육공학",
+      "code": "SPE9017",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전환교육",
+      "code": "SPE4018",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초등특수교육논리및논술교육",
+      "code": "SPE9026",
+      "credits": 2,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초등특수영어교육",
+      "code": "SPE9033",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초등특수교과교육론",
+      "code": "SPE8001",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초등특수교사론",
+      "code": "SPE9001",
+      "credits": 3,
+      "note": "초등특수교육"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "통합교육및개별화교육",
+      "code": "SPE9025",
+      "credits": 3,
+      "note": "초등특수교육"
+    }
+  ]
+}

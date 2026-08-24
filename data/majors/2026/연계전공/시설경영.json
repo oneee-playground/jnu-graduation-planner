@@ -1,0 +1,211 @@
+{
+  "id": "시설경영",
+  "displayName": "시설경영",
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 0,
+    "majorReq": 0,
+    "majorElec": 39,
+    "majorAdv": 0,
+    "genSelect": 0,
+    "total": 39,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 0
+  },
+  "courses": [
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "",
+      "title": "회계원리",
+      "code": "BUS1002",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "가계경제론",
+      "code": "HMM2004",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "아동안전관리",
+      "code": "ECS4003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "가족자원의사결정론",
+      "code": "HMM2029",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "소비자학",
+      "code": "HMM3006",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "재무관리",
+      "code": "BUS2017",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "마케팅관리론",
+      "code": "BUS2018",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식품위생학",
+      "code": "FDN2003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "급식경영학",
+      "code": "FDN3019",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "단체급식관리",
+      "code": "FDN4017",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "소비자재무설계",
+      "code": "HMM2032",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "소비자의사결정론",
+      "code": "HMM3036",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "지역사회영양학",
+      "code": "FDN4003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "가족복지론",
+      "code": "HMM3018",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "소비자법과정책",
+      "code": "HMM4024",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지역사회복지론",
+      "code": "HMM4031",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "소비자만족경영",
+      "code": "HMM4051",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "공중보건학",
+      "code": "FDN1001",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "조리과학",
+      "code": "FDN1004",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식사요법",
+      "code": "FDN4002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "영양교육및상담실습",
+      "code": "FDN4013",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "아동복지론",
+      "code": "HMM3031",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "소비자상담",
+      "code": "HMM4045",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "노인복지",
+      "code": "HMM4029",
+      "credits": 3
+    }
+  ]
+}

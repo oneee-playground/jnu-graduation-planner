@@ -1,0 +1,724 @@
+{
+  "id": "수의학과",
+  "displayName": "수의학과",
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 0,
+    "majorReq": 140,
+    "majorElec": 20,
+    "majorAdv": 0,
+    "genSelect": 0,
+    "total": 160,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 160,
+    "minorCredits": 0
+  },
+  "noSecondMajor": true,
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의해부학1",
+      "code": "VET1001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의조직학1",
+      "code": "VET1003",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의생리학1",
+      "code": "VET1005",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의생화학1",
+      "code": "VET1007",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의약리학1",
+      "code": "VET1009",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의면역학",
+      "code": "VET2003",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의독성학1",
+      "code": "VET2007",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "기초수의학실습1",
+      "code": "VET4111",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "기초수의학실습2",
+      "code": "VET4112",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의해부학2",
+      "code": "VET1011",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의조직학2",
+      "code": "VET1013",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의생리학2",
+      "code": "VET1015",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의생화학2",
+      "code": "VET1017",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의약리학2",
+      "code": "VET1019",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의독성학2",
+      "code": "VET2012",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "기초수의학실습3",
+      "code": "VET4113",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "기초수의학실습4",
+      "code": "VET4114",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "기초수의학실습5",
+      "code": "VET4116",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의세균학",
+      "code": "VET2001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "환경위생학",
+      "code": "VET2006",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의병리학1",
+      "code": "VET2008",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의기생충학1",
+      "code": "VET2010",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의바이러스학",
+      "code": "VET2017",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "예방수의학실습2",
+      "code": "VET4133",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "예방수의학실습3",
+      "code": "VET4134",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의발생학",
+      "code": "VET4142",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "인공지능과역학",
+      "code": "VET4145",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "AI예방수의학실습1",
+      "code": "VET4146",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의병리학2",
+      "code": "VET2013",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의기생충학2",
+      "code": "VET2015",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "식품위생학",
+      "code": "VET2021",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "조류질병학",
+      "code": "VET3005",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의전염병학1",
+      "code": "VET3009",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의전염병학2",
+      "code": "VET3013",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "공중보건학",
+      "code": "VET3025",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "실험동물의학",
+      "code": "VET4122",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "예방수의학실습5",
+      "code": "VET4136",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "AI예방수의학실습4",
+      "code": "VET4147",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의방사선학",
+      "code": "VET3003",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의내과학1",
+      "code": "VET3015",
+      "credits": 4
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의외과학1",
+      "code": "VET3017",
+      "credits": 4
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수생생물의학",
+      "code": "VET3028",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의방사선학실습",
+      "code": "VET4083",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의내과학실습1",
+      "code": "VET4086",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의외과학실습1",
+      "code": "VET4087",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의산과학실습1",
+      "code": "VET4088",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수의산과학1",
+      "code": "VET4140",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "AI융합수의진단검사의학1",
+      "code": "VET4149",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의피부학",
+      "code": "VET3008",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의내과학2",
+      "code": "VET4001",
+      "credits": 4
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의외과학2",
+      "code": "VET4003",
+      "credits": 4
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의내과학실습2",
+      "code": "VET4090",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의외과학실습2",
+      "code": "VET4091",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의산과학실습2",
+      "code": "VET4092",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의영상진단학실습",
+      "code": "VET4093",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의진단검사의학실습",
+      "code": "VET4126",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의산과학2",
+      "code": "VET4141",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "AI융합수의영상진단학",
+      "code": "VET4148",
+      "credits": 2
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "AI융합수의진단검사의학2",
+      "code": "VET4150",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "야생동물질병학",
+      "code": "VET3006",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "응급수의학",
+      "code": "VET4043",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수의치과학",
+      "code": "VET4055",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수의안과학",
+      "code": "VET4056",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "수의마취학",
+      "code": "VET4057",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "단층촬영영상의학",
+      "code": "VET4060",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "동물병원임상실습1(캡스톤디자인)",
+      "code": "VET4063",
+      "credits": 4
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수의종양내과학",
+      "code": "VET4094",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "동물병원임상실습2(캡스톤디자인)",
+      "code": "VET4127",
+      "credits": 4
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "동물병원임상실습3(캡스톤디자인)",
+      "code": "VET4128",
+      "credits": 4
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "마필학",
+      "code": "VET4028",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수의약물치료학",
+      "code": "VET4029",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "병태생리학",
+      "code": "VET4050",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수의내분비학",
+      "code": "VET4058",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수의임상증례토의",
+      "code": "VET4059",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수의신경내과학",
+      "code": "VET4095",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "동물실험유효성평가학",
+      "code": "VET4096",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기초수의학현장실습1(캡스톤디자인)",
+      "code": "VET4117",
+      "credits": 4
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기초수의학현장실습2(캡스톤디자인)",
+      "code": "VET4118",
+      "credits": 4
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기초수의학현장실습3(캡스톤디자인)",
+      "code": "VET4119",
+      "credits": 4
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산업동물비즈니스모델컨설팅",
+      "code": "VET4120",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "동물병원스타트업경영학",
+      "code": "VET4121",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수의법규",
+      "code": "VET4123",
+      "credits": 2
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "동물병원임상실습4(캡스톤디자인)",
+      "code": "VET4129",
+      "credits": 4
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "동물병원임상실습5(캡스톤디자인)",
+      "code": "VET4130",
+      "credits": 4
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "동물병원임상실습6(캡스톤디자인)",
+      "code": "VET4131",
+      "credits": 4
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "예방수의학현장실습1(캡스톤디자인)",
+      "code": "VET4137",
+      "credits": 4
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "예방수의학현장실습2(캡스톤디자인)",
+      "code": "VET4138",
+      "credits": 4
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "예방수의학현장실습3(캡스톤디자인)",
+      "code": "VET4139",
+      "credits": 4
+    }
+  ]
+}

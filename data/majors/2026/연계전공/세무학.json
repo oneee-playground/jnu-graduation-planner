@@ -1,0 +1,171 @@
+{
+  "id": "세무학",
+  "displayName": "세무학",
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 0,
+    "majorReq": 3,
+    "majorElec": 36,
+    "majorAdv": 0,
+    "genSelect": 0,
+    "total": 39,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 0
+  },
+  "courses": [
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "",
+      "title": "회계원리",
+      "code": "BUS1002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "미시경제이론",
+      "code": "ECN1003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "거시경제이론",
+      "code": "ECN2001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중급회계1",
+      "code": "BUS2004",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "조직행동론",
+      "code": "BUS2012",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "경영정보시스템",
+      "code": "BUS2020",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관리회계1",
+      "code": "BUS2033",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "재무관리",
+      "code": "BUS2017",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "마케팅관리론",
+      "code": "BUS2018",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기업법",
+      "code": "BUS2021",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중급회계2",
+      "code": "BUS2023",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "관리회계2",
+      "code": "BUS2034",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회계감사",
+      "code": "BUS3003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "세무회계1",
+      "code": "BUS3008",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "오퍼레이션스경영",
+      "code": "BUS9079",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회계정보시스템",
+      "code": "BUS3004",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "세무회계2",
+      "code": "BUS3015",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "정부회계",
+      "code": "BUS3033",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공공경제학",
+      "code": "ECN3007",
+      "credits": 3
+    }
+  ]
+}

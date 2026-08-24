@@ -1,0 +1,761 @@
+{
+  "id": "식품영양과학부",
+  "displayName": "식품영양과학부",
+  "defaultThresholds": {
+    "genReq": 6,
+    "genElec": 24,
+    "majorReq": 0,
+    "majorElec": 48,
+    "majorAdv": 21,
+    "genSelect": 31,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 48,
+    "minorCredits": 21
+  },
+  "tracks": [
+    {
+      "name": "식품생명 (데이터 없음)"
+    },
+    {
+      "name": "식품학",
+      "thresholds": {
+        "genReq": 6,
+        "genElec": 24,
+        "majorReq": 0,
+        "majorElec": 48,
+        "majorAdv": 21,
+        "genSelect": 31,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "영양생명 (데이터 없음)"
+    },
+    {
+      "name": "영양학",
+      "thresholds": {
+        "genReq": 6,
+        "genElec": 24,
+        "majorReq": 0,
+        "majorElec": 48,
+        "majorAdv": 21,
+        "genSelect": 31,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 21
+      }
+    }
+  ],
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반화학1",
+      "code": "CLT0084",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반생물1",
+      "code": "CLT0097",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "조리원리",
+      "code": "FDN2022",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "현대인의영양",
+      "code": "FDN8008",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식품학",
+      "code": "NNF7002",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식품위생학",
+      "code": "FDN2003",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식생활과문화",
+      "code": "FDN2013",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "기초영양학",
+      "code": "FDN7001",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식품재료학",
+      "code": "FDN8009",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "인체생리학",
+      "code": "MED1010",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식품미생물학",
+      "code": "BIO3051",
+      "credits": 3,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식품화학",
+      "code": "FDN2001",
+      "credits": 3,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "조리과학및실습",
+      "code": "FDN2025",
+      "credits": 3,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "생애주기영양학",
+      "code": "FDN3001",
+      "credits": 3,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식품유기화학",
+      "code": "FDN8012",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "고급영양학",
+      "code": "FDN1003",
+      "credits": 3,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품영양분석",
+      "code": "FDN2002",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품가공학",
+      "code": "FDN2024",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "급식경영학",
+      "code": "FDN3019",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기능성식품학",
+      "code": "FDN4010",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품화학실험",
+      "code": "FDN8011",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영양생화학",
+      "code": "CHM8001",
+      "credits": 3,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "지역바이오산업의이해",
+      "code": "FDN2016",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "고급식품화학",
+      "code": "FDN3002",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영양판정",
+      "code": "FDN3005",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "임상영양학",
+      "code": "FDN3008",
+      "credits": 3,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식품저장학",
+      "code": "FDN3015",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "단체급식관리",
+      "code": "FDN4017",
+      "credits": 3,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식품영양분석실험",
+      "code": "FDN8016",
+      "credits": 3,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영양교육",
+      "code": "FDN3004",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기능성식품학실험",
+      "code": "FDN3022",
+      "credits": 2,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기기분석및실험",
+      "code": "FDN3023",
+      "credits": 3,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식사요법",
+      "code": "FDN4002",
+      "credits": 3,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영양사현장실습",
+      "code": "FDN4019",
+      "credits": 2,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품생리활성과학",
+      "code": "FDN4033",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "실험조리및관능평가",
+      "code": "FDN8003",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품미생물학실험",
+      "code": "FDN8006",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품효소공학",
+      "code": "FDN8013",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "다량조리실습",
+      "code": "FDN8017",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현장실습",
+      "code": "FNA4039",
+      "credits": 2,
+      "note": "식품학, 영양학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "바이오식품소재학",
+      "code": "FDN4021",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "발효식품학및실험",
+      "code": "FDN4032",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식품특허와창업",
+      "code": "FDN4046",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "HACCP,GMP및실습",
+      "code": "FDN4051",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식품영양과통계",
+      "code": "FDN8010",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "신제품개발실습(캡스톤디자인)",
+      "code": "FDN8014",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품위생관계법규",
+      "code": "FDN4035",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품품질관리",
+      "code": "FDN4052",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품마케팅",
+      "code": "FDN8005",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품가공및물성실험",
+      "code": "FDN8015",
+      "credits": 3,
+      "note": "식품학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유기화학",
+      "code": "CHM2008",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영양병리학",
+      "code": "FDN2028",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "급식경영및인사관리",
+      "code": "FDN8018",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영양학실험",
+      "code": "FDN8019",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "생화학",
+      "code": "CHM1002",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "지역사회영양학",
+      "code": "FDN4003",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식품가공및저장학",
+      "code": "FDN4005",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영양판정및실습",
+      "code": "FDN4012",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "스마트영양관리",
+      "code": "FDN8022",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공중보건학",
+      "code": "FDN1001",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영양교육및상담실습",
+      "code": "FDN4013",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "여성건강과영양",
+      "code": "FDN8023",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영양생화학실험",
+      "code": "FDN8025",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영양역학",
+      "code": "FDN3028",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "분자영양학",
+      "code": "FDN4015",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "기초영양통계",
+      "code": "FDN8024",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식사요법실습",
+      "code": "FDN8026",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "다량조리관리",
+      "code": "FDN8027",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "건강기능식품학",
+      "code": "FDN8028",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "정밀영양과AI",
+      "code": "FDN8031",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영양학의최신정보",
+      "code": "FDN4036",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "노화와영양",
+      "code": "FDN4038",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품위생법규",
+      "code": "FDN4053",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영양과인지과학",
+      "code": "FDN8020",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "스포츠영양학",
+      "code": "FDN8021",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식품영양커뮤니케이션",
+      "code": "FDN8029",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영양세계사",
+      "code": "FDN8030",
+      "credits": 3,
+      "note": "영양학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "환경대응영양관리",
+      "code": "FDN8032",
+      "credits": 3,
+      "note": "영양학"
+    }
+  ]
+}

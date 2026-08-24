@@ -1,0 +1,776 @@
+{
+  "id": "불어불문학과",
+  "displayName": "불어불문학과",
+  "defaultThresholds": {
+    "genReq": 15,
+    "genElec": 17,
+    "majorReq": 12,
+    "majorElec": 30,
+    "majorAdv": 21,
+    "genSelect": 35,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 42,
+    "minorCredits": 21
+  },
+  "tracks": [
+    {
+      "name": "불어교수법 (데이터 없음)"
+    },
+    {
+      "name": "불어불문학",
+      "thresholds": {
+        "genReq": 15,
+        "genElec": 17,
+        "majorReq": 12,
+        "majorElec": 30,
+        "majorAdv": 21,
+        "genSelect": 35,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 42,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "프랑스문화·지역학",
+      "thresholds": {
+        "genReq": 15,
+        "genElec": 17,
+        "majorReq": 12,
+        "majorElec": 30,
+        "majorAdv": 21,
+        "genSelect": 35,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 42,
+        "minorCredits": 21
+      }
+    }
+  ],
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "프랑스문화와예술",
+      "code": "CLT0686",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "언어의이해",
+      "code": "CLT0725",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "프랑스어입문",
+      "code": "CLT0848",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "실생활프랑스어",
+      "code": "CLT0849",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "프랑스어권취업과창업",
+      "code": "CLT0896",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "프랑스문학입문",
+      "code": "FLL1010",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기초프랑스어문법1",
+      "code": "FLL1011",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "프랑스의사회와역사",
+      "code": "FLL1003",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "기초프랑스어문법2",
+      "code": "FLL1012",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "기초프랑스어회화",
+      "code": "FLL2001",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "프랑스어학입문",
+      "code": "FLL2020",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "기초프랑스어작문",
+      "code": "FLL2028",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "프랑스어강독1",
+      "code": "FLL2033",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "미디어프랑스어",
+      "code": "FLL2039",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어학의이해",
+      "code": "EFL2005",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중급프랑스어회화",
+      "code": "FLL2029",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중급프랑스어문법",
+      "code": "FLL2032",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스시입문",
+      "code": "FLL2037",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스소설입문",
+      "code": "FLL2038",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "사전의이해",
+      "code": "FLL2030",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스문학과예술사1",
+      "code": "FLL2036",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "계몽주의문학",
+      "code": "FLL3001",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스연극입문",
+      "code": "FLL3043",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스현대소설",
+      "code": "FLL3044",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "고급프랑스어문법",
+      "code": "FLL3047",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스문화권의이해",
+      "code": "FLL3049",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어구문의이해",
+      "code": "FLL3010",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중급프랑스어작문",
+      "code": "FLL3032",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스문학과예술사2",
+      "code": "FLL3045",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스근대소설",
+      "code": "FLL3046",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스문화번역",
+      "code": "FLL3050",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스고전극",
+      "code": "FLL3053",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "고급프랑스어회화",
+      "code": "FLL4021",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어의미구조",
+      "code": "FLL4005",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스페미니즘문학",
+      "code": "FLL4023",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스현대소설특강",
+      "code": "FLL4043",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스근대시",
+      "code": "FLL4044",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스근현대극",
+      "code": "FLL4051",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스소설연구",
+      "code": "FLL4052",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스현대시",
+      "code": "FLL4024",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스대중문화",
+      "code": "FLL4030",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스비평",
+      "code": "FLL4045",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스문학과영화",
+      "code": "FLL4047",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스문학과사상",
+      "code": "FLL4050",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스융복합문학과스토리텔링",
+      "code": "FLL4062",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "고급프랑스어작문",
+      "code": "FLL4076",
+      "credits": 3,
+      "note": "불어불문학"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "프랑스어논리및논술교육",
+      "code": "EDU9007",
+      "credits": 2,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어학개론",
+      "code": "EFL2006",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스문학의이해",
+      "code": "EFL2008",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어문법1",
+      "code": "FLL2034",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어작문1",
+      "code": "FLL3051",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어권문화와예술",
+      "code": "FLL4060",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어권의이해",
+      "code": "FLL4072",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어발음과읽기",
+      "code": "FLL4075",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어교육론",
+      "code": "EDU9002",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스시",
+      "code": "EFL3013",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어회화1",
+      "code": "FLL2022",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어문법2",
+      "code": "FLL3033",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어글쓰기연습",
+      "code": "FLL3039",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어권유럽·북미의역사",
+      "code": "FLL4067",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어권지역학",
+      "code": "FLL4073",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어구문구조",
+      "code": "EFL3014",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어권언어와문화",
+      "code": "EFL5046",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어작문2",
+      "code": "FLL3040",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스소설",
+      "code": "FLL4048",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어권아프리카의역사",
+      "code": "FLL4066",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어권의문학",
+      "code": "FLL4070",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어통번역",
+      "code": "FLL4074",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어교재연구및지도법",
+      "code": "EDU9003",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어권아프리카개발협력의이해",
+      "code": "EFL5045",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어회화2",
+      "code": "FLL2024",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스문학특강",
+      "code": "FLL4038",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실무프랑스어",
+      "code": "FLL4053",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "빅데이터와프랑스문화",
+      "code": "FLL4063",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프랑스어권아프리카의사회",
+      "code": "FLL4065",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어강독2",
+      "code": "FLL3034",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어학특강",
+      "code": "FLL3052",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스공연예술",
+      "code": "FLL4054",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어권연구세미나",
+      "code": "FLL4057",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프랑스어권유럽·북미의사회",
+      "code": "FLL4068",
+      "credits": 3,
+      "note": "프랑스문화·지역학"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "창의융합학부(여수)",
+  "displayName": "창의융합학부(여수)",
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 0,
+    "majorReq": 0,
+    "majorElec": 0,
+    "majorAdv": 0,
+    "genSelect": 0,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 0,
+    "minorCredits": 0
+  },
+  "noSecondMajor": true,
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생활영어1",
+      "code": "CLT0666",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "지능정보기술과미래사회",
+      "code": "CLT0960",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털시대의인문학",
+      "code": "FCC0002",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "해양수산의미래",
+      "code": "FCC0001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "첨단공학기술의미래",
+      "code": "FCC0003",
+      "credits": 3
+    }
+  ]
+}

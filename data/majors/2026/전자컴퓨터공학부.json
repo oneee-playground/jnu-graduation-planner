@@ -14,7 +14,56 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
-  "tracks": ["전자공학", "컴퓨터정보통신", "시스템반도체"],
+  "tracks": [
+    {
+      "name": "전자공학",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 30,
+        "majorElec": 18,
+        "majorAdv": 21,
+        "genSelect": 41,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "컴퓨터정보통신",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 30,
+        "majorElec": 18,
+        "majorAdv": 21,
+        "genSelect": 41,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "시스템반도체",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 30,
+        "majorElec": 18,
+        "majorAdv": 21,
+        "genSelect": 41,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 21
+      }
+    }
+  ],
   "courses": [
     {
       "year": 1,

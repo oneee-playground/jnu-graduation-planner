@@ -14,7 +14,56 @@
     "secondMajor": 48,
     "minorCredits": 27
   },
-  "tracks": ["인공지능", "소프트웨어", "정보보안"],
+  "tracks": [
+    {
+      "name": "인공지능",
+      "thresholds": {
+        "genReq": 18,
+        "genElec": 18,
+        "majorReq": 15,
+        "majorElec": 33,
+        "majorAdv": 21,
+        "genSelect": 35,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 27
+      }
+    },
+    {
+      "name": "소프트웨어",
+      "thresholds": {
+        "genReq": 18,
+        "genElec": 18,
+        "majorReq": 15,
+        "majorElec": 33,
+        "majorAdv": 21,
+        "genSelect": 35,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 27
+      }
+    },
+    {
+      "name": "정보보안",
+      "thresholds": {
+        "genReq": 18,
+        "genElec": 18,
+        "majorReq": 15,
+        "majorElec": 33,
+        "majorAdv": 21,
+        "genSelect": 35,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 27
+      }
+    }
+  ],
   "courses": [
     {
       "year": 1,

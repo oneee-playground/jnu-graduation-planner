@@ -106,7 +106,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "",
       "title": "국어교육론",
       "code": "EKL1003",
       "credits": 3
@@ -146,7 +146,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "국어어문규범의이해",
       "code": "KLL4024",
       "credits": 3
@@ -298,7 +298,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "한국고전문학사",
       "code": "KLL3002",
       "credits": 3
@@ -306,7 +306,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "한국현대문학사",
       "code": "KLL3004",
       "credits": 3
@@ -330,7 +330,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "국어역사의이해",
       "code": "KLL4032",
       "credits": 3
@@ -362,7 +362,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "",
       "title": "국어교재연구및지도법",
       "code": "EDU0087",
       "credits": 3
@@ -370,7 +370,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "",
       "title": "국어논리및논술교육",
       "code": "EKL4004",
       "credits": 2

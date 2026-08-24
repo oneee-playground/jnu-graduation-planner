@@ -1,0 +1,818 @@
+{
+  "id": "문화콘텐츠학부(여수)",
+  "displayName": "문화콘텐츠학부(여수)",
+  "defaultThresholds": {
+    "genReq": 3,
+    "genElec": 27,
+    "majorReq": 18,
+    "majorElec": 30,
+    "majorAdv": 21,
+    "genSelect": 31,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 48,
+    "minorCredits": 21
+  },
+  "tracks": [
+    {
+      "name": "멀티미디어",
+      "thresholds": {
+        "genReq": 3,
+        "genElec": 27,
+        "majorReq": 18,
+        "majorElec": 30,
+        "majorAdv": 21,
+        "genSelect": 31,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "전자상거래",
+      "thresholds": {
+        "genReq": 3,
+        "genElec": 27,
+        "majorReq": 18,
+        "majorElec": 30,
+        "majorAdv": 21,
+        "genSelect": 31,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 21
+      }
+    }
+  ],
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "논리학",
+      "code": "CLT0591",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "전자상거래개론",
+      "code": "BUS7021",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "멀티미디어개론및실습",
+      "code": "MMC6001",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "웹저작및실습",
+      "code": "MMC6004",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "컴퓨팅사고",
+      "code": "MMC9033",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "멀티미디어시스템",
+      "code": "ECE4033",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "게임기획및분석",
+      "code": "MMC7016",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "콘텐츠디자인실기",
+      "code": "MMC8019",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "웹클라이언트구현및실습",
+      "code": "MMC9036",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "운영체제실습",
+      "code": "MMC9042",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "크리에이티브플래닝",
+      "code": "MMC9053",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "몰입형콘텐츠구현및실습1",
+      "code": "MMC9054",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프로그래밍언어및실습",
+      "code": "MTH2022",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "멀티미디어정보통신",
+      "code": "MMC8007",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "게임제작및실습",
+      "code": "MMC8018",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "멀티미디어프로그래밍및실습",
+      "code": "MMC8023",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "웹서버구현및실습1",
+      "code": "MMC9041",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영상애니메이션기초",
+      "code": "MMC9045",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영상프로덕션테크닉",
+      "code": "MMC9046",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "멀티미디어데이터구조",
+      "code": "MMC9052",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "몰입형콘텐츠구현및실습2",
+      "code": "MMC9055",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "모바일시스템개론",
+      "code": "MMC7013",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "멀티미디어저작응용및실습",
+      "code": "MMC8021",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "멀티미디어데이터처리및실습",
+      "code": "MMC8024",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "멀티미디어데이터베이스",
+      "code": "MMC8026",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "웹서버구현및실습2",
+      "code": "MMC9043",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영상콘텐츠스토리텔링",
+      "code": "MMC9047",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "컴퓨터비전",
+      "code": "MMC9057",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "창의적종합설계1(캡스톤디자인)",
+      "code": "EEE9010",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "게임그래픽",
+      "code": "MMC8002",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "멀티미디어영상기획",
+      "code": "MMC8020",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "모바일응용및실습",
+      "code": "MMC9028",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인공지능개론및실습",
+      "code": "MMC9034",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영상콘텐츠디자인",
+      "code": "MMC9049",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "웹서비스콘텐츠개발",
+      "code": "MMC9056",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영상처리실습",
+      "code": "ECE9020",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "창의적종합설계2(캡스톤디자인)",
+      "code": "EEE9011",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "컨텐츠경영",
+      "code": "MMC7010",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "감성포트폴리오제작",
+      "code": "MMC9023",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "멀티미디어시스템분석및설계",
+      "code": "MMC9027",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "멀티미디어빅데이터처리",
+      "code": "MMC9044",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "윈도우프로그래밍실습",
+      "code": "MMC8025",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "네트워크게임연구",
+      "code": "MMC9031",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "멀티미디어융합실습",
+      "code": "MMC9035",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "지능형앱응용및실습",
+      "code": "MMC9037",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "문화콘텐츠산업연구",
+      "code": "MMC9048",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "멀티미디어프로젝트",
+      "code": "MMC9051",
+      "credits": 3,
+      "note": "멀티미디어"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "인터넷마케팅",
+      "code": "BUS7015",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "e-조사방법론",
+      "code": "BUS9088",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "운영체제기초",
+      "code": "CIS7015",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "정보통신개론",
+      "code": "CIS7020",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "웹프로그래밍기초",
+      "code": "CIS9018",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "경영정보시스템",
+      "code": "BUS2020",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "e-경영학원론",
+      "code": "BUS9048",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프로그래밍데이터구조",
+      "code": "CIS7014",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "전자상거래웹프로그래밍실습",
+      "code": "CIS7019",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "모바일프로그래밍실습",
+      "code": "CIS7021",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "정보보호개론",
+      "code": "CIS8005",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "의사결정론",
+      "code": "STT2004",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "고객관계관리론",
+      "code": "BUS9003",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "물류유통관리론",
+      "code": "BUS9041",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "데이터구조응용및실습",
+      "code": "CIS8014",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "시스템정보보안",
+      "code": "CIS8015",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전자상거래플랫폼및실습",
+      "code": "CIS8016",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "소프트웨어설계",
+      "code": "CIS9019",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "데이터베이스시스템",
+      "code": "MCS8002",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "재무분석",
+      "code": "BUS7016",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "디지털콘텐츠비즈니스",
+      "code": "BUS9045",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "EC디자인1(캡스톤디자인)",
+      "code": "ECE8014",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "데이터사이언스",
+      "code": "ECE9059",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "모바일개론",
+      "code": "MCS7001",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "데이터베이스설계및관리",
+      "code": "MCS9010",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "기업자원관리시스템",
+      "code": "BUS8002",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "e-비즈니스전략론",
+      "code": "BUS9018",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "창업기술경영",
+      "code": "BUS9044",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전자상거래시스템구축",
+      "code": "CIS8011",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전자거래보안",
+      "code": "CIS9001",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현장실습1",
+      "code": "CIS9011",
+      "credits": 2,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "EC디자인2(캡스톤디자인)",
+      "code": "ECE9022",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "모바일비즈니스",
+      "code": "BUS8006",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "웹정보검색론",
+      "code": "BUS8026",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "프로젝트관리론",
+      "code": "BUS8030",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현장실습2",
+      "code": "CIS9012",
+      "credits": 2,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "빅데이터분석",
+      "code": "ECE9057",
+      "credits": 3,
+      "note": "전자상거래"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인공지능",
+      "code": "ECE9058",
+      "credits": 3,
+      "note": "전자상거래"
+    }
+  ]
+}

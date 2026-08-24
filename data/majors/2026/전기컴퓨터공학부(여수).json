@@ -1,0 +1,836 @@
+{
+  "id": "전기컴퓨터공학부(여수)",
+  "displayName": "전기컴퓨터공학부(여수)",
+  "defaultThresholds": {
+    "genReq": 5,
+    "genElec": 25,
+    "majorReq": 30,
+    "majorElec": 18,
+    "majorAdv": 21,
+    "genSelect": 41,
+    "total": 140,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 48,
+    "minorCredits": 21
+  },
+  "tracks": [
+    {
+      "name": "전기및반도체공학",
+      "thresholds": {
+        "genReq": 5,
+        "genElec": 25,
+        "majorReq": 30,
+        "majorElec": 18,
+        "majorAdv": 21,
+        "genSelect": 41,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "컴퓨터공학",
+      "thresholds": {
+        "genReq": 5,
+        "genElec": 25,
+        "majorReq": 15,
+        "majorElec": 33,
+        "majorAdv": 21,
+        "genSelect": 41,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 21
+      }
+    }
+  ],
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "공학전공탐색",
+      "code": "CLT1006",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전기및반도체공학개론",
+      "code": "IDE6001",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공학에서의인간중심디자인",
+      "code": "CLT1007",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "소프트컴퓨팅",
+      "code": "CIS7003",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "프로그래밍언어",
+      "code": "CIS7008",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "반도체공학",
+      "code": "ECE3013",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회로이론1",
+      "code": "EEE2001",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털회로설계1",
+      "code": "EEE7002",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전기공학기초이론및실험",
+      "code": "EEE9015",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "에너지재료및소자",
+      "code": "EEE9016",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "공업수학",
+      "code": "ENG1001",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전기자기학1",
+      "code": "PHY7002",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "컴퓨터응용",
+      "code": "CHE4039",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "디지털회로및실험",
+      "code": "ECE3091",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회로이론2",
+      "code": "EEE2002",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "디지털회로설계2",
+      "code": "EEE7003",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "창의적공학설계입문",
+      "code": "EEE7008",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "고급공업수학",
+      "code": "EEE7009",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "전기자기학2",
+      "code": "PHY7007",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전자회로1",
+      "code": "ECE3008",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "자동제어1",
+      "code": "EEE3001",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전기기기1",
+      "code": "EEE3002",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "고체전자소자공학1",
+      "code": "EEE7006",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전력공학1",
+      "code": "EEE8002",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전기기계및실험",
+      "code": "ESE8012",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "로봇공학",
+      "code": "MAE4019",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인공지능",
+      "code": "CIS3003",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "전자회로2",
+      "code": "ECE3025",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "전기기기2",
+      "code": "EEE3004",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "자동제어2",
+      "code": "EEE3009",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "고체전자소자공학2",
+      "code": "EEE7007",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "전력공학2",
+      "code": "EEE8003",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "전기에너지변환공학",
+      "code": "EEE8005",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "VLSI공정1",
+      "code": "EEE8008",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "전자회로설계및실험",
+      "code": "EEE8011",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현장실습(전기및반도체)",
+      "code": "EEE9003",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "신호및시스템",
+      "code": "ECE2003",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전력시스템공학",
+      "code": "EEE9002",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "응용전력전자공학",
+      "code": "EEE9006",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "VLSI공정2",
+      "code": "EEE9007",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "창의적종합설계1(캡스톤디자인)",
+      "code": "EEE9010",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "인턴체험",
+      "code": "ESE9006",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "제어시스템설계",
+      "code": "MAE4057",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전자디스플레이공학",
+      "code": "MSE3035",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "디지털신호처리",
+      "code": "ECE3030",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "마이크로프로세서및실험",
+      "code": "ECE9025",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "전기전자재료",
+      "code": "EEE4001",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "전자물성론",
+      "code": "EEE7004",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "창의적종합설계2(캡스톤디자인)",
+      "code": "EEE9011",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "계측및실험",
+      "code": "ESE9018",
+      "credits": 3,
+      "note": "전기및반도체공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "데이터구조및실습",
+      "code": "CIS9009",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "C언어프로그래밍및실습",
+      "code": "CPE6003",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "게임프로그래밍및실습1",
+      "code": "CPE9023",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털회로설계및실습",
+      "code": "CPE9027",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "컴퓨터네트워크",
+      "code": "CPE9028",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "컴퓨터프로그래밍",
+      "code": "CPE9045",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "이산수학",
+      "code": "MTH2010",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "데이터과학기초및실습",
+      "code": "CIS9016",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인공지능개론",
+      "code": "CPE7007",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "데이터및컴퓨터통신",
+      "code": "CPE7014",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "게임프로그래밍및실습2",
+      "code": "CPE9024",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "파이썬프로그래밍",
+      "code": "CPE9039",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "컴퓨터구조",
+      "code": "CPE9044",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "운영체제",
+      "code": "CIS2001",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "알고리즘",
+      "code": "CIS3016",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "데이터베이스",
+      "code": "CIS8002",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "임베디드하드웨어개론",
+      "code": "CPE9034",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "자바프로그래밍",
+      "code": "CPE9042",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "소프트웨어공학",
+      "code": "ECE3020",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "컴퓨터그래픽스",
+      "code": "CIS3020",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "네트워크와소켓프로그래밍실습",
+      "code": "CPE9014",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현장실습1",
+      "code": "CPE9033",
+      "credits": 2,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "빅데이터분석및실습",
+      "code": "CPE9037",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "블록체인",
+      "code": "CPE9047",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "운영체제설계및실습",
+      "code": "CPE8003",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "기계학습",
+      "code": "CPE9020",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현장실습",
+      "code": "CPE9030",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "컴퓨터보안",
+      "code": "CPE9043",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "IOT시스템",
+      "code": "CPE9046",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영상처리",
+      "code": "ECE4004",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "캡스톤디자인1",
+      "code": "MSE9018",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "모바일프로그래밍응용및실습",
+      "code": "CPE9015",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기계학습응용",
+      "code": "CPE9036",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "R데이터분석입문",
+      "code": "CPE9038",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "사물인터넷프로그래밍",
+      "code": "CPE9041",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "멀티미디어시스템",
+      "code": "ECE4033",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "캡스톤디자인2",
+      "code": "MSE9019",
+      "credits": 3,
+      "note": "컴퓨터공학"
+    }
+  ]
+}

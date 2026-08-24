@@ -1,0 +1,1814 @@
+{
+  "id": "미술학과",
+  "displayName": "미술학과",
+  "defaultThresholds": {
+    "genReq": 8,
+    "genElec": 22,
+    "majorReq": 36,
+    "majorElec": 42,
+    "majorAdv": 0,
+    "genSelect": 32,
+    "total": 140,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 78,
+    "minorCredits": 30
+  },
+  "tracks": [
+    {
+      "name": "공예",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 36,
+        "majorElec": 42,
+        "majorAdv": 0,
+        "genSelect": 32,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 78,
+        "minorCredits": 30
+      }
+    },
+    {
+      "name": "서양화",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 36,
+        "majorElec": 42,
+        "majorAdv": 0,
+        "genSelect": 32,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 78,
+        "minorCredits": 30
+      }
+    },
+    {
+      "name": "시각디자인 (데이터 없음)"
+    },
+    {
+      "name": "이론",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 36,
+        "majorElec": 42,
+        "majorAdv": 0,
+        "genSelect": 32,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 78,
+        "minorCredits": 30
+      }
+    },
+    {
+      "name": "조소",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 36,
+        "majorElec": 42,
+        "majorAdv": 0,
+        "genSelect": 32,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 78,
+        "minorCredits": 30
+      }
+    },
+    {
+      "name": "한국화",
+      "thresholds": {
+        "genReq": 8,
+        "genElec": 22,
+        "majorReq": 36,
+        "majorElec": 42,
+        "majorAdv": 0,
+        "genSelect": 32,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 78,
+        "minorCredits": 30
+      }
+    }
+  ],
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "미술교육론",
+      "code": "EDA3003",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "미술교재연구및지도법",
+      "code": "EDA4003",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "미술논리및논술교육",
+      "code": "EDU0254",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "컴퓨터그래픽1",
+      "code": "FNA1078",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "컴퓨터그래픽2",
+      "code": "FNA1079",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "미술교수학습방법",
+      "code": "FNA2076",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "인체소묘1",
+      "code": "FNA2096",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "창작드로잉1",
+      "code": "FNA2119",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "색채학",
+      "code": "FNA3001",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "공예교육론",
+      "code": "FNA4138",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인체소묘2",
+      "code": "FNA2097",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "창작드로잉2",
+      "code": "FNA2120",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "미술교육프로그램개발",
+      "code": "FNA4137",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공예교육프로그램개발",
+      "code": "FNA4139",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "입체조형",
+      "code": "FNA4185",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "인물선묘1",
+      "code": "FNA3087",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "아트상품디자인1",
+      "code": "FNA4198",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인물선묘2",
+      "code": "FNA3088",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "미술과저작권",
+      "code": "FNA4146",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "아트상품디자인2",
+      "code": "FNA4199",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "한문",
+      "code": "CLT0002",
+      "credits": 3,
+      "note": "공예, 서양화, 이론, 한국화"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2,
+      "note": "공예, 서양화, 이론, 조소, 한국화"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교선",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3,
+      "note": "공예, 서양화, 이론, 조소, 한국화"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "물레성형기초1",
+      "code": "FNA1071",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "금속공예의이해1",
+      "code": "FNA4175",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "공예문양1",
+      "code": "FNA4237",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "금속표현기법1",
+      "code": "FNA4262",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "물레성형기초2",
+      "code": "FNA1072",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "금속공예의이해2",
+      "code": "FNA4176",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공예문양2",
+      "code": "FNA4238",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "금속표현기법2",
+      "code": "FNA4263",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "공예교수학습방법",
+      "code": "FNA2077",
+      "credits": 2,
+      "note": "공예"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "도자기초1",
+      "code": "FNA2109",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "금속기초1",
+      "code": "FNA2117",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "산업도자1",
+      "code": "FNA4177",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "산업금속1",
+      "code": "FNA4240",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "도자조형1",
+      "code": "FNA4264",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "도자기초2",
+      "code": "FNA2108",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "금속기초2",
+      "code": "FNA2115",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산업도자2",
+      "code": "FNA4178",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산업금속2",
+      "code": "FNA4242",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "도자조형2",
+      "code": "FNA4265",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "금속기법1",
+      "code": "FNA3108",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "도자기법1",
+      "code": "FNA3115",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "산업과공예1",
+      "code": "FNA4243",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "공간과장식1",
+      "code": "FNA4244",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "공간디자인1",
+      "code": "FNA4245",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "금속기법2(캡스톤디자인)",
+      "code": "FNA4164",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "도자기법2(캡스톤디자인)",
+      "code": "FNA4165",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산업과공예2",
+      "code": "FNA4246",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공간과장식2",
+      "code": "FNA4247",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공간디자인2",
+      "code": "FNA4248",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "도자기법3",
+      "code": "FNA4100",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "금속기법3",
+      "code": "FNA4103",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "공예와문화",
+      "code": "FNA4249",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "산업과공예3",
+      "code": "FNA4250",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "공간과장식3",
+      "code": "FNA4251",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "금속기법4(캡스톤디자인)",
+      "code": "FNA4171",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "도자기법4(캡스톤디자인)",
+      "code": "FNA4172",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산업과공예4",
+      "code": "FNA4252",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공간과장식4",
+      "code": "FNA4253",
+      "credits": 3,
+      "note": "공예"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "수채화1",
+      "code": "FNA1081",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회화기초1",
+      "code": "FNA2094",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "재료학1",
+      "code": "FNA4144",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "드로잉1",
+      "code": "FNA4224",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수채화2",
+      "code": "FNA1082",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회화기초2",
+      "code": "FNA2095",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "재료학2",
+      "code": "FNA4145",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "드로잉2",
+      "code": "FNA4225",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회화실기1",
+      "code": "FNA3089",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "판화1",
+      "code": "FNA3093",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회화창작기초1",
+      "code": "FNA4205",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회화실기2",
+      "code": "FNA3090",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "판화2",
+      "code": "FNA3094",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회화창작기초2",
+      "code": "FNA4206",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회화실기3",
+      "code": "FNA3091",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회화복원1",
+      "code": "FNA4087",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털창작기법1",
+      "code": "FNA4207",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "매체표현기법1",
+      "code": "FNA4258",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현대회화세미나1",
+      "code": "FNA4260",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회화복원2",
+      "code": "FNA4088",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회화실기4(캡스톤디자인)",
+      "code": "FNA4151",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "디지털창작기법2",
+      "code": "FNA4208",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "매체표현기법2",
+      "code": "FNA4259",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현대회화세미나2",
+      "code": "FNA4261",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회화기법1",
+      "code": "FNA4085",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회화창작1",
+      "code": "FNA4114",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회화창작2",
+      "code": "FNA4115",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회화표현기법1",
+      "code": "FNA4122",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회화기법2",
+      "code": "FNA4086",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회화표현기법2",
+      "code": "FNA4123",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회화창작3(캡스톤디자인)",
+      "code": "FNA4152",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회화창작4(캡스톤디자인)",
+      "code": "FNA4153",
+      "credits": 3,
+      "note": "서양화"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "미술과문화",
+      "code": "FNA1040",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "서양미술사1",
+      "code": "FNA2001",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "서양미술사2",
+      "code": "FNA2004",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "미술감상",
+      "code": "FNA4017",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영상매체의이해",
+      "code": "FNA1080",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "미술사회학",
+      "code": "FNA2053",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현대조형론",
+      "code": "FNA2127",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "한국미술사",
+      "code": "FNA3002",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "미술관학",
+      "code": "FNA3032",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "미학사",
+      "code": "FNA2036",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "동서미술비교론",
+      "code": "FNA2047",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "예술과마케팅론",
+      "code": "FNA2126",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현대미술론",
+      "code": "FNA3004",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국회화사",
+      "code": "FNA3044",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "조선회화사",
+      "code": "FNA2065",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영상미술론",
+      "code": "FNA3051",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현대미학",
+      "code": "FNA3121",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "한국근현대미술론",
+      "code": "FNA4033",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "시각문화예술론",
+      "code": "FNA4254",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "동양미술사",
+      "code": "FNA3011",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "설치미술론",
+      "code": "FNA3050",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "미술사방법론",
+      "code": "FNA3082",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현대미술담론연구",
+      "code": "FNA4036",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현대미술비평론",
+      "code": "FNA4032",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "미술심리학",
+      "code": "FNA4034",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "작가론연구",
+      "code": "FNA4120",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전시기획론",
+      "code": "FNA4121",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "미술경영론",
+      "code": "FNA3033",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "예술과철학",
+      "code": "FNA3046",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "미술치료이론",
+      "code": "FNA4053",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "미술원서강독",
+      "code": "FNA4058",
+      "credits": 3,
+      "note": "이론"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "논리학",
+      "code": "CLT0591",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "소조기초1",
+      "code": "FNA1084",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "창작조형",
+      "code": "FNA4256",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털조형1",
+      "code": "FNA4257",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "소조기초2",
+      "code": "FNA1086",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "한국조형과문화",
+      "code": "FNA4187",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "디지털조형2",
+      "code": "FNA4255",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "인체소조1",
+      "code": "FNA2128",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "조각론1",
+      "code": "FNA2144",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실용미술해부학",
+      "code": "FNA4188",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영상미디어표현연구1",
+      "code": "FNA4231",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "복합매체기법연구1",
+      "code": "FNA4232",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인체소조2",
+      "code": "FNA2133",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "금속조각기법연구",
+      "code": "FNA2134",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현장미술특강",
+      "code": "FNA2135",
+      "credits": 2,
+      "note": "조소"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "조각론2",
+      "code": "FNA2145",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영상미디어표현연구2",
+      "code": "FNA4233",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "인체소조3",
+      "code": "FNA3122",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "석조각기법연구",
+      "code": "FNA3123",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현대미술비평",
+      "code": "FNA3126",
+      "credits": 2,
+      "note": "조소"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "컴퓨터와평면조형(영상평면설계)",
+      "code": "FNA4190",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실용미술연구1(부조기법)",
+      "code": "FNA4234",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인체소조4(캡스톤디자인)",
+      "code": "FNA4158",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "컴퓨터와입체조형(영상입체설계)",
+      "code": "FNA4191",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "복합매체기법연구2",
+      "code": "FNA4235",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "실용미술연구2(도조기법)",
+      "code": "FNA4236",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "소조실기1",
+      "code": "FNA4124",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "창작조형연구1",
+      "code": "FNA4125",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영상매체연구1",
+      "code": "FNA4201",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "조소작품해석론1",
+      "code": "FNA4202",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "소조실기2(캡스톤디자인)",
+      "code": "FNA4160",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "창작조형연구2(캡스톤디자인)",
+      "code": "FNA4162",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영상매체연구2",
+      "code": "FNA4203",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "조소작품해석론2",
+      "code": "FNA4204",
+      "credits": 3,
+      "note": "조소"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "한국화기초1",
+      "code": "FNA1089",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "사군자1",
+      "code": "FNA4192",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "기초조형과한국화재료기법1",
+      "code": "FNA4213",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "한국화기초2",
+      "code": "FNA1090",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "한국화론",
+      "code": "FNA1091",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "사군자2",
+      "code": "FNA4193",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기초조형과한국화재료기법2",
+      "code": "FNA4214",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "채색화기초1",
+      "code": "FNA2089",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "수묵인물화1",
+      "code": "FNA2139",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "서예1",
+      "code": "FNA4209",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "수묵드로잉1",
+      "code": "FNA4211",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "채색화기초2",
+      "code": "FNA2091",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수묵인물화2",
+      "code": "FNA2140",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "서예2",
+      "code": "FNA4210",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수묵드로잉2",
+      "code": "FNA4212",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "수묵화실기1",
+      "code": "FNA3083",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "채색화실기1",
+      "code": "FNA3084",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "전통미술과미디어기법1",
+      "code": "FNA4215",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "회화복원과민화기법1",
+      "code": "FNA4217",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수묵화실기2(캡스톤디자인)",
+      "code": "FNA4147",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "채색화실기2(캡스톤디자인)",
+      "code": "FNA4148",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "전통미술과미디어기법2",
+      "code": "FNA4216",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회화복원과민화기법2",
+      "code": "FNA4218",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "한국화기법1",
+      "code": "FNA4083",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "한국화창작과비평1",
+      "code": "FNA4200",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "졸업작품연구1",
+      "code": "FNA4219",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "졸업작품연구2",
+      "code": "FNA4220",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현대한국화론",
+      "code": "FNA4223",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "한국화창작과비평2",
+      "code": "FNA2141",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "한국화기법2",
+      "code": "FNA4084",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "졸업작품연구3",
+      "code": "FNA4221",
+      "credits": 3,
+      "note": "한국화"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "졸업작품연구4",
+      "code": "FNA4222",
+      "credits": 3,
+      "note": "한국화"
+    }
+  ]
+}

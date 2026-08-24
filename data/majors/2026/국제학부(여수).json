@@ -1,0 +1,1087 @@
+{
+  "id": "국제학부(여수)",
+  "displayName": "국제학부(여수)",
+  "defaultThresholds": {
+    "genReq": 12,
+    "genElec": 18,
+    "majorReq": 6,
+    "majorElec": 33,
+    "majorAdv": 21,
+    "genSelect": 40,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 21
+  },
+  "tracks": [
+    {
+      "name": "영어영문학 (데이터 없음)",
+      "thresholds": {
+        "genReq": 12,
+        "genElec": 18,
+        "majorReq": 6,
+        "majorElec": 33,
+        "majorAdv": 21,
+        "genSelect": 40,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 39,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "영어학",
+      "thresholds": {
+        "genReq": 3,
+        "genElec": 27,
+        "majorReq": 0,
+        "majorElec": 39,
+        "majorAdv": 21,
+        "genSelect": 40,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 39,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "일본학",
+      "thresholds": {
+        "genReq": 6,
+        "genElec": 24,
+        "majorReq": 9,
+        "majorElec": 30,
+        "majorAdv": 21,
+        "genSelect": 40,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 39,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "중국학",
+      "thresholds": {
+        "genReq": 3,
+        "genElec": 27,
+        "majorReq": 12,
+        "majorElec": 27,
+        "majorAdv": 21,
+        "genSelect": 40,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 39,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "한중문화학 (데이터 없음)"
+    }
+  ],
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영미문화의이해",
+      "code": "ELL6003",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영어회화1",
+      "code": "ELL7008",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현대영어의이해",
+      "code": "ELL6002",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영어어휘연습",
+      "code": "ELL8008",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "논리학",
+      "code": "CLT0591",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영어학의이해",
+      "code": "ELL7007",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영어듣기1",
+      "code": "ELL7011",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "미디어영어",
+      "code": "ELL7012",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관광영어(캡스톤디자인)",
+      "code": "ELL7016",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "통역입문",
+      "code": "ELL9038",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영어연극",
+      "code": "ELL9058",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영어발음",
+      "code": "ELL9067",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영국문학개관",
+      "code": "ELL3007",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영문법",
+      "code": "ELL7004",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영어회화2",
+      "code": "ELL7009",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영어듣기2",
+      "code": "ELL9010",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "번역입문",
+      "code": "ELL9039",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "미국문학개관",
+      "code": "ELL3013",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영작문1",
+      "code": "ELL7010",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "미국의사회와문화",
+      "code": "ELL8001",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영어회화3",
+      "code": "ELL8009",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영어의미와사용",
+      "code": "ELL9035",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영한순차통역",
+      "code": "ELL9036",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "바다와문학",
+      "code": "ELL9064",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영미소설의이해",
+      "code": "ELL3008",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영어구문론",
+      "code": "ELL7013",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영어번역연습",
+      "code": "ELL8007",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영작문2",
+      "code": "ELL8010",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "비지니스영어1",
+      "code": "ELL8017",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "단편소설창작",
+      "code": "ELL9055",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영어교육의이해",
+      "code": "ELL9057",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영어통사론",
+      "code": "ELL3024",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영어발표연습",
+      "code": "ELL9004",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "비지니스영어2",
+      "code": "ELL9011",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "한영순차통역",
+      "code": "ELL9037",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "영미아동청소년문학",
+      "code": "ELL9066",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영작문3",
+      "code": "ELL8012",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "시사영어",
+      "code": "ELL9003",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인터뷰영어",
+      "code": "ELL9005",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영어읽기",
+      "code": "ELL9040",
+      "credits": 3,
+      "note": "영어학"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생활일본어",
+      "code": "CLT0011",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "미디어로보는일본문학과감성",
+      "code": "CLT0830",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "일본학입문",
+      "code": "JLL7007",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "일본어회화입문1",
+      "code": "JLL9059",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "일본어문법1",
+      "code": "JLL7003",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "일본어회화입문2",
+      "code": "JLL9049",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "일본어청취연습",
+      "code": "JLL2011",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "일본어문법2",
+      "code": "JLL7004",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초급일본어회화",
+      "code": "JLL7009",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관광일본어연습",
+      "code": "JLL9017",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "일본전근대사",
+      "code": "JLL9066",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "일본문화강독",
+      "code": "JLL4002",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "일본어구문연습",
+      "code": "JLL9045",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "일본근현대사와한일관계",
+      "code": "JLL9060",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중급일본어회화1",
+      "code": "JLL9067",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초급일본어작문",
+      "code": "JLL9070",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "일본어독해",
+      "code": "JLL1006",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실용일본어",
+      "code": "JLL8016",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "현대일본의정치와사회",
+      "code": "JLL9057",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "취업을위한일본어문서작성",
+      "code": "JLL9064",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중급일본어회화2",
+      "code": "JLL9068",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중급일본어작문",
+      "code": "JLL9071",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "일본경제의이해",
+      "code": "JLL8004",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "일본문학의이해",
+      "code": "JLL8005",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "비즈니스일본어",
+      "code": "JLL8013",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현대일본사회와대중문화",
+      "code": "JLL9065",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "고급일본어회화",
+      "code": "JLL9069",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "고급일본어작문",
+      "code": "JLL9072",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "유통실무일본어",
+      "code": "JLL9075",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "시사일본어",
+      "code": "JLL4001",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "일본어통.번역연습",
+      "code": "JLL9005",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "일본연극과미술감상",
+      "code": "JLL9051",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "취업을위한일본어인터뷰",
+      "code": "JLL9061",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "한일비즈니스실무",
+      "code": "JLL9063",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "일본어학의이해",
+      "code": "JLL9006",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "일본문학스토리텔링과문화관광산업",
+      "code": "JLL9050",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "현대일본어특강",
+      "code": "JLL9058",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "문화와유적으로보는일본기행",
+      "code": "JLL9062",
+      "credits": 3,
+      "note": "일본학"
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "기초중국어",
+      "code": "CLT0008",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중국어초급회화",
+      "code": "CHS6002",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중국문화의이해",
+      "code": "CHS7018",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "",
+      "title": "초급중국어어휘",
+      "code": "CHS9030",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국어초급회화2",
+      "code": "CHS6013",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국어어법",
+      "code": "CHS6014",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중국어중급회화",
+      "code": "CHS7022",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중국어독해",
+      "code": "CHS7030",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중급중국어어휘",
+      "code": "CHS9031",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중국어드라마교실",
+      "code": "CHS9043",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "초급HSK",
+      "code": "CHS6007",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국어학특강",
+      "code": "CHS7005",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "영화로배우는중국어",
+      "code": "CHS7013",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국고전시가감상",
+      "code": "CHS8004",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "동서문화교류사",
+      "code": "CHS9033",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국어중급회화2",
+      "code": "CLL3038",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중국어작문1",
+      "code": "CHS8011",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중국시사강독",
+      "code": "CHS8030",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "실전HSK",
+      "code": "CHS9041",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "스크린에비친중국역사",
+      "code": "CHS9044",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중국어고급회화",
+      "code": "CLL4004",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국어작문2",
+      "code": "CHS8012",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국과화교",
+      "code": "CHS8018",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국어통번역",
+      "code": "CHS8021",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국문학사",
+      "code": "CHS9034",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국철학의이해",
+      "code": "CHS9035",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중국신문읽기",
+      "code": "CHS9012",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중국지역학특강",
+      "code": "CHS9015",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "관광통역중국어",
+      "code": "CHS9038",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "중국어연극",
+      "code": "CHS9042",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "중국어인터뷰실습",
+      "code": "CHS9011",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "통상실무중국어",
+      "code": "CHS9013",
+      "credits": 3,
+      "note": "중국학"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "동아시아이슈다루기",
+      "code": "CHS9045",
+      "credits": 3,
+      "note": "중국학"
+    }
+  ]
+}

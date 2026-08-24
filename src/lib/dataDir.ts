@@ -7,8 +7,11 @@
  *   data/교양/index.json          — GenEduIndexEntry[] (입학연도 버전 목록).
  *   data/교양/<dir>/rules.json    — GenEduRules (영역 의무이수 + genMin/genMax).
  *   data/교양/<dir>/<sem>.json    — one semester's 교양 offering list (Course[]).
- *   data/majors/index.json        — CatalogIndexEntry[] (selectable majors).
- *   data/majors/<file>.json       — one MajorCatalog per department.
+ *   data/majors/2026/index.json        — CatalogIndexEntry[] (주전공 selectable majors).
+ *   data/majors/2026/<file>.json       — one MajorCatalog per department.
+ *   data/majors/2026/연계전공/index.json — CatalogIndexEntry[] (연계전공-only list;
+ *                                         학칙 §50② — 부/복수/연계 행에서만 선택 가능).
+ *   data/majors/2026/연계전공/<file>.json — one MajorCatalog per 연계전공.
  *   data/마이크로디그리.json        — 마이크로디그리 catalog (MicroDegreeCatalog).
  *
  * These functions use `node:fs`, so they run in the CLI / build scripts only —
@@ -42,8 +45,14 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 /** Absolute path to the repo-root `data/` directory. */
 export const DATA_DIR = resolve(__dirname, '../../data');
 
-/** Absolute path to the `data/majors/` directory. */
-export const MAJORS_DIR = resolve(DATA_DIR, 'majors');
+/** Catalog year (교육과정 편성 연도). Catalogs live under `data/majors/<year>/`. */
+export const MAJORS_YEAR = '2026';
+
+/** Absolute path to the current-year `data/majors/2026/` directory. */
+export const MAJORS_DIR = resolve(DATA_DIR, 'majors', MAJORS_YEAR);
+
+/** Absolute path to the `data/majors/2026/연계전공/` directory (연계전공 catalogs). */
+export const LINKED_MAJORS_DIR = resolve(MAJORS_DIR, '연계전공');
 
 /** Absolute path to the `data/교양/` directory (versioned 교양 data). */
 export const GEN_EDU_DIR = resolve(DATA_DIR, '교양');
@@ -83,7 +92,7 @@ export function loadGenEdu(entryYear: number): GenEduVersionData {
   };
 }
 
-/** Loads the major catalog index from `data/majors/index.json`. */
+/** Loads the major catalog index from `data/majors/2026/index.json`. */
 export function loadCatalogIndex(): CatalogIndexEntry[] {
   return readJson<CatalogIndexEntry[]>(resolve(MAJORS_DIR, 'index.json'));
 }
@@ -91,6 +100,23 @@ export function loadCatalogIndex(): CatalogIndexEntry[] {
 /** Loads + validates a single major catalog by its index entry. */
 export function loadCatalog(entry: CatalogIndexEntry): MajorCatalog {
   const raw = readJson<unknown>(resolve(MAJORS_DIR, entry.file));
+  return assertCatalog(raw, entry.file);
+}
+
+/**
+ * Loads the 연계전공 index from `data/majors/2026/연계전공/index.json`. 연계전공 are
+ * selectable only in the 부/복수/연계 rows (학칙 §50② — a 연계전공 needs a 주전공
+ * and cannot stand alone), so they live apart from the 주전공-eligible majors.
+ */
+export function loadLinkedCatalogIndex(): CatalogIndexEntry[] {
+  return readJson<CatalogIndexEntry[]>(
+    resolve(LINKED_MAJORS_DIR, 'index.json'),
+  );
+}
+
+/** Loads + validates a single 연계전공 catalog by its index entry. */
+export function loadLinkedCatalog(entry: CatalogIndexEntry): MajorCatalog {
+  const raw = readJson<unknown>(resolve(LINKED_MAJORS_DIR, entry.file));
   return assertCatalog(raw, entry.file);
 }
 

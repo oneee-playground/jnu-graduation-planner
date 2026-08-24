@@ -1,0 +1,876 @@
+{
+  "id": "화학공학부",
+  "displayName": "화학공학부",
+  "defaultThresholds": {
+    "genReq": 28,
+    "genElec": 12,
+    "majorReq": 42,
+    "majorElec": 8,
+    "majorAdv": 21,
+    "genSelect": 29,
+    "total": 140,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 50,
+    "minorCredits": 30
+  },
+  "tracks": [
+    {
+      "name": "광·전자화학공학 (데이터 없음)"
+    },
+    {
+      "name": "물질화학공학 (데이터 없음)"
+    },
+    {
+      "name": "생물화학공학 (데이터 없음)"
+    },
+    {
+      "name": "응용화학공학 (데이터 없음)"
+    },
+    {
+      "name": "화공소재",
+      "thresholds": {
+        "genReq": 28,
+        "genElec": 12,
+        "majorReq": 42,
+        "majorElec": 8,
+        "majorAdv": 21,
+        "genSelect": 29,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 50,
+        "minorCredits": 30
+      }
+    },
+    {
+      "name": "화공안전",
+      "thresholds": {
+        "genReq": 28,
+        "genElec": 12,
+        "majorReq": 42,
+        "majorElec": 8,
+        "majorAdv": 21,
+        "genSelect": 29,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 50,
+        "minorCredits": 30
+      }
+    },
+    {
+      "name": "화학공정",
+      "thresholds": {
+        "genReq": 28,
+        "genElec": 12,
+        "majorReq": 42,
+        "majorElec": 8,
+        "majorAdv": 21,
+        "genSelect": 29,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 50,
+        "minorCredits": 30
+      }
+    },
+    {
+      "name": "화학공학 (데이터 없음)"
+    }
+  ],
+  "courses": [
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "수학1",
+      "code": "CLT0082",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반화학1",
+      "code": "CLT0084",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "화학실험1",
+      "code": "CLT0089",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "일반물리1",
+      "code": "CLT0095",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "창의설계입문",
+      "code": "ENV1003",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "수학2",
+      "code": "CLT0083",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "일반화학2",
+      "code": "CLT0085",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "화학실험2",
+      "code": "CLT0090",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "일반물리2",
+      "code": "CLT0096",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "생활응용컴퓨터",
+      "code": "CLT0670",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "공정계산1",
+      "code": "CHE1001",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "이동조작1",
+      "code": "CHE2001",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "화공기초실험1",
+      "code": "CHE2002",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "MATLAB프로그래밍",
+      "code": "CHE2030",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "물리화학1",
+      "code": "CHM2001",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "공업수학1",
+      "code": "ENG1002",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "유기화학1",
+      "code": "FST2010",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "공정계산2",
+      "code": "CHE1002",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "화공기초실험2",
+      "code": "CHE2004",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "이동조작2",
+      "code": "CHE2006",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "화공기초설계(어드벤쳐디자인)",
+      "code": "CHE9039",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "물리화학2",
+      "code": "CHM2002",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "공업수학2",
+      "code": "ENG2001",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "유기화학2",
+      "code": "FST2011",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "산학연특강1",
+      "code": "CHE9025",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화학공학현장실습1",
+      "code": "CHE9027",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화공품질관리",
+      "code": "CHE9037",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산학연특강2",
+      "code": "CHE9026",
+      "credits": 1,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "화학공학현장실습2",
+      "code": "CHE9028",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "계면화학",
+      "code": "ACH3005",
+      "credits": 3,
+      "note": "화공소재"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "반응공학",
+      "code": "ACH3008",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "분리공정",
+      "code": "ACH3023",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "무기화학",
+      "code": "CHE3049",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "광공학개론",
+      "code": "CHE3053",
+      "credits": 3,
+      "note": "화공소재"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화공실험",
+      "code": "CHE3096",
+      "credits": 2,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화공열역학",
+      "code": "CHE9023",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "재료과학",
+      "code": "ENG1004",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공정제어",
+      "code": "ACH3025",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "고분자화학",
+      "code": "CHE2009",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "전기화학",
+      "code": "CHE3015",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "무기재료",
+      "code": "CHE3041",
+      "credits": 3,
+      "note": "화공소재, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "분리정제공정",
+      "code": "CHE3090",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "연소및방폭공학",
+      "code": "CHE3095",
+      "credits": 3,
+      "note": "화공소재, 화공안전"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "화공수치해석",
+      "code": "CHE4114",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "비균일반응공학",
+      "code": "CHE9020",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공정열역학",
+      "code": "CHE9021",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공정제어계해석",
+      "code": "CHE9024",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "화공소재실험",
+      "code": "CHE9030",
+      "credits": 2,
+      "note": "화공소재"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "탄소재료공학",
+      "code": "CHE9032",
+      "credits": 3,
+      "note": "화공소재"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "에너지응용기술프로그래밍",
+      "code": "CHE9043",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "반도체공정및안전",
+      "code": "CHE9047",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "유기합성",
+      "code": "CHM4016",
+      "credits": 3,
+      "note": "화공소재"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화공안전공학",
+      "code": "ACH4029",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "고분자재료",
+      "code": "CHE3014",
+      "credits": 3,
+      "note": "화공소재"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "플랜트안전설비",
+      "code": "CHE4119",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화공소재설계",
+      "code": "CHE9029",
+      "credits": 3,
+      "note": "화공소재"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "고분자가공공정",
+      "code": "CHE9031",
+      "credits": 3,
+      "note": "화공소재"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "에너지공정기술프로그래밍",
+      "code": "CHE9042",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화학공학종합설계",
+      "code": "CHE9046",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "AI공정데이터마이닝",
+      "code": "CHE9048",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "파이썬으로여는화공AI",
+      "code": "CHE9049",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "기기분석",
+      "code": "ENG2002",
+      "credits": 3,
+      "note": "화공소재, 화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "촉매화학",
+      "code": "ACH4021",
+      "credits": 3,
+      "note": "화공소재"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생물화학공학",
+      "code": "CHE3026",
+      "credits": 3,
+      "note": "화공소재, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "반도체제조공정",
+      "code": "CHE4051",
+      "credits": 3,
+      "note": "화공소재, 화공안전"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "디스플레이공학",
+      "code": "CHE4058",
+      "credits": 3,
+      "note": "화공소재"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "반도체.광소자공학",
+      "code": "CHE4099",
+      "credits": 3,
+      "note": "화공소재, 화공안전"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "석유화학공업",
+      "code": "ACH4028",
+      "credits": 3,
+      "note": "화공안전, 화학공정"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "환경안전전과정평가",
+      "code": "CHE9044",
+      "credits": 3,
+      "note": "화공안전"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "에너지공학",
+      "code": "CHE3013",
+      "credits": 3,
+      "note": "화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화학공정설계",
+      "code": "CHE4016",
+      "credits": 3,
+      "note": "화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "특허기반R&D",
+      "code": "CHE4121",
+      "credits": 3,
+      "note": "화공안전"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화공심화실험",
+      "code": "CHE9022",
+      "credits": 2,
+      "note": "화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "환경공학",
+      "code": "CVE3014",
+      "credits": 3,
+      "note": "화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "경제성공학",
+      "code": "IDE2013",
+      "credits": 3,
+      "note": "화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기술경영과창업",
+      "code": "CHE3086",
+      "credits": 3,
+      "note": "화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "에너지저장시스템공학",
+      "code": "CHE4108",
+      "credits": 3,
+      "note": "화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "화공설비",
+      "code": "CHE4109",
+      "credits": 3,
+      "note": "화공안전"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "공정위험성평가",
+      "code": "CHE4118",
+      "credits": 3,
+      "note": "화공안전, 화학공정"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "산업안전법규",
+      "code": "CHE4122",
+      "credits": 3,
+      "note": "화공안전"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "유기반응론",
+      "code": "CHE4024",
+      "credits": 3,
+      "note": "화학공정"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "화공기술과특허",
+      "code": "CHE4116",
+      "credits": 3,
+      "note": "화학공정"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "분체공학",
+      "code": "ACH4023",
+      "credits": 3,
+      "note": "화학공정"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "이동현상론",
+      "code": "CHE4002",
+      "credits": 3,
+      "note": "화학공정"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "촉매공학",
+      "code": "CHE4025",
+      "credits": 3,
+      "note": "화학공정"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "품질관리",
+      "code": "IDE3020",
+      "credits": 3,
+      "note": "화학공정"
+    }
+  ]
+}

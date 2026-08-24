@@ -1,0 +1,728 @@
+{
+  "id": "의공학부(여수)",
+  "displayName": "의공학부(여수)",
+  "defaultThresholds": {
+    "genReq": 11,
+    "genElec": 19,
+    "majorReq": 15,
+    "majorElec": 36,
+    "majorAdv": 21,
+    "genSelect": 38,
+    "total": 140,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 51,
+    "minorCredits": 21
+  },
+  "tracks": [
+    {
+      "name": "디지털헬스케어",
+      "thresholds": {
+        "genReq": 11,
+        "genElec": 19,
+        "majorReq": 15,
+        "majorElec": 36,
+        "majorAdv": 21,
+        "genSelect": 38,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 51,
+        "minorCredits": 21
+      }
+    },
+    {
+      "name": "바이오헬스케어",
+      "thresholds": {
+        "genReq": 11,
+        "genElec": 19,
+        "majorReq": 15,
+        "majorElec": 36,
+        "majorAdv": 21,
+        "genSelect": 38,
+        "total": 140,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 51,
+        "minorCredits": 21
+      }
+    }
+  ],
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생활영어1",
+      "code": "CLT0666",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "의공학개론",
+      "code": "BME6001",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "수학1",
+      "code": "CLT0082",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "교양컴퓨터",
+      "code": "HME1002",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "의학용어",
+      "code": "BME6002",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "인체구조와기능1",
+      "code": "BME6005",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "의공학자를위한윤리",
+      "code": "BME6006",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "디지털공학",
+      "code": "BME7007",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "공업수학",
+      "code": "ENG1001",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "회로이론및실습",
+      "code": "BME7008",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "인체구조와기능2",
+      "code": "BME7016",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "의용계측공학1",
+      "code": "BME8023",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "확률및통계",
+      "code": "ENV1001",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "의용프로그래밍입문및실습",
+      "code": "HME1004",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "헬스케어미래산업과혁신창업",
+      "code": "HME1005",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "의용계측공학2",
+      "code": "BME8024",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "임상의학통계",
+      "code": "HME1006",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "MATLAB프로그래밍및실습",
+      "code": "BME7015",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "의료기기학",
+      "code": "BME8025",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "의료안전및법규",
+      "code": "HME5006",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "임상의학이해",
+      "code": "BME6004",
+      "credits": 2,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "컴퓨터구조",
+      "code": "CIS2004",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "신호및시스템",
+      "code": "ECE2003",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "회로이론응용및실습",
+      "code": "HME7001",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "의용프로그래밍및실습",
+      "code": "HME7002",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "선형대수",
+      "code": "HME7003",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "컴퓨터네트워크",
+      "code": "ECE3026",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털신호처리",
+      "code": "ECE3030",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "오픈소스입문",
+      "code": "HME8001",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "고급의용프로그래밍및실습",
+      "code": "HME8002",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "데이터과학입문",
+      "code": "HME8003",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생체신호처리및실습",
+      "code": "BME8021",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "모바일프로그래밍및실습",
+      "code": "BME8026",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "헬스케어현장실습1",
+      "code": "HME1007",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "마이크로컨트롤러실습",
+      "code": "HME8004",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "의용메카트로닉스",
+      "code": "HME8005",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인공신경망입문",
+      "code": "HME8006",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "의료패턴인식",
+      "code": "HME8007",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "디지털헬스",
+      "code": "BME8035",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "헬스케어현장실습2",
+      "code": "HME1008",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "의료인공지능",
+      "code": "HME9002",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "메디컬데이터해석",
+      "code": "HME9003",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "IoMT시스템설계및실습(캡스톤)",
+      "code": "HME9007",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "캡스톤디자인1",
+      "code": "MSE9018",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "헬스케어현장실습3",
+      "code": "HME1009",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "뉴로사이언스",
+      "code": "HME9004",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "헬스케어정보시스템",
+      "code": "HME9005",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "헬스케어메디컬빅데이터",
+      "code": "HME9006",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "의료영상처리및실습(캡스톤디자인)",
+      "code": "HME9008",
+      "credits": 3,
+      "note": "디지털헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "캡스톤디자인2",
+      "code": "MSE9019",
+      "credits": 3,
+      "note": "공통"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생체재료",
+      "code": "CHE4037",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생화학",
+      "code": "CHM1002",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "분석화학",
+      "code": "CHM2003",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "유전공학",
+      "code": "GEN2003",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "세포신호전달학",
+      "code": "HME3001",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "의료용고분자",
+      "code": "ACH4079",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "유기화학",
+      "code": "CHM2008",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "바이러스생명공학",
+      "code": "HME4003",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "세포및동물실험학",
+      "code": "HME4005",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "바이오분석기기",
+      "code": "HME4009",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "면역학",
+      "code": "BIO3053",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "3D프린팅및바이오가공기술(캡스톤디자인실습)",
+      "code": "BME8037",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "약물전달학",
+      "code": "BME9008",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "의약품기기분석및실습",
+      "code": "HME4002",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "바이오센서공학",
+      "code": "HME4010",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "방사선계측이론및실습(캡스톤디자인실습)",
+      "code": "HME4012",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "생체역학",
+      "code": "BME7004",
+      "credits": 2,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "바이오인포메틱스",
+      "code": "HME5001",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "줄기세포공학및바이오리엑터",
+      "code": "HME5002",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "제제공학및실습",
+      "code": "HME5008",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "바이오멤스",
+      "code": "HME5003",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "약리독성학",
+      "code": "HME5005",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "GMP및밸리데이션",
+      "code": "HME5007",
+      "credits": 3,
+      "note": "바이오헬스케어"
+    }
+  ]
+}

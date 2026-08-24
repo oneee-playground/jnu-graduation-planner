@@ -1,0 +1,355 @@
+{
+  "id": "수산생명의학과(여수)",
+  "displayName": "수산생명의학과(여수)",
+  "defaultThresholds": {
+    "genReq": 3,
+    "genElec": 27,
+    "majorReq": 21,
+    "majorElec": 62,
+    "majorAdv": 0,
+    "genSelect": 27,
+    "total": 140,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 83,
+    "minorCredits": 45
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "과학기술글쓰기",
+      "code": "CLT0894",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수산생명의학개론",
+      "code": "ALM6004",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수서동물과생태",
+      "code": "ALM9047",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "일반화학및실험",
+      "code": "ALM9052",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산생물양식학개론",
+      "code": "ALM9051",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "유기화학및실험",
+      "code": "CHM7001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수질분석학및실험",
+      "code": "ACP8011",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "기생충학및실험",
+      "code": "ALM7016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "의학생화학및실험1",
+      "code": "ALM7024",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "미생물학및실험",
+      "code": "ALM9032",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "조직학및실험",
+      "code": "ALM9034",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수서동물해부학및실험",
+      "code": "ALM9048",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산환경과질병",
+      "code": "ALM7007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "면역학및실험",
+      "code": "ALM7020",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "분자생물학및실험",
+      "code": "ALM7021",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "의학생화학및실험2",
+      "code": "ALM7025",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "바이러스학및실험",
+      "code": "ALM7027",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산동물조직학및실험",
+      "code": "ALM7028",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "수산생물의영양과질병",
+      "code": "ALM7023",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수산동물생리학및실험",
+      "code": "ALM8014",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "어병세균학및실험",
+      "code": "ALM8016",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수산약리학및실험1",
+      "code": "ALM8029",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "해조류질병학및실험",
+      "code": "ALM9018",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "바이러스성질병학",
+      "code": "ALM9025",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "진균학및실험",
+      "code": "ALM8020",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "혈액학및실험",
+      "code": "ALM8023",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "무척추동물질병학및실험",
+      "code": "ALM9013",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "비감염성병리학및실험",
+      "code": "ALM9036",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "발생생물학및실험(캡스톤디자인)",
+      "code": "ALM9038",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산약리학및실험2(캡스톤디자인)",
+      "code": "ALM9039",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수산동물병리학및실험(캡스톤디자인)",
+      "code": "ALM9041",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수계독성학및실험",
+      "code": "ALM9022",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수산생명기초의학",
+      "code": "ALM9026",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "수산질병관리원경영과실습",
+      "code": "ALM9044",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "증례중심학습",
+      "code": "ALM9045",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "현장질병관리실습",
+      "code": "ALM9046",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수산법규",
+      "code": "ALM9049",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "스마트어류헬스케어",
+      "code": "ALM9050",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수산생명임상의학",
+      "code": "ALM9028",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "관상어질병학및실험",
+      "code": "ALM9030",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산물공중위생학(캡스톤디자인)",
+      "code": "ALM9040",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산학개론",
+      "code": "ONS8004",
+      "credits": 3
+    }
+  ]
+}

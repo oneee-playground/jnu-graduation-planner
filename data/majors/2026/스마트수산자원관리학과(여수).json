@@ -1,0 +1,395 @@
+{
+  "id": "스마트수산자원관리학과(여수)",
+  "displayName": "스마트수산자원관리학과(여수)",
+  "defaultThresholds": {
+    "genReq": 3,
+    "genElec": 27,
+    "majorReq": 15,
+    "majorElec": 33,
+    "majorAdv": 21,
+    "genSelect": 31,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 48,
+    "minorCredits": 21
+  },
+  "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "",
+      "title": "과학기술글쓰기",
+      "code": "CLT0894",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "해양환경과수산자원관리",
+      "code": "SFR0001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "스마트수산학개론",
+      "code": "SFR0060",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기초프로그램실습",
+      "code": "SFR0091",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산해양학",
+      "code": "SFR0004",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산자원생물학개론",
+      "code": "SFR0062",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "데이터사이언스개론",
+      "code": "SFR0092",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "데이터마이닝이해및실습",
+      "code": "SFR0058",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "스마트수산자원경영",
+      "code": "SFR0059",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "스마트웹프로그래밍실습",
+      "code": "SFR0065",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "생물다양성및이미지분석실습",
+      "code": "SFR0066",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "개체군및군집생태학",
+      "code": "SFR0067",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "해양조사방법론및실습",
+      "code": "SFR0007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "생물통계학및실습",
+      "code": "SFR0020",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수산자원관리정책의이해",
+      "code": "SFR0022",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "해양부유생태학및실습",
+      "code": "SFR0035",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "컴퓨터세상의이해",
+      "code": "SFR0069",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "해양생태모델의이해",
+      "code": "SFR0070",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "인공지능개론및수산응용",
+      "code": "SFR0085",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산자원학개론",
+      "code": "SFR0086",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "수산자원조사방법론및실습",
+      "code": "SFR0016",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수산동물행동학",
+      "code": "SFR0017",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "해양저서동물생태학및실습",
+      "code": "SFR0024",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "ICT기반수산자원조사실습",
+      "code": "SFR0027",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "수산자원관리법률의이해",
+      "code": "SFR0034",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "수산자원데이터처리",
+      "code": "SFR0071",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수산자원평가모델개론",
+      "code": "SFR0073",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "수산자원관리실무이해1",
+      "code": "SFR0087",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생물자원량분석및실습I",
+      "code": "SFR0042",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산자원생물정보학및실습",
+      "code": "SFR0043",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기계학습기반수산자원관리이해",
+      "code": "SFR0045",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "해양유영생물학",
+      "code": "SFR0072",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수산동물행동패턴분석(캡스톤디자인)",
+      "code": "SFR0074",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수산자원빅데이터분석및시각화",
+      "code": "SFR0075",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "수산자원관리실무이해2",
+      "code": "SFR0088",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "생물자원량분석및실습II",
+      "code": "SFR0050",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "스마트아쿠아팜개론",
+      "code": "SFR0076",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "해양생명공학및실습(캡스톤디자인)",
+      "code": "SFR0078",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "해양생태계기반수산자원모델",
+      "code": "SFR0079",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "해양생명자원데이터분석(캡스톤디자인)",
+      "code": "SFR0082",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "인공지능설계및실습",
+      "code": "SFR0089",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "글로벌수산자원관리이해",
+      "code": "SFR0049",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생태계데이터패턴분석및실습",
+      "code": "SFR0054",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "스마트아쿠아팜운용및실습(캡스톤디자인)",
+      "code": "SFR0080",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "해양응용모바일프로그램실습",
+      "code": "SFR0081",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "수산자원평가",
+      "code": "SFR0083",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "스마트블루푸드공정실습(캡스톤디자인)",
+      "code": "SFR0090",
+      "credits": 3
+    }
+  ]
+}

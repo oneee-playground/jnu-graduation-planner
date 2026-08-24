@@ -16,16 +16,40 @@ const extrasEl = document.getElementById('extra-majors');
 const addBtn = document.getElementById('add-major');
 const form = document.getElementById('gen-form');
 
+// 주전공 카탈로그(연계전공 제외). 연계전공은 별도 index(linkedIndex)로 관리하며
+// 부/복수/연계 행에서만 고를 수 있다(학칙 §50② — 단독 졸업 불가).
 let catalogIndex = [];
+// 연계전공 카탈로그. role="연계전공" 행의 드롭다운에만 쓰인다.
+let linkedIndex = [];
 
 function setStatus(msg, kind) {
   statusEl.textContent = msg;
   statusEl.className = 'status' + (kind ? ` status--${kind}` : '');
 }
 
-/** Fills a <select> with catalog options. */
-function fillCatalogOptions(select) {
-  for (const entry of catalogIndex) {
+/** All entries referenced anywhere in the form, for id→entry lookup. */
+function allEntries() {
+  return [...catalogIndex, ...linkedIndex];
+}
+
+/**
+ * The catalog list a given role may pick from:
+ *  - 연계전공 → 연계전공 index.
+ *  - 복수전공/부전공 → 주전공 카탈로그 중 부·복수 불가 학과(noSecondMajor)를 뺀 것.
+ *  - else (주전공) → 전체 주전공 카탈로그.
+ */
+function entriesForRole(role) {
+  if (role === '연계전공') return linkedIndex;
+  if (role === '복수전공' || role === '부전공') {
+    return catalogIndex.filter((e) => !e.noSecondMajor);
+  }
+  return catalogIndex;
+}
+
+/** Fills a <select> with the given catalog entries (clearing it first). */
+function fillCatalogOptions(select, entries) {
+  select.innerHTML = '';
+  for (const entry of entries) {
     const opt = document.createElement('option');
     opt.value = entry.id;
     opt.textContent = entry.displayName;
@@ -33,12 +57,13 @@ function fillCatalogOptions(select) {
   }
 }
 
-/** Returns the tracks (세부전공) of a catalog by id, fetching+caching as needed. */
+/** Returns the track (세부전공) names of a catalog by id, fetching+caching as needed. */
 async function tracksForCatalog(catalogId) {
-  const entry = catalogIndex.find((e) => e.id === catalogId);
+  const entry = allEntries().find((e) => e.id === catalogId);
   if (!entry) return [];
   const catalog = await window.JnuPlanner.loadCatalog(entry);
-  return Array.isArray(catalog.tracks) ? catalog.tracks : [];
+  // tracks are MajorTrack objects ({ name, thresholds? }); the UI only needs names.
+  return Array.isArray(catalog.tracks) ? catalog.tracks.map((t) => t.name) : [];
 }
 
 /**
@@ -73,18 +98,7 @@ function extraRow() {
   const row = document.createElement('div');
   row.className = 'major-row';
 
-  const catSel = document.createElement('select');
-  catSel.className = 'major-catalog';
-  fillCatalogOptions(catSel);
-
-  // 세부전공 (학부일 때만 보임). No label; wrapper hides as a unit.
-  const trackField = document.createElement('span');
-  trackField.className = 'major-track-field';
-  trackField.hidden = true;
-  const trackSel = document.createElement('select');
-  trackSel.className = 'major-track';
-  trackField.append(trackSel);
-
+  // 전공종류(role) 먼저 정한다 — role 이 카탈로그 목록을 결정하기 때문.
   const roleSel = document.createElement('select');
   roleSel.className = 'major-role';
   for (const role of EXTRA_ROLES) {
@@ -94,31 +108,53 @@ function extraRow() {
     roleSel.appendChild(opt);
   }
 
+  const catSel = document.createElement('select');
+  catSel.className = 'major-catalog';
+
+  // 세부전공 (학부일 때만 보임). No label; wrapper hides as a unit.
+  const trackField = document.createElement('span');
+  trackField.className = 'major-track-field';
+  trackField.hidden = true;
+  const trackSel = document.createElement('select');
+  trackSel.className = 'major-track';
+  trackField.append(trackSel);
+
   const rm = document.createElement('button');
   rm.type = 'button';
   rm.className = 'major-remove';
   rm.textContent = '삭제';
   rm.addEventListener('click', () => row.remove());
 
+  // role 변경 → 카탈로그 목록을 다시 채우고 세부전공을 재동기화.
+  roleSel.addEventListener('change', () => {
+    fillCatalogOptions(catSel, entriesForRole(roleSel.value));
+    void syncTrackField(catSel.value, trackField, trackSel, true);
+  });
   catSel.addEventListener('change', () => {
     void syncTrackField(catSel.value, trackField, trackSel, true);
   });
+
+  fillCatalogOptions(catSel, entriesForRole(roleSel.value));
   void syncTrackField(catSel.value, trackField, trackSel, true);
 
-  // Order: catalog, 세부전공, 전공종류(role), remove.
-  row.append(catSel, trackField, roleSel, rm);
+  // Order: 전공종류(role), catalog, 세부전공, remove.
+  row.append(roleSel, catSel, trackField, rm);
   return row;
 }
 
 async function init() {
   try {
     setStatus('전공 목록을 불러오는 중…');
-    catalogIndex = await window.JnuPlanner.loadCatalogIndex();
+    [catalogIndex, linkedIndex] = await Promise.all([
+      window.JnuPlanner.loadCatalogIndex(),
+      window.JnuPlanner.loadLinkedCatalogIndex(),
+    ]);
     if (catalogIndex.length === 0) {
       setStatus('등록된 전공 카탈로그가 없습니다.', 'error');
       return;
     }
-    fillCatalogOptions(primarySel);
+    // 주전공 드롭다운은 주전공 카탈로그만(연계전공은 별도 index 라 자동 제외).
+    fillCatalogOptions(primarySel, catalogIndex);
     primarySel.addEventListener('change', () => {
       void syncTrackField(
         primarySel.value,
@@ -176,7 +212,7 @@ form.addEventListener('submit', async (e) => {
     const config = await window.JnuPlanner.buildConfig(
       student,
       selections,
-      catalogIndex,
+      allEntries(),
     );
     const name = await window.JnuPlanner.generateAndDownload(config);
     setStatus(`생성 완료: ${name} 을(를) 내려받았습니다.`, 'ok');

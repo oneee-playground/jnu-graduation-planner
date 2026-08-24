@@ -22,21 +22,46 @@ export interface CatalogCourse {
   note?: string;
 }
 
+/**
+ * 세부전공(track) — 학부의 전공자율선택제 하위 전공. 트랙마다 졸업요건이 다를 수
+ * 있으므로 각 트랙이 자신의 {@link MajorTrack.thresholds}를 가진다.
+ */
+export interface MajorTrack {
+  /** 트랙 이름, e.g. "전자공학". 2026 미개설이면 "(데이터 없음)" 접미어가 붙는다. */
+  name: string;
+  /**
+   * 트랙별 졸업소요학점. 생략 시 소속 카탈로그의 {@link MajorCatalog.defaultThresholds}
+   * 로 대체된다. (근거: [별표 1] 학부(과)별 졸업소요학점 구성표.)
+   */
+  thresholds?: MajorThresholds;
+}
+
 /** One selectable major catalog (JSON file under website/data/majors/). */
 export interface MajorCatalog {
   /** Stable slug, e.g. "electronic-engineering". Used to build a major key. */
   id: string;
   /** Human display name, e.g. "전자컴퓨터공학부". */
   displayName: string;
-  /** Default graduation thresholds (form-overridable). */
+  /**
+   * Default graduation thresholds (form-overridable). For a 학부 whose tracks
+   * carry their own {@link MajorTrack.thresholds}, this is the fallback used
+   * when the selected track has none (typically the first data-bearing track).
+   */
   defaultThresholds: MajorThresholds;
   /**
    * 세부전공 목록. Present only for a 학부 (division with self-selected tracks,
    * 전공자율선택제); omit or empty for a single 학과. When present, a course's
    * {@link CatalogCourse.note} names the owning track(s) (or "공통"), and the
    * user picks one track whose 전필 (plus 공통) become the required courses.
+   * 각 트랙은 자신의 졸업요건({@link MajorTrack.thresholds})을 함께 담는다.
    */
-  tracks?: string[];
+  tracks?: MajorTrack[];
+  /**
+   * 부·복수·연계전공 이수 대상에서 제외되는 학과(학칙 §50①, 이수 지침 §2 — 간호·수의·
+   * 약학·의과·치전·자율전공학부·창의융합학부 등)이면 true. 이 학과는 주전공으로만
+   * 선택할 수 있고, 부/복수/연계 행의 드롭다운에는 나타나지 않는다.
+   */
+  noSecondMajor?: boolean;
   /** 교육과정 course list. */
   courses: CatalogCourse[];
 }
@@ -47,6 +72,9 @@ export interface CatalogIndexEntry {
   displayName: string;
   /** Path (relative to the index) to the catalog JSON. */
   file: string;
+  /** Mirrors {@link MajorCatalog.noSecondMajor} so the UI can filter the
+   * 부/복수/연계 dropdown without fetching each catalog. */
+  noSecondMajor?: boolean;
 }
 
 /** Validates the shape of a parsed catalog object, throwing on malformation. */
@@ -64,11 +92,27 @@ export function assertCatalog(value: unknown, source: string): MajorCatalog {
   if (!Array.isArray(c.courses)) {
     throw new Error(`Malformed catalog (${source}): courses is not an array`);
   }
-  if (
-    c.tracks !== undefined &&
-    (!Array.isArray(c.tracks) || c.tracks.some((t) => typeof t !== 'string'))
-  ) {
-    throw new Error(`Malformed catalog (${source}): tracks must be string[]`);
+  if (c.tracks !== undefined) {
+    if (!Array.isArray(c.tracks)) {
+      throw new Error(`Malformed catalog (${source}): tracks must be an array`);
+    }
+    for (const t of c.tracks) {
+      if (!t || typeof t !== 'object' || typeof t.name !== 'string') {
+        throw new Error(
+          `Malformed catalog (${source}): each track needs a string name`,
+        );
+      }
+      if (t.thresholds !== undefined && typeof t.thresholds !== 'object') {
+        throw new Error(
+          `Malformed catalog (${source}): track "${t.name}" thresholds must be an object`,
+        );
+      }
+    }
+  }
+  if (c.noSecondMajor !== undefined && typeof c.noSecondMajor !== 'boolean') {
+    throw new Error(
+      `Malformed catalog (${source}): noSecondMajor must be boolean`,
+    );
   }
   return c as MajorCatalog;
 }
@@ -124,23 +168,30 @@ export function toMajorInput(
     credits: c.credits,
     note: c.note ?? '',
   }));
-  const tracks = catalog.tracks ?? [];
-  if (selectedTrack !== undefined && !tracks.includes(selectedTrack)) {
+  const catalogTracks = catalog.tracks ?? [];
+  const trackNames = catalogTracks.map((t) => t.name);
+  const selected =
+    selectedTrack !== undefined
+      ? catalogTracks.find((t) => t.name === selectedTrack)
+      : undefined;
+  if (selectedTrack !== undefined && !selected) {
     throw new Error(
       `Unknown 세부전공 "${selectedTrack}" for catalog ${catalog.id}`,
     );
   }
   // A track only applies to a 학부 (tracks present); otherwise it's ignored.
-  const track = tracks.length > 0 ? selectedTrack : undefined;
-  const displayName = majorDisplayName(catalog.displayName, track);
+  const track = catalogTracks.length > 0 ? selected : undefined;
+  const displayName = majorDisplayName(catalog.displayName, track?.name);
+  // 트랙별 졸업요건이 있으면 선택 트랙 값을 우선 적용하고, 없으면 defaultThresholds.
+  const base: MajorThresholds = track?.thresholds ?? catalog.defaultThresholds;
   return {
     key: index === 0 ? 'major0' : `major${index}`,
     role,
     displayName,
     sheetName: majorSheetName(role, displayName, index),
-    thresholds: { ...catalog.defaultThresholds, ...overrides },
-    tracks,
-    selectedTrack: track,
+    thresholds: { ...base, ...overrides },
+    tracks: trackNames,
+    selectedTrack: track?.name,
     courses,
   };
 }

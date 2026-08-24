@@ -1,0 +1,411 @@
+{
+  "id": "디지털그린바이오소재융합전공",
+  "displayName": "디지털그린바이오소재융합전공",
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 0,
+    "majorReq": 0,
+    "majorElec": 0,
+    "majorAdv": 0,
+    "genSelect": 0,
+    "total": 130,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 0,
+    "minorCredits": 0
+  },
+  "courses": [
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "그린바이오산업과가치창출",
+      "code": "GBO1004",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "식물생산과학입문",
+      "code": "GBO1005",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "그린포레스트자원학",
+      "code": "GBO1006",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "식생원격탐사",
+      "code": "GBO1012",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "의생명소재활용의기초",
+      "code": "GBO1013",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "천연물소재응용의기초",
+      "code": "GBO1014",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "식물과기후변화",
+      "code": "GBO1015",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "품종개량:식물유전자의비밀",
+      "code": "GBO1016",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "AI바이오프로그래밍",
+      "code": "GBO1017",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "생명정보로보는미생물",
+      "code": "GBO1026",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "",
+      "title": "컴퓨터로보는식물생명공학",
+      "code": "GBO1027",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "그린바이오소재개론",
+      "code": "GBO1001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "첨단기술과융합사고",
+      "code": "GBO1003",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "바이오신기술",
+      "code": "GBO1007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "목재물리역학개론",
+      "code": "GBO1008",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "그린바이오현미경실습",
+      "code": "GBO1011",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "",
+      "title": "농업생태계와토양·지하수",
+      "code": "GBO1044",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식물분자생물학개론",
+      "code": "GBO1002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "스마트산림번식학",
+      "code": "GBO1010",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생물자원에너지학개론",
+      "code": "GBO1019",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기후변화와농업정책",
+      "code": "GBO1020",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "바이오세라피개론",
+      "code": "GBO1021",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "그린바이오현미경개론",
+      "code": "GBO1023",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "셀룰로오스활용소재기술",
+      "code": "GBO1024",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "그린바이오생명공학개론",
+      "code": "GBO2006",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "표현체데이터분석및활용",
+      "code": "GBO2023",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "식물-환경미생물학",
+      "code": "GBO2024",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "",
+      "title": "작물정보계측",
+      "code": "GBO2025",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "",
+      "title": "디지털그린바이오소재미래기술탐색",
+      "code": "GBO1033",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "",
+      "title": "디지털그린바이오소재연수",
+      "code": "GBO1034",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "",
+      "title": "그린바이오진로설계",
+      "code": "GBO1035",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "기후변화대응그린인프라설계",
+      "code": "GBO1025",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "의공학기초와입문",
+      "code": "GBO1028",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "자원순환과농업비즈니스",
+      "code": "GBO1029",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "기후변화산림생태계영향평가",
+      "code": "GBO1030",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "식물병원미생물학",
+      "code": "GBO1031",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "목질계바이오매스전환기술",
+      "code": "GBO1032",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "",
+      "title": "농생명데이터활용",
+      "code": "GBO2034",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "바이오신기술활용",
+      "code": "GBO1036",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "생태산업경제",
+      "code": "GBO1037",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "",
+      "title": "원격탐사와생태계관리",
+      "code": "GBO2041",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 0,
+      "reqCategory": "",
+      "title": "그린바이오캡스톤디자인1",
+      "code": "GBO1043",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "다중오믹스및NGS분석",
+      "code": "GBO1038",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "다물리환경시뮬레이션",
+      "code": "GBO1039",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "훼손산림생태계복원및관리",
+      "code": "GBO1040",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "농업환경화학및독성학",
+      "code": "GBO1045",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "",
+      "title": "세포농업과오가노이드플랫폼",
+      "code": "GBO2043",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "지역환경보전공학",
+      "code": "GBO1041",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "",
+      "title": "기후변화적응계획",
+      "code": "GBO1042",
+      "credits": 3
+    }
+  ]
+}
