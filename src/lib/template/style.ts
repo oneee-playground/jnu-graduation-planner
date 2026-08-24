@@ -50,6 +50,12 @@ export const STYLE = {
     border: thinBorders(),
     alignment: { vertical: 'middle', horizontal: 'center' },
   },
+  /** Like `computed`, but right-aligned (dashboard value cells). */
+  computedRight: {
+    fill: solidFill(COLOR.computedBg),
+    border: thinBorders(),
+    alignment: { vertical: 'middle', horizontal: 'right' },
+  },
   label: {
     font: { bold: true },
     alignment: { vertical: 'middle' },

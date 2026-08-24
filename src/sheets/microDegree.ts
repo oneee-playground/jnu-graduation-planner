@@ -2,19 +2,30 @@ import { NAME, SHEET } from '../lib/names.js';
 import { requiredCredits, type MicroDegree } from '../lib/microdegree.js';
 import {
   block,
+  countifs,
   defineSheet,
+  lit,
   table,
   title,
   type BlockMerge,
   type CellSpec,
+  type RefApi,
   type SheetSpec,
 } from '../lib/template/index.js';
+import { COL } from './dashboard.js';
 
 /**
  * 1-based column where the hidden 마이크로디그리 룩업 tables start (well to the
  * right of the visible 7-column 운영 현황 table, cols A:G).
  */
 const LOOKUP_COL = 10;
+
+/**
+ * 이수/이수여부 pass·fail icons. Colored emoji (inherently green/red) so the
+ * verdict reads without conditional styling; matches the 대시보드 충족여부 icons.
+ */
+const ICON_OK = '✅';
+const ICON_NO = '❌';
 
 /**
  * 1-based VLOOKUP indices into the 디그리명 → (연번 | 필요학점) lookup
@@ -68,15 +79,40 @@ export function microDegreeSheet(degrees: MicroDegree[]): SheetSpec {
     '교과목코드',
     '교과목명',
     '학점',
+    '이수',
+    '이수여부',
   ];
+
+  // ✅/❌ when the student has an 유효(=1) 입력 행 whose 코드 matches `code`.
+  // COUNTIFS resolves cross-sheet to the 대시보드 이수 과목 입력 블록.
+  const courseTakenExpr = (code: string) => (r: RefApi) =>
+    `IF(${countifs([
+      { range: r.refColumn(COL.code), match: lit(code) },
+      { range: r.refColumn(COL.valid), match: '1' },
+    ])}>0,"${ICON_OK}","${ICON_NO}")`;
+
+  // 디그리 이수여부: 이수(유효)한 편성 교과목의 학점 합 >= 필요학점 → ✅.
+  // 이수한 각 과목의 학점만 더한다 ((이수?1:0)*학점 합).
+  const degreeCompletedExpr = (d: MicroDegree) => (r: RefApi) => {
+    const matched = d.courses
+      .map(
+        (c) =>
+          `${countifs([
+            { range: r.refColumn(COL.code), match: lit(c.code) },
+            { range: r.refColumn(COL.valid), match: '1' },
+          ])}*${c.credits}`,
+      )
+      .join('+');
+    return `IF((${matched})>=${requiredCredits(d)},"${ICON_OK}","${ICON_NO}")`;
+  };
 
   const rows: CellSpec[][] = [
     HEADERS.map((h) => ({ value: h, style: 'header' as const })),
   ];
   const merges: BlockMerge[] = [];
 
-  // Degree-level columns (0..3) are merged vertically over the degree's course
-  // rows; per-course columns (4..6) get one cell each.
+  // Degree-level columns (0..3) + 이수여부 (col 8) are merged vertically over the
+  // degree's course rows; per-course columns (4..6, and 이수 col 7) get one cell each.
   for (const d of degrees) {
     const span = Math.max(d.courses.length, 1);
     const startRowIdx = rows.length; // block-relative row index of this degree's first course
@@ -98,11 +134,19 @@ export function microDegreeSheet(degrees: MicroDegree[]): SheetSpec {
               { style: 'computed' },
               { style: 'computedCenter' },
             ];
+      // 이수여부 (col 8): degree-level verdict on the first course row; the rest
+      // are merge-slave placeholders (styled only).
+      const completedCell: CellSpec =
+        i === 0
+          ? { formula: degreeCompletedExpr(d), style: 'computedCenter' }
+          : { style: 'computedCenter' };
       rows.push([
         ...degreeCells,
         { value: course.code, style: 'computedCenter' },
         { value: course.title, style: 'computed' },
         { value: course.credits, style: 'computedCenter', numFmt: '0' },
+        { formula: courseTakenExpr(course.code), style: 'computedCenter' },
+        completedCell,
       ]);
     });
 
@@ -111,10 +155,12 @@ export function microDegreeSheet(degrees: MicroDegree[]): SheetSpec {
       for (let col = 0; col <= 3; col++) {
         merges.push({ row: startRowIdx, col, rowSpan: span });
       }
+      // 이수여부 (col 8) merges vertically across the same span.
+      merges.push({ row: startRowIdx, col: 8, rowSpan: span });
     }
   }
 
-  const widths = [8, 30, 34, 12, 14, 30, 8];
+  const widths = [8, 30, 34, 12, 14, 30, 8, 8, 10];
 
   // --- Hidden lookup data for the 대시보드 마이크로디그리 이수 현황 block ---------
   // 이름 → (연번 | 필요학점) 룩업 rows (VLOOKUP by 디그리명).
@@ -151,11 +197,7 @@ export function microDegreeSheet(degrees: MicroDegree[]): SheetSpec {
       { index: LOOKUP_COL + 5, width: 40, hidden: true },
     ],
     regions: [
-      title('마이크로디그리 운영 현황 (참고용)', { height: 22 }),
-      title(
-        '※ 마이크로디그리는 졸업요건이 아닙니다. (전남대학교 마이크로디그리 운영 지침 제9조)',
-        { style: 'label', leading: 0, height: 18 },
-      ),
+      title('마이크로디그리 운영 현황', { height: 22 }),
       block(rows, { leading: 1, merges }),
 
       // Hidden: 디그리명 → (연번 | 필요학점) lookup + 디그리명 단일열 목록.
