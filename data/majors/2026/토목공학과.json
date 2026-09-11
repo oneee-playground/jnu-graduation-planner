@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://civil.jnu.ac.kr/civil/11113/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학1",
       "code": "CLT0082",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반화학1",
       "code": "CLT0084",
       "credits": 3
@@ -34,7 +37,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "화학실험1",
       "code": "CLT0089",
       "credits": 1
@@ -42,7 +45,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학1연습",
       "code": "CLT0093",
       "credits": 1
@@ -50,7 +53,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리1",
       "code": "CLT0095",
       "credits": 3
@@ -58,7 +61,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "지구과학1",
       "code": "CLT0099",
       "credits": 3
@@ -66,7 +69,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리실험1",
       "code": "CLT0510",
       "credits": 1
@@ -90,7 +93,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학2",
       "code": "CLT0083",
       "credits": 3
@@ -98,7 +101,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학2연습",
       "code": "CLT0094",
       "credits": 1
@@ -290,7 +293,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전산수리학",
       "code": "CVE9032",
       "credits": 3
@@ -354,7 +357,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "건설시공및설계",
       "code": "CVE3019",
       "credits": 3
@@ -394,7 +397,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수자원공학",
       "code": "CVE9022",
       "credits": 3
@@ -410,7 +413,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "암반공학및설계",
       "code": "CVE4022",
       "credits": 3
@@ -418,7 +421,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "도로포장공학및설계",
       "code": "CVE4034",
       "credits": 3
@@ -426,7 +429,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "BIM",
       "code": "CVE9017",
       "credits": 3
@@ -434,7 +437,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수공구조물및설계",
       "code": "CVE9023",
       "credits": 3
@@ -442,7 +445,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "항만구조물및설계",
       "code": "CVE9024",
       "credits": 3
@@ -450,7 +453,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "교량공학및설계",
       "code": "CVE9030",
       "credits": 3
@@ -466,7 +469,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지반조사와응용기초공학",
       "code": "CVE9033",
       "credits": 3

@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://ece.jnu.ac.kr/ece/18876/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "기초영어",
       "code": "CLT0592",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "생활영어1",
       "code": "CLT0666",
       "credits": 3
@@ -34,7 +37,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "공학전공탐색",
       "code": "CLT1006",
       "credits": 2
@@ -42,7 +45,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전자통신개론",
       "code": "ECE6001",
       "credits": 3
@@ -50,7 +53,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "공학에서의인간중심디자인",
       "code": "CLT1007",
       "credits": 3
@@ -58,7 +61,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기초프로그래밍및실습",
       "code": "ECE9047",
       "credits": 3
@@ -266,7 +269,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현장실습(전자통신)",
       "code": "ECE9009",
       "credits": 3
@@ -274,7 +277,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스마트팩토리",
       "code": "ECE9055",
       "credits": 3
@@ -298,7 +301,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "센서공학",
       "code": "CHE4056",
       "credits": 3

@@ -14,11 +14,14 @@
     "secondMajor": 42,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://korean.jnu.ac.kr/korean/14268/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "한문",
       "code": "CLT0002",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -34,7 +37,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "문학과인간",
       "code": "CLT0851",
       "credits": 3
@@ -42,7 +45,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "성찰과소통을위한글쓰기",
       "code": "CLT0888",
       "credits": 3
@@ -50,7 +53,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "디지털인문학",
       "code": "CLT0946",
       "credits": 3
@@ -106,7 +109,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "국어교육론",
       "code": "EKL1003",
       "credits": 3
@@ -362,7 +365,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "국어교재연구및지도법",
       "code": "EDU0087",
       "credits": 3
@@ -370,7 +373,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "국어논리및논술교육",
       "code": "EKL4004",
       "credits": 2

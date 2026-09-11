@@ -1,83 +1,2031 @@
 {
   "id": "해양수산광역(여수)",
   "displayName": "해양수산광역(여수)",
-  "defaultThresholds": {
-    "genReq": 4,
-    "genElec": 26,
-    "majorReq": 15,
-    "majorElec": 33,
-    "majorAdv": 21,
-    "genSelect": 31,
-    "total": 130,
-    "minGpa": 1.75,
-    "genMax": 45,
-    "secondMajor": 48,
-    "minorCredits": 0
-  },
-  "courses": [
+  "tracks": [
     {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "진로설계와자기이해",
-      "code": "CLT0771",
-      "credits": 2
+      "name": "양식생물학과",
+      "thresholds": {
+        "genReq": 4,
+        "genElec": 26,
+        "majorReq": 15,
+        "majorElec": 33,
+        "majorAdv": 21,
+        "genSelect": 31,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 0
+      },
+      "curriculumUrls": [
+        "https://aqua.jnu.ac.kr/aqua/1005/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "진로설계와자기이해",
+          "code": "CLT0771",
+          "credits": 2
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "해양수산전공탐색",
+          "code": "CLT1008",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "일반화학및실험",
+          "code": "ACP7010",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해조학및실험",
+          "code": "ACP7013",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "양식개론및실습",
+          "code": "ACP7016",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물학및실험",
+          "code": "ACP9025",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "수산생물학및실험",
+          "code": "ACP9038",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "수산해양학및실험(캡스톤디자인)",
+          "code": "ACP9064",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "수족영양학및실험",
+          "code": "ALM7012",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "유기화학및실험",
+          "code": "CHM7001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "발생학및실험",
+          "code": "ACP7002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해조류양식학및실험",
+          "code": "ACP8010",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "식물학및실험",
+          "code": "ACP9026",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "양식전공영어및실습",
+          "code": "ACP9037",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "실험생물학및실습(캡스톤디자인)",
+          "code": "ACP9045",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "무척추동물학및실험(캡스톤디자인)",
+          "code": "ACP9046",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "어류학및실험(캡스톤디자인)",
+          "code": "ACP9050",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "먹이생물배양실습(캡스톤디자인)",
+          "code": "ACP9063",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "양식생리학및실험",
+          "code": "ACP3001",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "스킨스쿠버다이빙",
+          "code": "ACP9023",
+          "credits": 1
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해수어류양식학및실험",
+          "code": "ACP9029",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "양식종묘생산학및실습",
+          "code": "ACP9040",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "동물생리학및실험(캡스톤디자인)",
+          "code": "ACP9049",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "연안생물학및실험(캡스톤디자인)",
+          "code": "ACP9065",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "수산경영학및실습(캡스톤디자인)",
+          "code": "ACP9066",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "유전학및실험",
+          "code": "BUP8007",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양생태학및실험",
+          "code": "OCN3008",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산생물육종학및실험",
+          "code": "ACP3002",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "세포학및실험",
+          "code": "ACP7003",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "생물화학및실험",
+          "code": "ACP8004",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "양식생물질병학및실험(캡스톤디자인)",
+          "code": "ACP9051",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "담수어류양식학및실험(캡스톤디자인)",
+          "code": "ACP9054",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "양어사료학및실험(캡스톤디자인)",
+          "code": "ACP9061",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "무척추동물양식학및실습(캡스톤디자인)",
+          "code": "ACP9062",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산법규및실습(캡스톤디자인)",
+          "code": "ACP9068",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "분자생물학및실험",
+          "code": "ACP9020",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "생물공학및실험",
+          "code": "ACP9021",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "수산물품질관리및실험",
+          "code": "ACP9022",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "양식기사교육및실습",
+          "code": "ACP9024",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "담수생물학및실험",
+          "code": "ACP9031",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "수산양식및종합실습",
+          "code": "ACP9067",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산자원학및실험(캡스톤디자인)",
+          "code": "ACP9056",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "양식환경생태학및실험(캡스톤디자인)",
+          "code": "ACP9057",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "양식시스템학및실험(캡스톤디자인)",
+          "code": "ACP9058",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "식물생리학및실험",
+          "code": "BIO3005",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "무도학및실습",
+          "code": "IPS1003",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양과학과미래",
+          "code": "MFO0001",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "항해학개론",
+          "code": "ONS7017",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경찰학개론",
+          "code": "IPS7002",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "형법총론1",
+          "code": "LAW9005",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산과학과미래",
+          "code": "MFO0002",
+          "credits": 3
+        }
+      ]
     },
     {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "무도학및실습",
-      "code": "IPS1003",
-      "credits": 3
+      "name": "해양경찰학과",
+      "thresholds": {
+        "genReq": 4,
+        "genElec": 26,
+        "majorReq": 15,
+        "majorElec": 33,
+        "majorAdv": 21,
+        "genSelect": 31,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 0
+      },
+      "curriculumUrls": [
+        "https://police.jnu.ac.kr/police/2660/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "진로설계와자기이해",
+          "code": "CLT0771",
+          "credits": 2
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "해양수산전공탐색",
+          "code": "CLT1008",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "민법총칙",
+          "code": "LAW2015",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "헌법",
+          "code": "LAW2016",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "형법총론2",
+          "code": "LAW2027",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "행정법",
+          "code": "LAW8001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양법",
+          "code": "LAW9002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지문항해학",
+          "code": "ONS7010",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "항해계기실습",
+          "code": "ONS9048",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "행정학개론",
+          "code": "IPS2001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경찰조직관리론",
+          "code": "IPS7005",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "형법각론",
+          "code": "LAW8002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "선박정비학",
+          "code": "ONS7001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해사영어",
+          "code": "ONS7013",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "수산학개론",
+          "code": "ONS8004",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해상교통관리론",
+          "code": "ONS9047",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "범죄학",
+          "code": "IPS7004",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "해양경찰학",
+          "code": "IPS8002",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "형사소송법1",
+          "code": "LAW8003",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "선박조종학",
+          "code": "ONS8001",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "천문항해학",
+          "code": "ONS8015",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "국제법",
+          "code": "POS2001",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "형사소송법2",
+          "code": "LAW8004",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "어획물처리및적부",
+          "code": "ONS8012",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전파항법및실습",
+          "code": "ONS8014",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "종합승선실습",
+          "code": "ONS8029",
+          "credits": 5
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해사법규1",
+          "code": "ONS9040",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해상교통관제설비론",
+          "code": "ONS9045",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "승선실습",
+          "code": "ENG9016",
+          "credits": 5
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "경찰수사론",
+          "code": "IPS9002",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양오염방지론",
+          "code": "ONS9019",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해사법규2",
+          "code": "ONS9041",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해상비상관제론",
+          "code": "ONS9044",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양오염방제실습",
+          "code": "ONS3001",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해상사고처리론",
+          "code": "ONS8020",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "GMDSS통신실습",
+          "code": "ONS9017",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "선박조종시뮬레이션실습",
+          "code": "ONS9039",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "리더쉽및팀워크",
+          "code": "ONS9042",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전파법규와통신운용",
+          "code": "ONS9046",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해상안전",
+          "code": "ONS9049",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "무도학및실습",
+          "code": "IPS1003",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양과학과미래",
+          "code": "MFO0001",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "항해학개론",
+          "code": "ONS7017",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경찰학개론",
+          "code": "IPS7002",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "형법총론1",
+          "code": "LAW9005",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산과학과미래",
+          "code": "MFO0002",
+          "credits": 3
+        }
+      ]
     },
     {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "해양과학과미래",
-      "code": "MFO0001",
-      "credits": 3
+      "name": "해양바이오식품학과",
+      "thresholds": {
+        "genReq": 4,
+        "genElec": 26,
+        "majorReq": 15,
+        "majorElec": 33,
+        "majorAdv": 21,
+        "genSelect": 31,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 0
+      },
+      "curriculumUrls": [
+        "https://marinefs.jnu.ac.kr/marinefs/2878/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "진로설계와자기이해",
+          "code": "CLT0771",
+          "credits": 2
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "해양수산전공탐색",
+          "code": "CLT1008",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "미생물학및실험",
+          "code": "BIO3002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "생화학",
+          "code": "CHM1002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "유기화학및실험",
+          "code": "CHM7001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "수산식품냉동학",
+          "code": "FST7014",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해조화학",
+          "code": "FST9032",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "식품학",
+          "code": "NNF7002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "분석화학및실험",
+          "code": "ESE7002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "식품이용학1및실습",
+          "code": "FDN2027",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산과학개론",
+          "code": "FST6002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산산업재료학",
+          "code": "FST7015",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "수산식품이용화학및실험",
+          "code": "FST7017",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산식품통조림제조학",
+          "code": "FST9031",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산물품질관리및실습",
+          "code": "FST9040",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "디지털식품과학을위한인공지능기초",
+          "code": "FST9070",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물세포배양학및실험",
+          "code": "GEN4013",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "분자생물학",
+          "code": "BIO3067",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "식품이용학2및실습",
+          "code": "FDN3030",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "식품첨가물학",
+          "code": "FST8006",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해조식품가공학",
+          "code": "FST8019",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "식품안전성학및실험",
+          "code": "FST8023",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "수산식품소재학및실험",
+          "code": "FST8024",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "생리학",
+          "code": "MED1001",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양생명현장실습",
+          "code": "OCN8023",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "식품위해분석학및실험",
+          "code": "FDN3031",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산일반",
+          "code": "FST3013",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산물관계법령",
+          "code": "FST3014",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "식품생명과학",
+          "code": "FST7004",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "바이오식품전공영어",
+          "code": "FST7019",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기기분석학",
+          "code": "FST8016",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "수산물이용가공학및실험",
+          "code": "FST8022",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "식품효소학",
+          "code": "FST9006",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "분자영양학",
+          "code": "FDN4015",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "수산물유통론",
+          "code": "FST4016",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "식품공정공학",
+          "code": "FST9011",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "수산식품정량학및실험",
+          "code": "FST9013",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "발효화학및실험",
+          "code": "FST9014",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양천연물화학",
+          "code": "FST9015",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양바이오식품학및실험",
+          "code": "FST9024",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "수산식품디자인학및실습",
+          "code": "FST9026",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양바이오소재세미나",
+          "code": "FST9027",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산물기능검정학",
+          "code": "FST9012",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산식품제조실무",
+          "code": "FST9017",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "어획물유지관리학및실험",
+          "code": "FST9018",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양바이오신소재및실험",
+          "code": "FST9019",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산부산물이용학",
+          "code": "FST9021",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양독성정보학",
+          "code": "FST9025",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "LLM을활용한식품인공지능실습",
+          "code": "FST9071",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "발효대사학",
+          "code": "NNF9007",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "무도학및실습",
+          "code": "IPS1003",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양과학과미래",
+          "code": "MFO0001",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "항해학개론",
+          "code": "ONS7017",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경찰학개론",
+          "code": "IPS7002",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "형법총론1",
+          "code": "LAW9005",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산과학과미래",
+          "code": "MFO0002",
+          "credits": 3
+        }
+      ]
     },
     {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "항해학개론",
-      "code": "ONS7017",
-      "credits": 3
+      "name": "해양생산관리학과",
+      "thresholds": {
+        "genReq": 4,
+        "genElec": 26,
+        "majorReq": 15,
+        "majorElec": 33,
+        "majorAdv": 21,
+        "genSelect": 31,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 0
+      },
+      "curriculumUrls": [
+        "https://marine.jnu.ac.kr/marine/2769/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "진로설계와자기이해",
+          "code": "CLT0771",
+          "credits": 2
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "해양수산전공탐색",
+          "code": "CLT1008",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양학및실습",
+          "code": "OCN9037",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "항해계기학및실습",
+          "code": "ONS7011",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해상교통법",
+          "code": "ONS7014",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "연근해어업학",
+          "code": "ONS7015",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "수치해석학및실습",
+          "code": "ONS7016",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "어장학",
+          "code": "ONS8010",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "선박정비학",
+          "code": "ONS7001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "어구재료학",
+          "code": "ONS7005",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "어업생물학",
+          "code": "ONS7009",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해사영어",
+          "code": "ONS7013",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전산어구설계및실습",
+          "code": "ONS8026",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "승선어업실습1",
+          "code": "ONS9028",
+          "credits": 5
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지문항해학",
+          "code": "ONS7010",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "선박조종학",
+          "code": "ONS8001",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "어구설계학",
+          "code": "ONS8007",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "어업기계공학및실습",
+          "code": "ONS8028",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "어구공학",
+          "code": "ONS9008",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "승선어업실습2",
+          "code": "ONS9029",
+          "credits": 5
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "어법학",
+          "code": "ONS7008",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산자원학",
+          "code": "ONS8003",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "어획물처리및적부",
+          "code": "ONS8012",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전파항법및실습",
+          "code": "ONS8014",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해사법규",
+          "code": "ONS8018",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양수산법규",
+          "code": "ONS8025",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "천문항해학",
+          "code": "ONS8015",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "레저낚시및실습",
+          "code": "ONS8024",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "원양어업론",
+          "code": "ONS8027",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "어업계측공학",
+          "code": "ONS9011",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "어업관리학",
+          "code": "ONS9012",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양생산시스템제어론및실습",
+          "code": "ONS9021",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "어업정보학",
+          "code": "ONS8009",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기상학실습",
+          "code": "ONS9002",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "레이다시뮬레이션실습",
+          "code": "ONS9003",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "선박안전실습",
+          "code": "ONS9004",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "GMDSS통신실습",
+          "code": "ONS9017",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전자해도실습",
+          "code": "ONS9025",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산학총론",
+          "code": "ONS9027",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "리더쉽및팀워크실습",
+          "code": "ONS9038",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "무도학및실습",
+          "code": "IPS1003",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양과학과미래",
+          "code": "MFO0001",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "항해학개론",
+          "code": "ONS7017",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경찰학개론",
+          "code": "IPS7002",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "형법총론1",
+          "code": "LAW9005",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산과학과미래",
+          "code": "MFO0002",
+          "credits": 3
+        }
+      ]
     },
     {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "해양수산전공탐색",
-      "code": "CLT1008",
-      "credits": 2
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "경찰학개론",
-      "code": "IPS7002",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "형법총론1",
-      "code": "LAW9005",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "수산과학과미래",
-      "code": "MFO0002",
-      "credits": 3
+      "name": "해양융합과학과",
+      "thresholds": {
+        "genReq": 4,
+        "genElec": 26,
+        "majorReq": 15,
+        "majorElec": 33,
+        "majorAdv": 21,
+        "genSelect": 31,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 48,
+        "minorCredits": 0
+      },
+      "curriculumUrls": [
+        "https://ocean89.jnu.ac.kr/ocean89/17993/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "진로설계와자기이해",
+          "code": "CLT0771",
+          "credits": 2
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "해양수산전공탐색",
+          "code": "CLT1008",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양화학및실습",
+          "code": "OCN7008",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양생물다양성및실습",
+          "code": "OCN7015",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "환경해양학및실습1",
+          "code": "OCN7016",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "해양생태환경학및실습1",
+          "code": "OCN7019",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양생태독성학및실험",
+          "code": "OCN7020",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양관측실습1",
+          "code": "OCN9038",
+          "credits": 1
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양퇴적학및실습",
+          "code": "OCN7012",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양동물플랑크톤학및실습",
+          "code": "OCN7017",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "해양생태환경학및실습2",
+          "code": "OCN7018",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양동물행동학및실험",
+          "code": "OCN7021",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "환경해양학및실습2",
+          "code": "OCN7022",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양생물자원학및실습",
+          "code": "OCN9048",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "물리해양학및실습",
+          "code": "OCN7023",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해수분석및실험",
+          "code": "OCN8005",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양지구조학및실습",
+          "code": "OCN8010",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양관측실습2",
+          "code": "OCN8017",
+          "credits": 1
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "하구생태학",
+          "code": "OCN8020",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양저서생물생태학및실습",
+          "code": "OCN8021",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "해양융합과학및실습",
+          "code": "OCN9045",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양오염학및실습",
+          "code": "OCN7005",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "부유생물학및실습",
+          "code": "OCN7013",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "연안환경해양학및실습",
+          "code": "OCN8003",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "조간대생태학및실습",
+          "code": "OCN8004",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "환경보전생물학및실습",
+          "code": "OCN9036",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양환경유전학및실습(캡스톤디자인)",
+          "code": "OCN9054",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양자료분석및실습",
+          "code": "OCN3026",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "한국해양지질학및실습",
+          "code": "OCN9042",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "심해생물학",
+          "code": "OCN9053",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양과학및연습1",
+          "code": "OCN9059",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양유영생물학및실습",
+          "code": "OCN7006",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양기상학및연습",
+          "code": "OCN8007",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양생물통계학",
+          "code": "OCN9058",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양과학및연습2",
+          "code": "OCN9060",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "무도학및실습",
+          "code": "IPS1003",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양과학과미래",
+          "code": "MFO0001",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "항해학개론",
+          "code": "ONS7017",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경찰학개론",
+          "code": "IPS7002",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "형법총론1",
+          "code": "LAW9005",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "수산과학과미래",
+          "code": "MFO0002",
+          "credits": 3
+        }
+      ]
     }
   ]
 }

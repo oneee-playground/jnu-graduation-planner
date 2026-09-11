@@ -14,11 +14,14 @@
     "secondMajor": 39,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://sociology.jnu.ac.kr/sociology/8666/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "현대사회의이해",
       "code": "CLT0594",
       "credits": 3
@@ -34,7 +37,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "일반사회교재연구및지도법",
       "code": "EDU0132",
       "credits": 3
@@ -42,7 +45,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "일반사회논리및논술교육",
       "code": "EDU0235",
       "credits": 2
@@ -154,7 +157,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "정보사회학",
       "code": "GGR3032",
       "credits": 3
@@ -202,7 +205,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "시민사회와NGO",
       "code": "SOC3022",
       "credits": 3
@@ -226,7 +229,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "종교와사회",
       "code": "SOC3015",
       "credits": 3
@@ -354,7 +357,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "예술사회학",
       "code": "SOC4007",
       "credits": 3

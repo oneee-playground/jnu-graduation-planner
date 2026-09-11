@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://chemeng.jnu.ac.kr/chemeng/2020/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "공학전공탐색",
       "code": "CLT1006",
       "credits": 2
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "공학에서의인간중심디자인",
       "code": "CLT1007",
       "credits": 3
@@ -42,7 +45,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생명화학",
       "code": "CHE7006",
       "credits": 3
@@ -98,7 +101,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "화공입문설계",
       "code": "CHE7005",
       "credits": 3
@@ -298,7 +301,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "화공전산",
       "code": "CHE9045",
       "credits": 3

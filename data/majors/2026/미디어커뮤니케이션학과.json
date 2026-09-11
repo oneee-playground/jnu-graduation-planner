@@ -14,6 +14,9 @@
     "secondMajor": 39,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://comm.jnu.ac.kr/comm/8704/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
@@ -42,7 +45,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -226,7 +229,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지역언론",
       "code": "COM4010",
       "credits": 3
@@ -234,7 +237,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "영상커뮤니케이션",
       "code": "COM4012",
       "credits": 3
@@ -274,7 +277,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "뉴스제작2(캡스톤디자인)",
       "code": "COM4039",
       "credits": 3
@@ -306,7 +309,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "미디어창업(캡스톤디자인)",
       "code": "COM4034",
       "credits": 3

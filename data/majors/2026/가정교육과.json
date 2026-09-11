@@ -14,11 +14,14 @@
     "secondMajor": 73,
     "minorCredits": 38
   },
+  "curriculumUrls": [
+    "https://homeedu.jnu.ac.kr/homeedu/16160/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "생활영어2",
       "code": "CLT0667",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육학개론",
       "code": "EDU1009",
       "credits": 2
@@ -34,7 +37,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육평가",
       "code": "EDU2057",
       "credits": 2
@@ -42,7 +45,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육사회",
       "code": "EDU2058",
       "credits": 2
@@ -50,7 +53,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육행정및교육경영",
       "code": "EDU2059",
       "credits": 2
@@ -58,7 +61,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육철학및교육사",
       "code": "EDU2060",
       "credits": 2
@@ -66,7 +69,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육과정",
       "code": "EDU2061",
       "credits": 2
@@ -74,7 +77,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육심리",
       "code": "EDU2062",
       "credits": 2
@@ -82,7 +85,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육방법및교육공학",
       "code": "EDU2063",
       "credits": 2
@@ -90,7 +93,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "교육봉사활동",
       "code": "EDU9005",
       "credits": 2
@@ -114,7 +117,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -130,7 +133,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "패션스타일화기초",
       "code": "CTX4076",
       "credits": 3
@@ -170,7 +173,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "디지털교육",
       "code": "EDU9058",
       "credits": 1
@@ -258,7 +261,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "패션코디네이션지도",
       "code": "CTX4077",
       "credits": 3
@@ -282,7 +285,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "의류산업의이해",
       "code": "EHM5049",
       "credits": 3
@@ -330,7 +333,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "식생활교육학습자료개발",
       "code": "EHM5047",
       "credits": 3
@@ -362,7 +365,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "의류가공과신소재",
       "code": "CTX4079",
       "credits": 3
@@ -378,7 +381,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "외국조리실습교육",
       "code": "EHM2007",
       "credits": 3
@@ -426,7 +429,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "의생활교육미디어자료제작",
       "code": "CTX4096",
       "credits": 3
@@ -474,7 +477,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "의상심리",
       "code": "CTX4036",
       "credits": 3
@@ -498,7 +501,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "가족치료",
       "code": "EHM5040",
       "credits": 2
@@ -506,7 +509,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "영양교육실험",
       "code": "EHM5041",
       "credits": 3

@@ -35,8 +35,12 @@ async function main(): Promise<void> {
   const first = index[0];
   if (!first) throw new Error('No majors in data/majors/2026/index.json');
   const catalog = loadCatalog(first);
+  const courseCount =
+    catalog.courses?.length ??
+    catalog.tracks?.reduce((n, t) => n + (t.curriculum?.length ?? 0), 0) ??
+    0;
   console.log(
-    `Loaded 주전공 "${catalog.displayName}" (${catalog.courses.length} courses) from data/majors/2026/${first.file}`,
+    `Loaded 주전공 "${catalog.displayName}" (${courseCount} courses) from data/majors/2026/${first.file}`,
   );
 
   const microDegrees = loadMicroDegree().degrees;

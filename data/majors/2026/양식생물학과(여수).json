@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://aqua.jnu.ac.kr/aqua/1005/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "해양수산전공탐색",
       "code": "CLT1008",
       "credits": 2
@@ -90,7 +93,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "유기화학및실험",
       "code": "CHM7001",
       "credits": 3
@@ -114,7 +117,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "식물학및실험",
       "code": "ACP9026",
       "credits": 3
@@ -130,7 +133,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "실험생물학및실습(캡스톤디자인)",
       "code": "ACP9045",
       "credits": 3
@@ -154,7 +157,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "먹이생물배양실습(캡스톤디자인)",
       "code": "ACP9063",
       "credits": 3
@@ -170,7 +173,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스킨스쿠버다이빙",
       "code": "ACP9023",
       "credits": 1
@@ -178,7 +181,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해수어류양식학및실험",
       "code": "ACP9029",
       "credits": 3
@@ -218,7 +221,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "유전학및실험",
       "code": "BUP8007",
       "credits": 3
@@ -290,7 +293,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산법규및실습(캡스톤디자인)",
       "code": "ACP9068",
       "credits": 3
@@ -298,7 +301,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "분자생물학및실험",
       "code": "ACP9020",
       "credits": 3
@@ -314,7 +317,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산물품질관리및실험",
       "code": "ACP9022",
       "credits": 3

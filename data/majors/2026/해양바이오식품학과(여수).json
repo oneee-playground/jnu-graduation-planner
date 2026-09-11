@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://marinefs.jnu.ac.kr/marinefs/2878/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "해양수산전공탐색",
       "code": "CLT1008",
       "credits": 2
@@ -66,7 +69,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해조화학",
       "code": "FST9032",
       "credits": 3
@@ -98,7 +101,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산과학개론",
       "code": "FST6002",
       "credits": 3
@@ -106,7 +109,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산산업재료학",
       "code": "FST7015",
       "credits": 3
@@ -122,7 +125,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산식품통조림제조학",
       "code": "FST9031",
       "credits": 3
@@ -170,7 +173,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "식품첨가물학",
       "code": "FST8006",
       "credits": 3
@@ -178,7 +181,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해조식품가공학",
       "code": "FST8019",
       "credits": 3
@@ -210,7 +213,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해양생명현장실습",
       "code": "OCN8023",
       "credits": 3
@@ -226,7 +229,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산일반",
       "code": "FST3013",
       "credits": 3
@@ -234,7 +237,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산물관계법령",
       "code": "FST3014",
       "credits": 3
@@ -258,7 +261,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기기분석학",
       "code": "FST8016",
       "credits": 3
@@ -290,7 +293,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산물유통론",
       "code": "FST4016",
       "credits": 3
@@ -298,7 +301,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "식품공정공학",
       "code": "FST9011",
       "credits": 3
@@ -306,7 +309,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산식품정량학및실험",
       "code": "FST9013",
       "credits": 3
@@ -322,7 +325,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해양천연물화학",
       "code": "FST9015",
       "credits": 3
@@ -338,7 +341,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산식품디자인학및실습",
       "code": "FST9026",
       "credits": 3
@@ -354,7 +357,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산물기능검정학",
       "code": "FST9012",
       "credits": 3
@@ -370,7 +373,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "어획물유지관리학및실험",
       "code": "FST9018",
       "credits": 3
@@ -386,7 +389,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산부산물이용학",
       "code": "FST9021",
       "credits": 3
@@ -394,7 +397,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해양독성정보학",
       "code": "FST9025",
       "credits": 3
@@ -410,7 +413,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "발효대사학",
       "code": "NNF9007",
       "credits": 3

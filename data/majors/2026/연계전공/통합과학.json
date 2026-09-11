@@ -14,6 +14,9 @@
     "secondMajor": 50,
     "minorCredits": 0
   },
+  "curriculumUrls": [
+    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
+  ],
   "courses": [
     {
       "year": 1,

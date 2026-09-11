@@ -15,11 +15,14 @@
     "minorCredits": 0
   },
   "noSecondMajor": true,
+  "curriculumUrls": [
+    "https://vetmed.jnu.ac.kr/vetmed/16489/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "수학1",
       "code": "CLT0082",
       "credits": 3
@@ -27,7 +30,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "일반화학1",
       "code": "CLT0084",
       "credits": 3
@@ -35,7 +38,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "일반물리1",
       "code": "CLT0095",
       "credits": 3
@@ -43,7 +46,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "일반생물1",
       "code": "CLT0097",
       "credits": 3
@@ -51,7 +54,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "자기계발을위한코칭리더십",
       "code": "CLT0761",
       "credits": 3
@@ -59,7 +62,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -83,7 +86,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "수학2",
       "code": "CLT0083",
       "credits": 3
@@ -91,7 +94,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "일반화학2",
       "code": "CLT0085",
       "credits": 3
@@ -99,7 +102,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "일반물리2",
       "code": "CLT0096",
       "credits": 3
@@ -107,7 +110,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "일반생물2",
       "code": "CLT0098",
       "credits": 3
@@ -123,7 +126,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "식품과영양",
       "code": "CLT0110",
       "credits": 3
@@ -131,7 +134,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "기초영어",
       "code": "CLT0592",
       "credits": 3
@@ -139,7 +142,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "언어의이해",
       "code": "CLT0725",
       "credits": 3
@@ -147,7 +150,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "기초통계학",
       "code": "CLT0933",
       "credits": 3

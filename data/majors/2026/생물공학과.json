@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 30
   },
+  "curriculumUrls": [
+    "https://bte.jnu.ac.kr/bte/10988/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학1",
       "code": "CLT0082",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반화학1",
       "code": "CLT0084",
       "credits": 3
@@ -34,7 +37,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "화학실험1",
       "code": "CLT0089",
       "credits": 1
@@ -42,7 +45,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "생물실험1",
       "code": "CLT0091",
       "credits": 1
@@ -50,7 +53,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리1",
       "code": "CLT0095",
       "credits": 3
@@ -58,7 +61,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반생물1",
       "code": "CLT0097",
       "credits": 3
@@ -82,7 +85,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학2",
       "code": "CLT0083",
       "credits": 3
@@ -90,7 +93,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -98,7 +101,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "성찰과소통을위한글쓰기",
       "code": "CLT0888",
       "credits": 3
@@ -138,7 +141,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "무기화학",
       "code": "CHE3049",
       "credits": 3
@@ -178,7 +181,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "MATLAB프로그래밍및실습",
       "code": "CHE1006",
       "credits": 3
@@ -202,7 +205,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기기분석",
       "code": "ENG2002",
       "credits": 3
@@ -226,7 +229,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "분자생물학",
       "code": "BIO3067",
       "credits": 3
@@ -290,7 +293,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생물공정제어",
       "code": "BST3009",
       "credits": 3
@@ -298,7 +301,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생물공학2",
       "code": "BST3012",
       "credits": 3
@@ -306,7 +309,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공장설계",
       "code": "BST4012",
       "credits": 3
@@ -330,7 +333,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "무기재료",
       "code": "CHE3041",
       "credits": 3
@@ -346,7 +349,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "식품공학",
       "code": "FST3001",
       "credits": 3
@@ -386,7 +389,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생물공학윤강1",
       "code": "BST4031",
       "credits": 1
@@ -394,7 +397,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생물공학기초연구1",
       "code": "BST4047",
       "credits": 2
@@ -410,7 +413,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생물분리정제기술",
       "code": "CHE3019",
       "credits": 3
@@ -434,7 +437,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "대사공학",
       "code": "BST4006",
       "credits": 3
@@ -442,7 +445,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "발효공학및설계",
       "code": "BST4034",
       "credits": 3
@@ -450,7 +453,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생물공학기초연구2",
       "code": "BST4048",
       "credits": 2
@@ -466,7 +469,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생물공정공학2",
       "code": "CHE4034",
       "credits": 3

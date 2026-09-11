@@ -14,19 +14,22 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://eee.jnu.ac.kr/eee/19367/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
-      "term": 0,
-      "reqCategory": "교선",
+      "term": 1,
+      "reqCategory": "교필",
       "title": "철학과삶",
       "code": "CLT0041",
       "credits": 3
     },
     {
       "year": 1,
-      "term": 0,
-      "reqCategory": "교선",
+      "term": 2,
+      "reqCategory": "교필",
       "title": "성찰과소통을위한글쓰기",
       "code": "CLT0888",
       "credits": 3
@@ -34,47 +37,71 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학1",
       "code": "CLT0082",
       "credits": 3
     },
     {
       "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "일반화학1",
-      "code": "CLT0084",
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "공학설계입문",
+      "code": "ENV1005",
       "credits": 3
     },
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
-      "title": "화학실험1",
-      "code": "CLT0089",
-      "credits": 1
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리1",
       "code": "CLT0095",
       "credits": 3
     },
     {
       "year": 1,
+      "term": 2,
+      "reqCategory": "교필",
+      "title": "수학2",
+      "code": "CLT0083",
+      "credits": 3
+    },
+    {
+      "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리실험1",
       "code": "CLT0510",
       "credits": 1
     },
     {
       "year": 1,
+      "term": 2,
+      "reqCategory": "교필",
+      "title": "일반화학2",
+      "code": "CLT0085",
+      "credits": 3
+    },
+    {
+      "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
+      "title": "일반화학1",
+      "code": "CLT0084",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교필",
+      "title": "화학실험2",
+      "code": "CLT0090",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -82,42 +109,18 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
-      "title": "유체역학",
-      "code": "ACH2006",
+      "reqCategory": "교선",
+      "title": "경제학개론",
+      "code": "",
       "credits": 3
     },
     {
       "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "수학2",
-      "code": "CLT0083",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "일반화학2",
-      "code": "CLT0085",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "화학실험2",
-      "code": "CLT0090",
+      "term": 1,
+      "reqCategory": "교필",
+      "title": "화학실험1",
+      "code": "CLT0089",
       "credits": 1
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "확률및통계",
-      "code": "ENV1001",
-      "credits": 3
     },
     {
       "year": 1,
@@ -130,50 +133,58 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "전필",
-      "title": "공학설계입문",
-      "code": "ENV1005",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
       "reqCategory": "전선",
-      "title": "공학수학1",
-      "code": "ENG1003",
+      "title": "확률및통계",
+      "code": "ENV1001",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
+      "reqCategory": "교선",
+      "title": "한국사",
+      "code": "",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "생활응용컴퓨터",
+      "code": "",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "자연과학을위한컴퓨터과학적사고",
+      "code": "",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
       "reqCategory": "전선",
-      "title": "환경공학개론",
-      "code": "ENV2001",
+      "title": "프로그래밍기초및실습",
+      "code": "",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
-      "title": "환경생태학",
-      "code": "ENV2004",
+      "reqCategory": "교선",
+      "title": "미디어문화와디자인",
+      "code": "",
       "credits": 3
     },
     {
       "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "환경화학",
-      "code": "ENV2012",
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "빅데이터의과학적탐구",
+      "code": "",
       "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "환경에너지공학실험",
-      "code": "ENV4044",
-      "credits": 2
     },
     {
       "year": 2,
@@ -186,9 +197,33 @@
     {
       "year": 2,
       "term": 2,
+      "reqCategory": "전필",
+      "title": "수질관리및실습",
+      "code": "ENV3035",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "환경화학",
+      "code": "ENV2012",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "화학물질관리",
+      "code": "ENV4055",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
       "reqCategory": "전선",
-      "title": "공학수학2",
-      "code": "ENG2004",
+      "title": "공학수학1",
+      "code": "ENG1003",
       "credits": 3
     },
     {
@@ -201,11 +236,43 @@
     },
     {
       "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "환경공학개론",
+      "code": "ENV2001",
+      "credits": 3
+    },
+    {
+      "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
+      "title": "공학수학2",
+      "code": "ENG2004",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "환경생태학",
+      "code": "ENV2004",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
       "title": "환경반응공학및설계",
       "code": "ENV2017",
       "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "환경에너지공학실험(화학/배터리)",
+      "code": "ENV4044",
+      "credits": 2
     },
     {
       "year": 2,
@@ -218,26 +285,10 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전필",
-      "title": "수질관리및실습",
-      "code": "ENV3035",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "화학물질관리",
-      "code": "ENV4055",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
       "reqCategory": "전선",
-      "title": "환경공학실험1",
-      "code": "ENV3020",
-      "credits": 2
+      "title": "환경공학기초실험(MES/미생물)",
+      "code": "",
+      "credits": 3
     },
     {
       "year": 3,
@@ -249,10 +300,10 @@
     },
     {
       "year": 3,
-      "term": 1,
+      "term": 2,
       "reqCategory": "전필",
-      "title": "폐자원처리및에너지화공학",
-      "code": "ENV3029",
+      "title": "대기오염관리",
+      "code": "ENV3009",
       "credits": 3
     },
     {
@@ -265,6 +316,30 @@
     },
     {
       "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "에너지시스템설계",
+      "code": "ENV4043",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "폐자원처리및에너지화공학",
+      "code": "ENV3029",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "유해폐기물관리및토양복원공학",
+      "code": "ENV3025",
+      "credits": 3
+    },
+    {
+      "year": 3,
       "term": 1,
       "reqCategory": "전필",
       "title": "환경에너지공학및실습",
@@ -273,10 +348,10 @@
     },
     {
       "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "환경및기후변화영향평가",
-      "code": "ENV4036",
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "토양환경화학",
+      "code": "ENV2016",
       "credits": 3
     },
     {
@@ -290,41 +365,33 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
-      "title": "토양환경화학",
-      "code": "ENV2016",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "대기오염관리",
-      "code": "ENV3009",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
       "reqCategory": "전선",
-      "title": "환경공학실험2",
-      "code": "ENV3021",
+      "title": "폐수처리공학및실습",
+      "code": "ENV3038",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "환경공학실험1(폐기물/수질)",
+      "code": "ENV3020",
       "credits": 2
     },
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "전필",
-      "title": "유해폐기물관리및토양복원공학",
-      "code": "ENV3025",
-      "credits": 3
+      "reqCategory": "전선",
+      "title": "환경공학실험2(대기/LCA)",
+      "code": "ENV3021",
+      "credits": 2
     },
     {
       "year": 3,
-      "term": 2,
+      "term": 1,
       "reqCategory": "전선",
-      "title": "폐수처리공학및실습",
-      "code": "ENV3038",
+      "title": "환경및기후변화영향평가",
+      "code": "ENV4036",
       "credits": 3
     },
     {
@@ -336,19 +403,35 @@
       "credits": 3
     },
     {
-      "year": 3,
-      "term": 2,
+      "year": 4,
+      "term": 1,
       "reqCategory": "전필",
-      "title": "에너지시스템설계",
-      "code": "ENV4043",
+      "title": "환경공학종합설계(캡스톤디자인)",
+      "code": "ENV4038",
       "credits": 3
     },
     {
       "year": 4,
-      "term": 0,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "바이오에너지",
+      "code": "WSE2009",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
       "reqCategory": "전필",
-      "title": "환경공학종합설계(캡스톤디자인)",
-      "code": "ENV4038",
+      "title": "환경전기화학",
+      "code": "ENV4030",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "환경공정설계및실습",
+      "code": "ENV4037",
       "credits": 3
     },
     {
@@ -361,26 +444,10 @@
     },
     {
       "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "현장체험실습",
-      "code": "ENV4017",
-      "credits": 2
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "폐기물에너지공학",
-      "code": "ENV4029",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "환경전기화학",
-      "code": "ENV4030",
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "환경지식재산",
+      "code": "ENV4031",
       "credits": 3
     },
     {
@@ -394,81 +461,9 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
-      "title": "에너지융합공학",
-      "code": "ENV4039",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
       "reqCategory": "전선",
       "title": "환경안전공학및실습",
       "code": "ENV4040",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "소음및진동",
-      "code": "ENV3017",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "환경지식재산",
-      "code": "ENV4031",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "환경공단밀착형교육및실습",
-      "code": "ENV4032",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "환경공정설계및실습",
-      "code": "ENV4037",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "바이오매스자원화",
-      "code": "ENV4041",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "환경법규",
-      "code": "ENV4042",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "환경공학실험3",
-      "code": "ENV4056",
-      "credits": 2
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "바이오에너지",
-      "code": "WSE2009",
       "credits": 3
     }
   ]

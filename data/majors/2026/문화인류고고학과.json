@@ -14,11 +14,14 @@
     "secondMajor": 39,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://illyu.jnu.ac.kr/illyu/12686/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "인류진화와고대문명",
       "code": "CLT0839",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "세계문화탐험",
       "code": "CLT0958",
       "credits": 3
@@ -106,7 +109,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "고고학사",
       "code": "ANP2023",
       "credits": 3
@@ -130,7 +133,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "젠더와가족",
       "code": "ANP4037",
       "credits": 3
@@ -194,7 +197,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "서양고고학",
       "code": "ANP2024",
       "credits": 3
@@ -210,7 +213,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "문화와종교현상",
       "code": "ANP3020",
       "credits": 3
@@ -242,7 +245,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "박물관과미술관",
       "code": "ANP4043",
       "credits": 3
@@ -282,7 +285,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "동남아시아고고학",
       "code": "ANP4027",
       "credits": 3
@@ -290,7 +293,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "고분과고대사회",
       "code": "ANP4046",
       "credits": 3

@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://mobility.jnu.ac.kr/imob/20945/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학1",
       "code": "CLT0082",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학2",
       "code": "CLT0083",
       "credits": 3
@@ -34,7 +37,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리1",
       "code": "CLT0095",
       "credits": 3
@@ -42,7 +45,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리2",
       "code": "CLT0096",
       "credits": 3
@@ -50,7 +53,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리실험1",
       "code": "CLT0510",
       "credits": 1
@@ -58,7 +61,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리실험2",
       "code": "CLT0511",
       "credits": 1
@@ -186,7 +189,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "차량소음진동공학",
       "code": "IIM0017",
       "credits": 3
@@ -194,7 +197,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "마이크로프로세서",
       "code": "IIM0029",
       "credits": 3
@@ -210,7 +213,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "창의공학설계",
       "code": "IIM0034",
       "credits": 3
@@ -258,7 +261,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "차량센서및계측공학",
       "code": "IIM0006",
       "credits": 3
@@ -274,7 +277,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "모빌리티전장시스템",
       "code": "IIM0022",
       "credits": 3
@@ -298,7 +301,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "모빌리티인식시스템",
       "code": "IIM0039",
       "credits": 3
@@ -314,7 +317,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지능형차량네트워크",
       "code": "MOB0003",
       "credits": 3
@@ -322,7 +325,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "CAD/CAM및실습",
       "code": "IDE4003",
       "credits": 3
@@ -330,7 +333,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "자동차전자시스템제어",
       "code": "IIM0005",
       "credits": 3
@@ -338,7 +341,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "모빌리티캡스톤디자인2",
       "code": "IIM0013",
       "credits": 3
@@ -346,7 +349,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "모빌리티항법시스템",
       "code": "IIM0025",
       "credits": 3
@@ -354,7 +357,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "모빌리티전력변환시스템",
       "code": "IIM0027",
       "credits": 3
@@ -362,7 +365,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "모빌리티세미나2",
       "code": "IIM0037",
       "credits": 1
@@ -370,7 +373,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "차량생산제조",
       "code": "IIM0038",
       "credits": 3
@@ -378,7 +381,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현장실습1",
       "code": "IIM0044",
       "credits": 2
@@ -394,7 +397,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "임베디드시스템",
       "code": "ECE4044",
       "credits": 3
@@ -402,7 +405,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "모빌리티PBL",
       "code": "IIM0008",
       "credits": 3
@@ -410,7 +413,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "모빌리티와에너지",
       "code": "IIM0028",
       "credits": 3
@@ -418,7 +421,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "차량구동시스템",
       "code": "IIM0040",
       "credits": 3
@@ -426,7 +429,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "모빌리티자율주행2",
       "code": "IIM0042",
       "credits": 3
@@ -434,7 +437,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현장실습2",
       "code": "IIM0047",
       "credits": 3
@@ -442,7 +445,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "미래차설계프로젝트1",
       "code": "IIM0048",
       "credits": 3
@@ -450,7 +453,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "미래차설계프로젝트2",
       "code": "IIM0049",
       "credits": 3

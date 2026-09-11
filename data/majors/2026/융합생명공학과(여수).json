@@ -14,6 +14,9 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://biotech.jnu.ac.kr/biotech/1129/subview.do"
+  ],
   "courses": [
     {
       "year": 1,

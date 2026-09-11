@@ -14,6 +14,9 @@
     "secondMajor": 48,
     "minorCredits": 0
   },
+  "curriculumUrls": [
+    "https://itce.jnu.ac.kr/itce/3330/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
@@ -42,7 +45,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "유기화학",
       "code": "ITC2001",
       "credits": 3
@@ -50,7 +53,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디지털회로설계",
       "code": "ITC2006",
       "credits": 3
@@ -114,7 +117,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "석유화학공업",
       "code": "ITC2009",
       "credits": 3
@@ -130,7 +133,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산업공학사례연구",
       "code": "ITC2011",
       "credits": 3

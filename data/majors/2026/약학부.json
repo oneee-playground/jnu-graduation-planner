@@ -1,24 +1,8 @@
 {
   "id": "약학부",
   "displayName": "약학부",
-  "defaultThresholds": {
-    "genReq": 6,
-    "genElec": 26,
-    "majorReq": 128,
-    "majorElec": 65,
-    "majorAdv": 0,
-    "genSelect": 0,
-    "total": 225,
-    "minGpa": 1.75,
-    "genMax": 45,
-    "secondMajor": 193,
-    "minorCredits": 0
-  },
   "noSecondMajor": true,
   "tracks": [
-    {
-      "name": "산업제약학 (데이터 없음)"
-    },
     {
       "name": "약학",
       "thresholds": {
@@ -33,7 +17,948 @@
         "genMax": 45,
         "secondMajor": 193,
         "minorCredits": 0
-      }
+      },
+      "curriculumUrls": [
+        "https://pharmacy.jnu.ac.kr/pharmacy/7217/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "분자생물학",
+          "code": "BIO3067",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "생약학1",
+          "code": "PHM1020",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약물동태학",
+          "code": "PHM1023",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "화학요법제학",
+          "code": "PHM2033",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "물리약학1",
+          "code": "PHM3008",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "병태생리학1",
+          "code": "PHM4092",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약화학3",
+          "code": "PHM4134",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "보건의료빅데이터분석",
+          "code": "PHM4135",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약학실험1",
+          "code": "PHM4146",
+          "credits": 1
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "기기분석학",
+          "code": "ENG1005",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "의약품합성학1",
+          "code": "PHM1026",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "무기/방사성의약화학",
+          "code": "PHM1027",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "물리약학2",
+          "code": "PHM2022",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "병태생리학2",
+          "code": "PHM2031",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "향장품학",
+          "code": "PHM3002",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "생약학2",
+          "code": "PHM3015",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "표적구조분석및약물설계",
+          "code": "PHM4136",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "체계적문헌고찰",
+          "code": "PHM4137",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약학실험2",
+          "code": "PHM4147",
+          "credits": 1
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "생물약제학",
+          "code": "PHM4166",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "정밀의약분리분석",
+          "code": "PHM4171",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "임상생화학",
+          "code": "PHM2024",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "예방약학1",
+          "code": "PHM2026",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "제제설계학",
+          "code": "PHM2027",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "독성학",
+          "code": "PHM3003",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "의약화학1",
+          "code": "PHM3021",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약물학1",
+          "code": "PHM4011",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "천연물약품화학",
+          "code": "PHM4034",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "조제학",
+          "code": "PHM4044",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "의약품합성학2",
+          "code": "PHM4094",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약물전달학",
+          "code": "PHM4125",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "디지털치료약학",
+          "code": "PHM4138",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약학실험3",
+          "code": "PHM4148",
+          "credits": 1
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "생물의약분석학",
+          "code": "PHM4165",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "종양생물학",
+          "code": "PHM4167",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "규제과학개론",
+          "code": "PHM4172",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약제학1",
+          "code": "PHM2025",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "제약산업학",
+          "code": "PHM2042",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "건강기능식품학",
+          "code": "PHM3039",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "예비약무실습(임상,조제)",
+          "code": "PHM3053",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "천연물화학",
+          "code": "PHM4030",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "예방약학2",
+          "code": "PHM4037",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약물유전체학",
+          "code": "PHM4058",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "면역학",
+          "code": "PHM4093",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약물학2",
+          "code": "PHM4102",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약품설계",
+          "code": "PHM4104",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "신약개발론",
+          "code": "PHM4110",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "의약화학2",
+          "code": "PHM4124",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "면역항암신약개발",
+          "code": "PHM4140",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약학실험4",
+          "code": "PHM4149",
+          "credits": 1
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "면역약물학",
+          "code": "PHM3006",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약물치료학1",
+          "code": "PHM3046",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약물치료학2",
+          "code": "PHM3047",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약제학2",
+          "code": "PHM4018",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "퇴행성질환",
+          "code": "PHM4084",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "한약제제학",
+          "code": "PHM4088",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "의약품제조관리학",
+          "code": "PHM4106",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "생물약품전달학",
+          "code": "PHM4109",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약물학3",
+          "code": "PHM4141",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "실무교육1",
+          "code": "PHM4157",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "응용면역학",
+          "code": "PHM4163",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "사회약학1",
+          "code": "PHM4173",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "의약품행정학",
+          "code": "PHM1019",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약물상호작용",
+          "code": "PHM3005",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "생물의약품학",
+          "code": "PHM3037",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약물치료학3",
+          "code": "PHM3048",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "신약학",
+          "code": "PHM4023",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "응용약물학",
+          "code": "PHM4031",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약전및제제평가학",
+          "code": "PHM4095",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약물치료학4",
+          "code": "PHM4101",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물의약품학",
+          "code": "PHM4111",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약물경제학",
+          "code": "PHM4142",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "제제설계법",
+          "code": "PHM4143",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "실무교육2",
+          "code": "PHM4158",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "대사성질환치료약물학",
+          "code": "PHM4162",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "임상약리학",
+          "code": "PHM4164",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "사회약학2",
+          "code": "PHM4174",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약무실습1",
+          "code": "PHM3041",
+          "credits": 3
+        },
+        {
+          "year": 6,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약무실습2",
+          "code": "PHM3043",
+          "credits": 3
+        },
+        {
+          "year": 6,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약무실습3",
+          "code": "PHM3044",
+          "credits": 3
+        },
+        {
+          "year": 6,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약무실습4",
+          "code": "PHM4041",
+          "credits": 3
+        },
+        {
+          "year": 6,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약학심화약무실습1",
+          "code": "PHM4081",
+          "credits": 4
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "임상약물동태학",
+          "code": "PHM2003",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "산업약학",
+          "code": "PHM4025",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약무관계법규",
+          "code": "PHM4040",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약물남용학",
+          "code": "PHM4053",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약학심화약무실습2",
+          "code": "PHM4082",
+          "credits": 4
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약학심화약무실습3",
+          "code": "PHM4083",
+          "credits": 4
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "천연물의약품",
+          "code": "PHM4127",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "맞춤약물요법",
+          "code": "PHM4144",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약학연구",
+          "code": "PHM4159",
+          "credits": 1
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "수학1",
+          "code": "CLT0082",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약학개론",
+          "code": "PHM1012",
+          "credits": 1
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "기초약화학1",
+          "code": "PHM4128",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "기초약학생물1",
+          "code": "PHM4154",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "수학2",
+          "code": "CLT0083",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "기초약화학2",
+          "code": "PHM4129",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "기초약학생물2",
+          "code": "PHM4155",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약품생화학1",
+          "code": "PHM1006",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약학통계학",
+          "code": "PHM1024",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "한약학개론",
+          "code": "PHM2006",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해부생리학1",
+          "code": "PHM2020",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "미생물학1",
+          "code": "PHM4122",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약화학1",
+          "code": "PHM4132",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "유전학",
+          "code": "PHM4161",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "물리화학",
+          "code": "PHM4168",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약품생화학2",
+          "code": "PHM1013",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해부생리학2",
+          "code": "PHM2021",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "세포생물학",
+          "code": "PHM2032",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약품분석학",
+          "code": "PHM4089",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약용식물학",
+          "code": "PHM4091",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "미생물학2",
+          "code": "PHM4123",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약화학2",
+          "code": "PHM4133",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "기초약학실험",
+          "code": "PHM4145",
+          "credits": 1
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약학윤리",
+          "code": "PHM4156",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약학프로그래밍",
+          "code": "PHM4169",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "바이러스학",
+          "code": "PHM4170",
+          "credits": 2
+        }
+      ]
     },
     {
       "name": "제약학",
@@ -49,1134 +974,951 @@
         "genMax": 45,
         "secondMajor": 193,
         "minorCredits": 0
-      }
+      },
+      "curriculumUrls": [
+        "https://pharmacy.jnu.ac.kr/pharmacy/7219/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "분자생물학",
+          "code": "BIO3067",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "생약학1",
+          "code": "PHM1020",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약물동태학",
+          "code": "PHM1023",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "화학요법제학",
+          "code": "PHM2033",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "물리약학1",
+          "code": "PHM3008",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "병태생리학1",
+          "code": "PHM4092",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약화학3",
+          "code": "PHM4134",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "보건의료빅데이터분석",
+          "code": "PHM4135",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "제약학실험1",
+          "code": "PHM4150",
+          "credits": 1
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "기기분석학",
+          "code": "ENG1005",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "의약품합성학1",
+          "code": "PHM1026",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "무기/방사성의약화학",
+          "code": "PHM1027",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "물리약학2",
+          "code": "PHM2022",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "병태생리학2",
+          "code": "PHM2031",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "향장품학",
+          "code": "PHM3002",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "생약학2",
+          "code": "PHM3015",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "표적구조분석및약물설계",
+          "code": "PHM4136",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "체계적문헌고찰",
+          "code": "PHM4137",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "제약학실험2",
+          "code": "PHM4151",
+          "credits": 1
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "생물약제학",
+          "code": "PHM4166",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "정밀의약분리분석",
+          "code": "PHM4171",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "임상생화학",
+          "code": "PHM2024",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "예방약학1",
+          "code": "PHM2026",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "제제설계학",
+          "code": "PHM2027",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "독성학",
+          "code": "PHM3003",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "의약화학1",
+          "code": "PHM3021",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약물학1",
+          "code": "PHM4011",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "천연물약품화학",
+          "code": "PHM4034",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "조제학",
+          "code": "PHM4044",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "의약품합성학2",
+          "code": "PHM4094",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약물전달학",
+          "code": "PHM4125",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "디지털치료약학",
+          "code": "PHM4138",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "제약학실험3",
+          "code": "PHM4152",
+          "credits": 1
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "생물의약분석학",
+          "code": "PHM4165",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "종양생물학",
+          "code": "PHM4167",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "규제과학개론",
+          "code": "PHM4172",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약제학1",
+          "code": "PHM2025",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "제약산업학",
+          "code": "PHM2042",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "건강기능식품학",
+          "code": "PHM3039",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "예비약무실습(임상,조제)",
+          "code": "PHM3053",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "천연물화학",
+          "code": "PHM4030",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "예방약학2",
+          "code": "PHM4037",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약물유전체학",
+          "code": "PHM4058",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "면역학",
+          "code": "PHM4093",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약물학2",
+          "code": "PHM4102",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약품설계",
+          "code": "PHM4104",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "신약개발론",
+          "code": "PHM4110",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "의약화학2",
+          "code": "PHM4124",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "면역항암신약개발",
+          "code": "PHM4140",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "제약학실험4",
+          "code": "PHM4153",
+          "credits": 1
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "면역약물학",
+          "code": "PHM3006",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약물치료학1",
+          "code": "PHM3046",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약물치료학2",
+          "code": "PHM3047",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약제학2",
+          "code": "PHM4018",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "퇴행성질환",
+          "code": "PHM4084",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "한약제제학",
+          "code": "PHM4088",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "의약품제조관리학",
+          "code": "PHM4106",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "생물약품전달학",
+          "code": "PHM4109",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약물학3",
+          "code": "PHM4141",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "실무교육1",
+          "code": "PHM4157",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "응용면역학",
+          "code": "PHM4163",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "사회약학1",
+          "code": "PHM4173",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "의약품행정학",
+          "code": "PHM1019",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약물상호작용",
+          "code": "PHM3005",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "생물의약품학",
+          "code": "PHM3037",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약물치료학3",
+          "code": "PHM3048",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "신약학",
+          "code": "PHM4023",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "응용약물학",
+          "code": "PHM4031",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약전및제제평가학",
+          "code": "PHM4095",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약물치료학4",
+          "code": "PHM4101",
+          "credits": 3
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물의약품학",
+          "code": "PHM4111",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약물경제학",
+          "code": "PHM4142",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "제제설계법",
+          "code": "PHM4143",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "실무교육2",
+          "code": "PHM4158",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "대사성질환치료약물학",
+          "code": "PHM4162",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "임상약리학",
+          "code": "PHM4164",
+          "credits": 2
+        },
+        {
+          "year": 5,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "사회약학2",
+          "code": "PHM4174",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약무실습1",
+          "code": "PHM3041",
+          "credits": 3
+        },
+        {
+          "year": 6,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약무실습2",
+          "code": "PHM3043",
+          "credits": 3
+        },
+        {
+          "year": 6,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약무실습3",
+          "code": "PHM3044",
+          "credits": 3
+        },
+        {
+          "year": 6,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약무실습4",
+          "code": "PHM4041",
+          "credits": 3
+        },
+        {
+          "year": 6,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "제약학심화약무실습1",
+          "code": "PHM4085",
+          "credits": 4
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "임상약물동태학",
+          "code": "PHM2003",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "산업약학",
+          "code": "PHM4025",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약무관계법규",
+          "code": "PHM4040",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약물남용학",
+          "code": "PHM4053",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "제약학심화약무실습2",
+          "code": "PHM4086",
+          "credits": 4
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "제약학심화약무실습3",
+          "code": "PHM4087",
+          "credits": 4
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "천연물의약품",
+          "code": "PHM4127",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "맞춤약물요법",
+          "code": "PHM4144",
+          "credits": 2
+        },
+        {
+          "year": 6,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "제약학연구",
+          "code": "PHM4160",
+          "credits": 1
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "수학1",
+          "code": "CLT0082",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약학개론",
+          "code": "PHM1012",
+          "credits": 1
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "기초약화학1",
+          "code": "PHM4128",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "기초약학생물1",
+          "code": "PHM4154",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "수학2",
+          "code": "CLT0083",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "기초약화학2",
+          "code": "PHM4129",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "기초약학생물2",
+          "code": "PHM4155",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "약품생화학1",
+          "code": "PHM1006",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약학통계학",
+          "code": "PHM1024",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "한약학개론",
+          "code": "PHM2006",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해부생리학1",
+          "code": "PHM2020",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "미생물학1",
+          "code": "PHM4122",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "약화학1",
+          "code": "PHM4132",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "유전학",
+          "code": "PHM4161",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "물리화학",
+          "code": "PHM4168",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약품생화학2",
+          "code": "PHM1013",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해부생리학2",
+          "code": "PHM2021",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "세포생물학",
+          "code": "PHM2032",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약품분석학",
+          "code": "PHM4089",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "약용식물학",
+          "code": "PHM4091",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "미생물학2",
+          "code": "PHM4123",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약화학2",
+          "code": "PHM4133",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "기초약학실험",
+          "code": "PHM4145",
+          "credits": 1
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약학윤리",
+          "code": "PHM4156",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "약학프로그래밍",
+          "code": "PHM4169",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "바이러스학",
+          "code": "PHM4170",
+          "credits": 2
+        }
+      ]
     }
   ],
-  "courses": [
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "수학1",
-      "code": "CLT0082",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "약학개론",
-      "code": "PHM1012",
-      "credits": 1,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "기초약화학1",
-      "code": "PHM4128",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "기초약학생물1",
-      "code": "PHM4154",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "수학2",
-      "code": "CLT0083",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "기초약화학2",
-      "code": "PHM4129",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "기초약학생물2",
-      "code": "PHM4155",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "약품생화학1",
-      "code": "PHM1006",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "약학통계학",
-      "code": "PHM1024",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "한약학개론",
-      "code": "PHM2006",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "해부생리학1",
-      "code": "PHM2020",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "미생물학1",
-      "code": "PHM4122",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "약화학1",
-      "code": "PHM4132",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "유전학",
-      "code": "PHM4161",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "물리화학",
-      "code": "PHM4168",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "약품생화학2",
-      "code": "PHM1013",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "해부생리학2",
-      "code": "PHM2021",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "세포생물학",
-      "code": "PHM2032",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "약품분석학",
-      "code": "PHM4089",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "약용식물학",
-      "code": "PHM4091",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "미생물학2",
-      "code": "PHM4123",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "약화학2",
-      "code": "PHM4133",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "기초약학실험",
-      "code": "PHM4145",
-      "credits": 1,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "약학윤리",
-      "code": "PHM4156",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약학프로그래밍",
-      "code": "PHM4169",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "바이러스학",
-      "code": "PHM4170",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "분자생물학",
-      "code": "BIO3067",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "생약학1",
-      "code": "PHM1020",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "약물동태학",
-      "code": "PHM1023",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "화학요법제학",
-      "code": "PHM2033",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "물리약학1",
-      "code": "PHM3008",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "병태생리학1",
-      "code": "PHM4092",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "약화학3",
-      "code": "PHM4134",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "보건의료빅데이터분석",
-      "code": "PHM4135",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "약학실험1",
-      "code": "PHM4146",
-      "credits": 1,
-      "note": "약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "기기분석학",
-      "code": "ENG1005",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "의약품합성학1",
-      "code": "PHM1026",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "무기/방사성의약화학",
-      "code": "PHM1027",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "물리약학2",
-      "code": "PHM2022",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "병태생리학2",
-      "code": "PHM2031",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "향장품학",
-      "code": "PHM3002",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "생약학2",
-      "code": "PHM3015",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "표적구조분석및약물설계",
-      "code": "PHM4136",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "체계적문헌고찰",
-      "code": "PHM4137",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약학실험2",
-      "code": "PHM4147",
-      "credits": 1,
-      "note": "약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "생물약제학",
-      "code": "PHM4166",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "정밀의약분리분석",
-      "code": "PHM4171",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "임상생화학",
-      "code": "PHM2024",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "예방약학1",
-      "code": "PHM2026",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "제제설계학",
-      "code": "PHM2027",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "독성학",
-      "code": "PHM3003",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "의약화학1",
-      "code": "PHM3021",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약물학1",
-      "code": "PHM4011",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "천연물약품화학",
-      "code": "PHM4034",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "조제학",
-      "code": "PHM4044",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "의약품합성학2",
-      "code": "PHM4094",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약물전달학",
-      "code": "PHM4125",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "디지털치료약학",
-      "code": "PHM4138",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약학실험3",
-      "code": "PHM4148",
-      "credits": 1,
-      "note": "약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "생물의약분석학",
-      "code": "PHM4165",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "종양생물학",
-      "code": "PHM4167",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "규제과학개론",
-      "code": "PHM4172",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약제학1",
-      "code": "PHM2025",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "제약산업학",
-      "code": "PHM2042",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "건강기능식품학",
-      "code": "PHM3039",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "예비약무실습(임상,조제)",
-      "code": "PHM3053",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "천연물화학",
-      "code": "PHM4030",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "예방약학2",
-      "code": "PHM4037",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약물유전체학",
-      "code": "PHM4058",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "면역학",
-      "code": "PHM4093",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약물학2",
-      "code": "PHM4102",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약품설계",
-      "code": "PHM4104",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "신약개발론",
-      "code": "PHM4110",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "의약화학2",
-      "code": "PHM4124",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "면역항암신약개발",
-      "code": "PHM4140",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약학실험4",
-      "code": "PHM4149",
-      "credits": 1,
-      "note": "약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "면역약물학",
-      "code": "PHM3006",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약물치료학1",
-      "code": "PHM3046",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약물치료학2",
-      "code": "PHM3047",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약제학2",
-      "code": "PHM4018",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "퇴행성질환",
-      "code": "PHM4084",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "한약제제학",
-      "code": "PHM4088",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "의약품제조관리학",
-      "code": "PHM4106",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "생물약품전달학",
-      "code": "PHM4109",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약물학3",
-      "code": "PHM4141",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "실무교육1",
-      "code": "PHM4157",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "응용면역학",
-      "code": "PHM4163",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 1,
-      "reqCategory": "",
-      "title": "사회약학1",
-      "code": "PHM4173",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "의약품행정학",
-      "code": "PHM1019",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약물상호작용",
-      "code": "PHM3005",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "생물의약품학",
-      "code": "PHM3037",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약물치료학3",
-      "code": "PHM3048",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "신약학",
-      "code": "PHM4023",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "응용약물학",
-      "code": "PHM4031",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약전및제제평가학",
-      "code": "PHM4095",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약물치료학4",
-      "code": "PHM4101",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물의약품학",
-      "code": "PHM4111",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약물경제학",
-      "code": "PHM4142",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "제제설계법",
-      "code": "PHM4143",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "실무교육2",
-      "code": "PHM4158",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "대사성질환치료약물학",
-      "code": "PHM4162",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "임상약리학",
-      "code": "PHM4164",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 5,
-      "term": 2,
-      "reqCategory": "",
-      "title": "사회약학2",
-      "code": "PHM4174",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 6,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약무실습1",
-      "code": "PHM3041",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 6,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약무실습2",
-      "code": "PHM3043",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 6,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약무실습3",
-      "code": "PHM3044",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 6,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약무실습4",
-      "code": "PHM4041",
-      "credits": 3,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 6,
-      "term": 1,
-      "reqCategory": "",
-      "title": "약학심화약무실습1",
-      "code": "PHM4081",
-      "credits": 4,
-      "note": "약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "임상약물동태학",
-      "code": "PHM2003",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "산업약학",
-      "code": "PHM4025",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약무관계법규",
-      "code": "PHM4040",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약물남용학",
-      "code": "PHM4053",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약학심화약무실습2",
-      "code": "PHM4082",
-      "credits": 4,
-      "note": "약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약학심화약무실습3",
-      "code": "PHM4083",
-      "credits": 4,
-      "note": "약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "천연물의약품",
-      "code": "PHM4127",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "맞춤약물요법",
-      "code": "PHM4144",
-      "credits": 2,
-      "note": "약학, 제약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "약학연구",
-      "code": "PHM4159",
-      "credits": 1,
-      "note": "약학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "제약학실험1",
-      "code": "PHM4150",
-      "credits": 1,
-      "note": "제약학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "제약학실험2",
-      "code": "PHM4151",
-      "credits": 1,
-      "note": "제약학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "제약학실험3",
-      "code": "PHM4152",
-      "credits": 1,
-      "note": "제약학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "제약학실험4",
-      "code": "PHM4153",
-      "credits": 1,
-      "note": "제약학"
-    },
-    {
-      "year": 6,
-      "term": 1,
-      "reqCategory": "",
-      "title": "제약학심화약무실습1",
-      "code": "PHM4085",
-      "credits": 4,
-      "note": "제약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "제약학심화약무실습2",
-      "code": "PHM4086",
-      "credits": 4,
-      "note": "제약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "제약학심화약무실습3",
-      "code": "PHM4087",
-      "credits": 4,
-      "note": "제약학"
-    },
-    {
-      "year": 6,
-      "term": 2,
-      "reqCategory": "",
-      "title": "제약학연구",
-      "code": "PHM4160",
-      "credits": 1,
-      "note": "제약학"
-    }
+  "curriculumUrls": [
+    "https://pharmacy.jnu.ac.kr/pharmacy/7216/subview.do"
   ]
 }

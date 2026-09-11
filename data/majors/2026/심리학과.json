@@ -14,6 +14,9 @@
     "secondMajor": 39,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://psyche.jnu.ac.kr/psyche/9166/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "상담교육론",
       "code": "EDU0114",
       "credits": 3
@@ -146,7 +149,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지각심리학",
       "code": "PSY2007",
       "credits": 3
@@ -162,7 +165,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "조직심리학",
       "code": "PSY3008",
       "credits": 3
@@ -178,7 +181,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "문화심리학",
       "code": "PSY4004",
       "credits": 3
@@ -186,7 +189,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "임상및상담실습",
       "code": "PSY4023",
       "credits": 3
@@ -218,7 +221,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "긍정심리학",
       "code": "PSY2018",
       "credits": 3
@@ -250,7 +253,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "정서심리학",
       "code": "PSY3020",
       "credits": 3
@@ -274,7 +277,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "재활심리학",
       "code": "PSY2022",
       "credits": 3
@@ -290,7 +293,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "심리학사",
       "code": "PSY4002",
       "credits": 3
@@ -322,7 +325,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "특수아상담",
       "code": "PSY4016",
       "credits": 3
@@ -330,7 +333,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "심리학현장실습",
       "code": "PSY4022",
       "credits": 3

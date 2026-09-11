@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://mechatronics.jnu.ac.kr/mechatronics/18199/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "공학전공탐색",
       "code": "CLT1006",
       "credits": 2
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "공학에서의인간중심디자인",
       "code": "CLT1007",
       "credits": 3
@@ -58,7 +61,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기기기",
       "code": "MTS0022",
       "credits": 3
@@ -90,7 +93,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "마이크로프로세서",
       "code": "MPE0042",
       "credits": 3
@@ -122,7 +125,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수치해석",
       "code": "MPE0017",
       "credits": 3
@@ -138,7 +141,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기계요소설계",
       "code": "MTS0011",
       "credits": 3
@@ -162,7 +165,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "AI로봇제어",
       "code": "MTS0014",
       "credits": 3
@@ -202,7 +205,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "머신러닝",
       "code": "MTS0015",
       "credits": 3
@@ -210,7 +213,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기구학",
       "code": "MTS0016",
       "credits": 3
@@ -218,7 +221,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기전공학실험",
       "code": "MTS0017",
       "credits": 3
@@ -234,7 +237,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현장실습1",
       "code": "MTS0019",
       "credits": 2
@@ -250,7 +253,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "동역학",
       "code": "MTS0032",
       "credits": 3
@@ -258,7 +261,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "센서및액추에이터",
       "code": "MTS0035",
       "credits": 3
@@ -266,7 +269,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "임베디드시스템설계",
       "code": "MPE0036",
       "credits": 3
@@ -290,7 +293,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "자율주행시스템",
       "code": "MTS0003",
       "credits": 3
@@ -298,7 +301,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기계제도",
       "code": "MTS0004",
       "credits": 3
@@ -306,7 +309,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현장실습2",
       "code": "MTS0005",
       "credits": 2
@@ -322,7 +325,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생산시스템설계",
       "code": "MPE0029",
       "credits": 3
@@ -330,7 +333,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "컴퓨터비전",
       "code": "MPE0051",
       "credits": 3

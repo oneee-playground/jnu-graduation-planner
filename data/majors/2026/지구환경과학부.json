@@ -1,19 +1,6 @@
 {
   "id": "지구환경과학부",
   "displayName": "지구환경과학부",
-  "defaultThresholds": {
-    "genReq": 9,
-    "genElec": 21,
-    "majorReq": 18,
-    "majorElec": 30,
-    "majorAdv": 21,
-    "genSelect": 31,
-    "total": 130,
-    "minGpa": 1.75,
-    "genMax": 45,
-    "secondMajor": 48,
-    "minorCredits": 21
-  },
   "tracks": [
     {
       "name": "지질환경",
@@ -29,7 +16,388 @@
         "genMax": 45,
         "secondMajor": 48,
         "minorCredits": 21
-      }
+      },
+      "curriculumUrls": [
+        "https://geology.jnu.ac.kr/geology/18102/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "살아있는지구",
+          "code": "GLG4031",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지사학및실험",
+          "code": "GLG3004",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "환경지질학및실험",
+          "code": "GLG3005",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "지질학개론및실험",
+          "code": "GLG4025",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "광물학및실험",
+          "code": "GLG2005",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지질자료해석및실습",
+          "code": "GLG2012",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "토양환경학및실험",
+          "code": "GLG2013",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지질학자를위한수학및연습",
+          "code": "GLG2021",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지구물리학및실험",
+          "code": "GLG3006",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "화성암석학및실험",
+          "code": "GLG3014",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "야외지질학및실험",
+          "code": "GLG4006",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지구과학교육론",
+          "code": "EGL3002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양지질및실험",
+          "code": "GLG2022",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "고생물학및실험",
+          "code": "GLG3008",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지하수환경학및실험",
+          "code": "GLG3018",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "변성암석학및실험",
+          "code": "GLG3021",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지질도학및연습",
+          "code": "GLG3026",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "광물화학및실험",
+          "code": "GLG4032",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "원격탐사및실습",
+          "code": "GLG4040",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지구과학교재연구및지도법",
+          "code": "EGL4003",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "결정광학및실험",
+          "code": "GLG3009",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "미고생물학및실험",
+          "code": "GLG3015",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "구조지질학및실험",
+          "code": "GLG3020",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "환경지구화학및실습",
+          "code": "GLG3039",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지하수오염학및실험",
+          "code": "GLG3041",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "연안지질및실험",
+          "code": "GLG3048",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "분석결정학및실험",
+          "code": "GLG4033",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "층서퇴적학및실험",
+          "code": "GLG3019",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "광상학및실험",
+          "code": "GLG3022",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "지질종합조사및실습",
+          "code": "GLG3040",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지질공학및실험",
+          "code": "GLG3046",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "지진학및실습",
+          "code": "GLG3049",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "암석지구화학및실험",
+          "code": "GLG3050",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지질과학자료처리및실습",
+          "code": "GLG4042",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지구과학논리및논술교육",
+          "code": "EGL3004",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "한국의지질및실습",
+          "code": "GLG3013",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "탐사지구물리학및실험",
+          "code": "GLG3030",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "응용지질역학및실험",
+          "code": "GLG4017",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "기후환경학및실습",
+          "code": "GLG4027",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "제4기의고기후·고해양및실험",
+          "code": "GLG4039",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "인공위성측지학및실습",
+          "code": "GLG4041",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "문화재지질학",
+          "code": "GLG4013",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지구미생물학및실험",
+          "code": "GLG4014",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "자원지질학및실험",
+          "code": "GLG4018",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지구정보처리및실습",
+          "code": "GLG4019",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "행성지질학및실습",
+          "code": "GLG4029",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지체구조학및실습",
+          "code": "GLG4036",
+          "credits": 3
+        }
+      ]
     },
     {
       "name": "해양환경",
@@ -45,900 +413,775 @@
         "genMax": 45,
         "secondMajor": 48,
         "minorCredits": 21
-      }
+      },
+      "curriculumUrls": [
+        "https://oceanography.jnu.ac.kr/oceanography/13312/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "연안해양환경실습",
+          "code": "OCN9057",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "일반기상역학및실습",
+          "code": "GLG3037",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "미분방정식",
+          "code": "OCN2003",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "물리해양학및실험1",
+          "code": "OCN2020",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "생물해양학및실험1",
+          "code": "OCN2021",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "지질해양학및실험1",
+          "code": "OCN2022",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "화학해양학및실험1",
+          "code": "OCN2023",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양분석화학및실험",
+          "code": "OCN2028",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양자료처리및실습",
+          "code": "OCN2011",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "물리해양학및실험2",
+          "code": "OCN2024",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "생물해양학및실험2",
+          "code": "OCN2025",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지질해양학및실험2",
+          "code": "OCN2026",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "화학해양학및실험2",
+          "code": "OCN2027",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해산동물학및실험",
+          "code": "OCN3009",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해조류학및실험",
+          "code": "OCN3019",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "해양생태학및실험",
+          "code": "OCN3008",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양퇴적암석학및실험",
+          "code": "OCN3013",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "어류생태학및실험",
+          "code": "OCN3014",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "저서동물생태학및실험",
+          "code": "OCN3023",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "생태독성학개론",
+          "code": "OCN3035",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "대기해양역학및실험",
+          "code": "OCN3042",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지역물리해양학및연습",
+          "code": "OCN3046",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양조사선상실습",
+          "code": "OCN9050",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "부유생물학및실험",
+          "code": "OCN9061",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해수분석학및실험",
+          "code": "OCN3017",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "개체군생태학및실험",
+          "code": "OCN3020",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양미생물학및실험",
+          "code": "OCN3032",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "대기해양수치해석및실습",
+          "code": "OCN3043",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "연안물리해양학및실험",
+          "code": "OCN3047",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양기상기후학및실험",
+          "code": "OCN4063",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양분자생물학및실험",
+          "code": "OCN4068",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양조사방법론및실습",
+          "code": "OCN9052",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양퇴적환경학및실험",
+          "code": "OCN9055",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기초해양수치모델링및실험",
+          "code": "OCN9062",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "AI해양환경분석",
+          "code": "OCN9063",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "기후역학및기후변화모델링",
+          "code": "OCN3044",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양생명공학및실험",
+          "code": "OCN3048",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "연안보전생태학및실험",
+          "code": "OCN4004",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양물리자료분석및연습",
+          "code": "OCN4052",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양과학총론",
+          "code": "OCN4057",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "대기물리학및실험",
+          "code": "OCN4062",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "해양생지화학및실험",
+          "code": "OCN9051",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "퇴적역학및실험",
+          "code": "OCN9056",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양오염론및실험",
+          "code": "OCN3025",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "조석과파랑",
+          "code": "OCN3028",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양생태계모델링및실험",
+          "code": "OCN4064",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "위성해양학",
+          "code": "OCN4067",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "AI활용지구시스템자료분석",
+          "code": "OCN9047",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "살아있는지구",
+          "code": "GLG4031",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지사학및실험",
+          "code": "GLG3004",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "환경지질학및실험",
+          "code": "GLG3005",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "지질학개론및실험",
+          "code": "GLG4025",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "광물학및실험",
+          "code": "GLG2005",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지질자료해석및실습",
+          "code": "GLG2012",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "토양환경학및실험",
+          "code": "GLG2013",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지질학자를위한수학및연습",
+          "code": "GLG2021",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지구물리학및실험",
+          "code": "GLG3006",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "화성암석학및실험",
+          "code": "GLG3014",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "야외지질학및실험",
+          "code": "GLG4006",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지구과학교육론",
+          "code": "EGL3002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해양지질및실험",
+          "code": "GLG2022",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "고생물학및실험",
+          "code": "GLG3008",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지하수환경학및실험",
+          "code": "GLG3018",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "변성암석학및실험",
+          "code": "GLG3021",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지질도학및연습",
+          "code": "GLG3026",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "광물화학및실험",
+          "code": "GLG4032",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "원격탐사및실습",
+          "code": "GLG4040",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지구과학교재연구및지도법",
+          "code": "EGL4003",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "결정광학및실험",
+          "code": "GLG3009",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "미고생물학및실험",
+          "code": "GLG3015",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "구조지질학및실험",
+          "code": "GLG3020",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "환경지구화학및실습",
+          "code": "GLG3039",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지하수오염학및실험",
+          "code": "GLG3041",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "연안지질및실험",
+          "code": "GLG3048",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "분석결정학및실험",
+          "code": "GLG4033",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "층서퇴적학및실험",
+          "code": "GLG3019",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "광상학및실험",
+          "code": "GLG3022",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "지질종합조사및실습",
+          "code": "GLG3040",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지질공학및실험",
+          "code": "GLG3046",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "지진학및실습",
+          "code": "GLG3049",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "암석지구화학및실험",
+          "code": "GLG3050",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지질과학자료처리및실습",
+          "code": "GLG4042",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지구과학논리및논술교육",
+          "code": "EGL3004",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "한국의지질및실습",
+          "code": "GLG3013",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "탐사지구물리학및실험",
+          "code": "GLG3030",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "응용지질역학및실험",
+          "code": "GLG4017",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "기후환경학및실습",
+          "code": "GLG4027",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "제4기의고기후·고해양및실험",
+          "code": "GLG4039",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "인공위성측지학및실습",
+          "code": "GLG4041",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "문화재지질학",
+          "code": "GLG4013",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지구미생물학및실험",
+          "code": "GLG4014",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "자원지질학및실험",
+          "code": "GLG4018",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지구정보처리및실습",
+          "code": "GLG4019",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "행성지질학및실습",
+          "code": "GLG4029",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지체구조학및실습",
+          "code": "GLG4036",
+          "credits": 3
+        }
+      ]
     }
   ],
-  "courses": [
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "수학1",
-      "code": "CLT0082",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "일반화학1",
-      "code": "CLT0084",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "일반물리1",
-      "code": "CLT0095",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "일반생물1",
-      "code": "CLT0097",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "살아있는지구",
-      "code": "GLG4031",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지사학및실험",
-      "code": "GLG3004",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "환경지질학및실험",
-      "code": "GLG3005",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "지질학개론및실험",
-      "code": "GLG4025",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "광물학및실험",
-      "code": "GLG2005",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "지질자료해석및실습",
-      "code": "GLG2012",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "토양환경학및실험",
-      "code": "GLG2013",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "지질학자를위한수학및연습",
-      "code": "GLG2021",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "지구물리학및실험",
-      "code": "GLG3006",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "화성암석학및실험",
-      "code": "GLG3014",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "야외지질학및실험",
-      "code": "GLG4006",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지구과학교육론",
-      "code": "EGL3002",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해양지질및실험",
-      "code": "GLG2022",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "고생물학및실험",
-      "code": "GLG3008",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지하수환경학및실험",
-      "code": "GLG3018",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "변성암석학및실험",
-      "code": "GLG3021",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지질도학및연습",
-      "code": "GLG3026",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "광물화학및실험",
-      "code": "GLG4032",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "원격탐사및실습",
-      "code": "GLG4040",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "지구과학교재연구및지도법",
-      "code": "EGL4003",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "결정광학및실험",
-      "code": "GLG3009",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "미고생물학및실험",
-      "code": "GLG3015",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "구조지질학및실험",
-      "code": "GLG3020",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "환경지구화학및실습",
-      "code": "GLG3039",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "지하수오염학및실험",
-      "code": "GLG3041",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "연안지질및실험",
-      "code": "GLG3048",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "분석결정학및실험",
-      "code": "GLG4033",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "층서퇴적학및실험",
-      "code": "GLG3019",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "광상학및실험",
-      "code": "GLG3022",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지질종합조사및실습",
-      "code": "GLG3040",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지질공학및실험",
-      "code": "GLG3046",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지진학및실습",
-      "code": "GLG3049",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "암석지구화학및실험",
-      "code": "GLG3050",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지질과학자료처리및실습",
-      "code": "GLG4042",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "지구과학논리및논술교육",
-      "code": "EGL3004",
-      "credits": 2,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "한국의지질및실습",
-      "code": "GLG3013",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "탐사지구물리학및실험",
-      "code": "GLG3030",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "응용지질역학및실험",
-      "code": "GLG4017",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "기후환경학및실습",
-      "code": "GLG4027",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "제4기의고기후·고해양및실험",
-      "code": "GLG4039",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "인공위성측지학및실습",
-      "code": "GLG4041",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "문화재지질학",
-      "code": "GLG4013",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지구미생물학및실험",
-      "code": "GLG4014",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "자원지질학및실험",
-      "code": "GLG4018",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지구정보처리및실습",
-      "code": "GLG4019",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "행성지질학및실습",
-      "code": "GLG4029",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지체구조학및실습",
-      "code": "GLG4036",
-      "credits": 3,
-      "note": "지질환경"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "연안해양환경실습",
-      "code": "OCN9057",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "일반기상역학및실습",
-      "code": "GLG3037",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "미분방정식",
-      "code": "OCN2003",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "물리해양학및실험1",
-      "code": "OCN2020",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "생물해양학및실험1",
-      "code": "OCN2021",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "지질해양학및실험1",
-      "code": "OCN2022",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "화학해양학및실험1",
-      "code": "OCN2023",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "해양분석화학및실험",
-      "code": "OCN2028",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해양자료처리및실습",
-      "code": "OCN2011",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "물리해양학및실험2",
-      "code": "OCN2024",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "생물해양학및실험2",
-      "code": "OCN2025",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "지질해양학및실험2",
-      "code": "OCN2026",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "화학해양학및실험2",
-      "code": "OCN2027",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해산동물학및실험",
-      "code": "OCN3009",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해조류학및실험",
-      "code": "OCN3019",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "해양생태학및실험",
-      "code": "OCN3008",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "해양퇴적암석학및실험",
-      "code": "OCN3013",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "어류생태학및실험",
-      "code": "OCN3014",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "저서동물생태학및실험",
-      "code": "OCN3023",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "생태독성학개론",
-      "code": "OCN3035",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "대기해양역학및실험",
-      "code": "OCN3042",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "지역물리해양학및연습",
-      "code": "OCN3046",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "해양조사선상실습",
-      "code": "OCN9050",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "부유생물학및실험",
-      "code": "OCN9061",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해수분석학및실험",
-      "code": "OCN3017",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "개체군생태학및실험",
-      "code": "OCN3020",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해양미생물학및실험",
-      "code": "OCN3032",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "대기해양수치해석및실습",
-      "code": "OCN3043",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "연안물리해양학및실험",
-      "code": "OCN3047",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해양기상기후학및실험",
-      "code": "OCN4063",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해양분자생물학및실험",
-      "code": "OCN4068",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해양조사방법론및실습",
-      "code": "OCN9052",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해양퇴적환경학및실험",
-      "code": "OCN9055",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "기초해양수치모델링및실험",
-      "code": "OCN9062",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "AI해양환경분석",
-      "code": "OCN9063",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "기후역학및기후변화모델링",
-      "code": "OCN3044",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "해양생명공학및실험",
-      "code": "OCN3048",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "연안보전생태학및실험",
-      "code": "OCN4004",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "해양물리자료분석및연습",
-      "code": "OCN4052",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "해양과학총론",
-      "code": "OCN4057",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "대기물리학및실험",
-      "code": "OCN4062",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "해양생지화학및실험",
-      "code": "OCN9051",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "퇴적역학및실험",
-      "code": "OCN9056",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해양오염론및실험",
-      "code": "OCN3025",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "조석과파랑",
-      "code": "OCN3028",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "해양생태계모델링및실험",
-      "code": "OCN4064",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "위성해양학",
-      "code": "OCN4067",
-      "credits": 3,
-      "note": "해양환경"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "AI활용지구시스템자료분석",
-      "code": "OCN9047",
-      "credits": 3,
-      "note": "해양환경"
-    }
+  "curriculumUrls": [
+    "https://geology.jnu.ac.kr/geology/18102/subview.do"
   ]
 }

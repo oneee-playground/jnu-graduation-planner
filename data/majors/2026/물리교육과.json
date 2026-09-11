@@ -14,11 +14,14 @@
     "secondMajor": 73,
     "minorCredits": 38
   },
+  "curriculumUrls": [
+    "https://physicsedu.jnu.ac.kr/physicsedu/15911/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리1",
       "code": "CLT0095",
       "credits": 3
@@ -42,7 +45,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육학개론",
       "code": "EDU1009",
       "credits": 2
@@ -66,7 +69,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "일반물리연습1",
       "code": "EPH1003",
       "credits": 2
@@ -82,7 +85,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리2",
       "code": "CLT0096",
       "credits": 3
@@ -106,7 +109,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육철학및교육사",
       "code": "EDU2060",
       "credits": 2
@@ -130,7 +133,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "일반물리연습2",
       "code": "EPH1004",
       "credits": 2
@@ -154,7 +157,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육사회",
       "code": "EDU2058",
       "credits": 2
@@ -162,7 +165,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육심리",
       "code": "EDU2062",
       "credits": 2
@@ -170,7 +173,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리교육실험1",
       "code": "EPH2007",
       "credits": 1
@@ -186,7 +189,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "역학교육연습",
       "code": "EPH2013",
       "credits": 2
@@ -210,7 +213,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리수학연습",
       "code": "PHY2017",
       "credits": 2
@@ -226,7 +229,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육행정및교육경영",
       "code": "EDU2059",
       "credits": 2
@@ -234,7 +237,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육과정",
       "code": "EDU2061",
       "credits": 2
@@ -266,7 +269,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리교육실험2",
       "code": "EPH2009",
       "credits": 1
@@ -306,7 +309,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리교육과멀티미디어",
       "code": "EPH3014",
       "credits": 3
@@ -314,7 +317,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "교육봉사활동",
       "code": "EDU9005",
       "credits": 2
@@ -322,7 +325,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육평가",
       "code": "EDU2057",
       "credits": 2
@@ -330,7 +333,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육방법및교육공학",
       "code": "EDU2063",
       "credits": 2
@@ -338,7 +341,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리학습평가",
       "code": "EDU3064",
       "credits": 2
@@ -394,7 +397,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "열.통계물리교육연습",
       "code": "EPH3012",
       "credits": 2
@@ -402,7 +405,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전자기교육연습2",
       "code": "EPH3025",
       "credits": 2
@@ -410,7 +413,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리교육과정과수업실습",
       "code": "EDU3063",
       "credits": 3
@@ -442,7 +445,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "실험데이터분석",
       "code": "EPH3015",
       "credits": 3
@@ -450,7 +453,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "양자물리교육연습",
       "code": "EPH3019",
       "credits": 2
@@ -466,7 +469,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "파동광학교육연습",
       "code": "EPH3024",
       "credits": 2
@@ -530,7 +533,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리영재교육1",
       "code": "EPH4013",
       "credits": 3
@@ -546,7 +549,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전자물리학응용",
       "code": "PHY4003",
       "credits": 3
@@ -578,7 +581,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리교육세미나",
       "code": "EPH4005",
       "credits": 3
@@ -594,7 +597,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "상대론교육",
       "code": "EPH8021",
       "credits": 3
@@ -602,7 +605,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "응집물질물리학특론",
       "code": "PHY4006",
       "credits": 3

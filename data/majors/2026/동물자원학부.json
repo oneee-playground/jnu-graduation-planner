@@ -1,19 +1,6 @@
 {
   "id": "동물자원학부",
   "displayName": "동물자원학부",
-  "defaultThresholds": {
-    "genReq": 14,
-    "genElec": 16,
-    "majorReq": 15,
-    "majorElec": 33,
-    "majorAdv": 21,
-    "genSelect": 31,
-    "total": 130,
-    "minGpa": 1.75,
-    "genMax": 45,
-    "secondMajor": 48,
-    "minorCredits": 21
-  },
   "tracks": [
     {
       "name": "동물생명과학",
@@ -29,7 +16,396 @@
         "genMax": 45,
         "secondMajor": 48,
         "minorCredits": 21
-      }
+      },
+      "curriculumUrls": [
+        "https://animalscience.jnu.ac.kr/animalscience/17339/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "미생물공학및실험",
+          "code": "ANS2023",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물환경학",
+          "code": "ANS2024",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "동물세포학및실험",
+          "code": "ANS4055",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "동물생화학및실험1",
+          "code": "ANS4056",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물바이러스학",
+          "code": "ANS4058",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물해부생리학",
+          "code": "ANS4085",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물사양관리학",
+          "code": "ANS4086",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "조사료생산이용학및실습",
+          "code": "ANS2003",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "동물생화학및실험2",
+          "code": "ANS4057",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "프로바이오틱스개론및실습",
+          "code": "ANS4059",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물유전체학",
+          "code": "ANS4060",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물생명과학실험",
+          "code": "ANS4061",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물과영양",
+          "code": "ANS4088",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "산업동물번식학및실습",
+          "code": "ANS4102",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물분자생물학및실험",
+          "code": "ANS3004",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "유가공학및실습",
+          "code": "ANS3009",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물세포신호전달",
+          "code": "ANS3024",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물분자유전학",
+          "code": "ANS4015",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "목초생리생화학",
+          "code": "ANS4062",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물유전육종학",
+          "code": "ANS4089",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물분자생화학및실험",
+          "code": "ANS3014",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "초지학",
+          "code": "ANS3015",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "축산식품안전성학",
+          "code": "ANS3022",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물발생공학및실습",
+          "code": "ANS4031",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "세포기능제어학",
+          "code": "ANS4064",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물생명과학연구1",
+          "code": "ANS4065",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "축산식품가공학",
+          "code": "ANS4090",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물세포배양학및실습",
+          "code": "ANS4097",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물폐기자원이용학",
+          "code": "ANS4010",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물면역학",
+          "code": "ANS4034",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물생명과학연구2",
+          "code": "ANS4066",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물내분비대사학",
+          "code": "ANS4067",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물재생생물학",
+          "code": "ANS4068",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물생명과학캡스톤디자인1",
+          "code": "ANS4072",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "유제품품질관리학및실험",
+          "code": "ANS3020",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물대사체학",
+          "code": "ANS4020",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물유전공학의이해및실험",
+          "code": "ANS4069",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "반려동물생명과학",
+          "code": "ANS4070",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물분자면역학",
+          "code": "ANS4071",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물생명과학캡스톤디자인2",
+          "code": "ANS4073",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "일반화학1",
+          "code": "CLT0084",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "일반생물1",
+          "code": "CLT0097",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "생활영어1",
+          "code": "CLT0666",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "진로설계와자기이해",
+          "code": "CLT0771",
+          "credits": 2
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "성찰과소통을위한글쓰기",
+          "code": "CLT0888",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물생명과학",
+          "code": "ANS1002",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물자원학개론",
+          "code": "ANS1003",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "애완동물학",
+          "code": "ANS2006",
+          "credits": 3
+        }
+      ]
     },
     {
       "name": "동물자원과학",
@@ -45,783 +421,383 @@
         "genMax": 45,
         "secondMajor": 48,
         "minorCredits": 21
-      }
+      },
+      "curriculumUrls": [
+        "https://animalscience.jnu.ac.kr/animalscience/17338/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물생화학및실험",
+          "code": "ANS2001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물세포학",
+          "code": "ANS2002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "동물사양학및실습",
+          "code": "ANS2015",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물자원이용학",
+          "code": "ANS2016",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "영농정착이론및실습(동물자원)1",
+          "code": "ANS2021",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "목장실습",
+          "code": "ANS4001",
+          "credits": 1
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "동물생리학및실험",
+          "code": "BIO2008",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "동물번식학및실험",
+          "code": "ANS2013",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "동물영양학및실험",
+          "code": "ANS2018",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "영농정착이론및실습(동물자원)2",
+          "code": "ANS2022",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "에너지대사학",
+          "code": "ANS2025",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기능성동물성식품학",
+          "code": "ANS3023",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "생물통계학및실습",
+          "code": "ANS4077",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물집단유전학및실습",
+          "code": "ANS4080",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "조사료생산이용학",
+          "code": "ANS4083",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "농장동물행동복지와스트레스",
+          "code": "ANS4101",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물생식세포공학및실험",
+          "code": "ANS2014",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "식육과학및실험",
+          "code": "ANS3012",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "반추동물학",
+          "code": "ANS3016",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물성장발달학",
+          "code": "ANS4004",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "동물육종학및실험",
+          "code": "ANS4081",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "인공수정학및실습",
+          "code": "ANS4096",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "육가공학및실험",
+          "code": "ANS3013",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물복지학",
+          "code": "ANS4028",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "반려동물학",
+          "code": "ANS4079",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "유가공학",
+          "code": "ANS4084",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "단위동물생산학및실습",
+          "code": "ANS4098",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "가금학및실습",
+          "code": "ANS4003",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "사료학",
+          "code": "ANS4016",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물자원과학실습",
+          "code": "ANS4052",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물자원과학캡스톤디자인1",
+          "code": "ANS4093",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "동물질병위생학및실습",
+          "code": "ANS4099",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "축산경영학",
+          "code": "ANS3007",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물행동학",
+          "code": "ANS4036",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "스마트축산학",
+          "code": "ANS4038",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "반려동물과영양",
+          "code": "ANS4053",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물자원과학캡스톤디자인2",
+          "code": "ANS4094",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "실험동물학및실습",
+          "code": "ANS4095",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "일반화학1",
+          "code": "CLT0084",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "일반생물1",
+          "code": "CLT0097",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "생활영어1",
+          "code": "CLT0666",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "진로설계와자기이해",
+          "code": "CLT0771",
+          "credits": 2
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "성찰과소통을위한글쓰기",
+          "code": "CLT0888",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물생명과학",
+          "code": "ANS1002",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동물자원학개론",
+          "code": "ANS1003",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "애완동물학",
+          "code": "ANS2006",
+          "credits": 3
+        }
+      ]
     }
   ],
-  "courses": [
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교선",
-      "title": "일반화학1",
-      "code": "CLT0084",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교선",
-      "title": "일반생물1",
-      "code": "CLT0097",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "",
-      "title": "생활영어1",
-      "code": "CLT0666",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교선",
-      "title": "진로설계와자기이해",
-      "code": "CLT0771",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교선",
-      "title": "성찰과소통을위한글쓰기",
-      "code": "CLT0888",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "동물생명과학",
-      "code": "ANS1002",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "동물자원학개론",
-      "code": "ANS1003",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "애완동물학",
-      "code": "ANS2006",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "미생물공학및실험",
-      "code": "ANS2023",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물환경학",
-      "code": "ANS2024",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물세포학및실험",
-      "code": "ANS4055",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물생화학및실험1",
-      "code": "ANS4056",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물바이러스학",
-      "code": "ANS4058",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물해부생리학",
-      "code": "ANS4085",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물사양관리학",
-      "code": "ANS4086",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "조사료생산이용학및실습",
-      "code": "ANS2003",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물생화학및실험2",
-      "code": "ANS4057",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "프로바이오틱스개론및실습",
-      "code": "ANS4059",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물유전체학",
-      "code": "ANS4060",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물생명과학실험",
-      "code": "ANS4061",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물과영양",
-      "code": "ANS4088",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "산업동물번식학및실습",
-      "code": "ANS4102",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물분자생물학및실험",
-      "code": "ANS3004",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "유가공학및실습",
-      "code": "ANS3009",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물세포신호전달",
-      "code": "ANS3024",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물분자유전학",
-      "code": "ANS4015",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "목초생리생화학",
-      "code": "ANS4062",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물유전육종학",
-      "code": "ANS4089",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물분자생화학및실험",
-      "code": "ANS3014",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "초지학",
-      "code": "ANS3015",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "축산식품안전성학",
-      "code": "ANS3022",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "동물발생공학및실습",
-      "code": "ANS4031",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "세포기능제어학",
-      "code": "ANS4064",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물생명과학연구1",
-      "code": "ANS4065",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "축산식품가공학",
-      "code": "ANS4090",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "동물세포배양학및실습",
-      "code": "ANS4097",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물폐기자원이용학",
-      "code": "ANS4010",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물면역학",
-      "code": "ANS4034",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물생명과학연구2",
-      "code": "ANS4066",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물내분비대사학",
-      "code": "ANS4067",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물재생생물학",
-      "code": "ANS4068",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물생명과학캡스톤디자인1",
-      "code": "ANS4072",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "유제품품질관리학및실험",
-      "code": "ANS3020",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "동물대사체학",
-      "code": "ANS4020",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물유전공학의이해및실험",
-      "code": "ANS4069",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "반려동물생명과학",
-      "code": "ANS4070",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물분자면역학",
-      "code": "ANS4071",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물생명과학캡스톤디자인2",
-      "code": "ANS4073",
-      "credits": 3,
-      "note": "동물생명과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물생화학및실험",
-      "code": "ANS2001",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물세포학",
-      "code": "ANS2002",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "동물사양학및실습",
-      "code": "ANS2015",
-      "credits": 2,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물자원이용학",
-      "code": "ANS2016",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "영농정착이론및실습(동물자원)1",
-      "code": "ANS2021",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "목장실습",
-      "code": "ANS4001",
-      "credits": 1,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "동물생리학및실험",
-      "code": "BIO2008",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "동물번식학및실험",
-      "code": "ANS2013",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "동물영양학및실험",
-      "code": "ANS2018",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "영농정착이론및실습(동물자원)2",
-      "code": "ANS2022",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "에너지대사학",
-      "code": "ANS2025",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "기능성동물성식품학",
-      "code": "ANS3023",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "생물통계학및실습",
-      "code": "ANS4077",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "동물집단유전학및실습",
-      "code": "ANS4080",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "조사료생산이용학",
-      "code": "ANS4083",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "농장동물행동복지와스트레스",
-      "code": "ANS4101",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물생식세포공학및실험",
-      "code": "ANS2014",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "식육과학및실험",
-      "code": "ANS3012",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "반추동물학",
-      "code": "ANS3016",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물성장발달학",
-      "code": "ANS4004",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "동물육종학및실험",
-      "code": "ANS4081",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "인공수정학및실습",
-      "code": "ANS4096",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "육가공학및실험",
-      "code": "ANS3013",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "동물복지학",
-      "code": "ANS4028",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "반려동물학",
-      "code": "ANS4079",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "유가공학",
-      "code": "ANS4084",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "단위동물생산학및실습",
-      "code": "ANS4098",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "가금학및실습",
-      "code": "ANS4003",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "사료학",
-      "code": "ANS4016",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물자원과학실습",
-      "code": "ANS4052",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "동물자원과학캡스톤디자인1",
-      "code": "ANS4093",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "동물질병위생학및실습",
-      "code": "ANS4099",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "축산경영학",
-      "code": "ANS3007",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물행동학",
-      "code": "ANS4036",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "스마트축산학",
-      "code": "ANS4038",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "반려동물과영양",
-      "code": "ANS4053",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "동물자원과학캡스톤디자인2",
-      "code": "ANS4094",
-      "credits": 3,
-      "note": "동물자원과학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "실험동물학및실습",
-      "code": "ANS4095",
-      "credits": 3,
-      "note": "동물자원과학"
-    }
+  "curriculumUrls": [
+    "https://animalscience.jnu.ac.kr/animalscience/17337/subview.do"
   ]
 }

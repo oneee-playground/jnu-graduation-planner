@@ -1,19 +1,6 @@
 {
   "id": "고분자융합소재공학부",
   "displayName": "고분자융합소재공학부",
-  "defaultThresholds": {
-    "genReq": 28,
-    "genElec": 14,
-    "majorReq": 47,
-    "majorElec": 12,
-    "majorAdv": 21,
-    "genSelect": 18,
-    "total": 140,
-    "minGpa": 1.75,
-    "genMax": 45,
-    "secondMajor": 59,
-    "minorCredits": 21
-  },
   "tracks": [
     {
       "name": "고분자공학",
@@ -29,7 +16,468 @@
         "genMax": 45,
         "secondMajor": 59,
         "minorCredits": 21
-      }
+      },
+      "curriculumUrls": [
+        "https://pf.jnu.ac.kr/pf/7861/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "성찰과소통을위한글쓰기",
+          "code": "CLT0590",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "교양",
+          "title": "철학과삶",
+          "code": "CLT0041",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "교양",
+          "title": "경제학개론",
+          "code": "CLT0763",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "수학1",
+          "code": "CLT0082",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "수학2",
+          "code": "CLT0083",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "공업수학1",
+          "code": "ENG1002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "공업수학2",
+          "code": "ENG2001",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "일반화학1",
+          "code": "CLT0084",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "일반화학2",
+          "code": "CLT0085",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "화학실험1",
+          "code": "CLT0089",
+          "credits": 1
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "화학실험2",
+          "code": "CLT0090",
+          "credits": 1
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "일반물리1",
+          "code": "CLT0095",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "일반물리2",
+          "code": "CLT0096",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "생활응용컴퓨터",
+          "code": "CLT0670",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "MATLAB및실습",
+          "code": "CHE2024",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "공학설계입문",
+          "code": "ENV1005",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "공학기초설계",
+          "code": "CHE3097",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "캡스톤디자인1",
+          "code": "ACH4089",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "캡스톤디자인2",
+          "code": "ACH4090",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "재료과학",
+          "code": "ENG1004",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "공정계산1",
+          "code": "CHE1001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "공학기초실험1",
+          "code": "CHE2025",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "물리화학1",
+          "code": "CHM2001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "유기화학1",
+          "code": "FST2010",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "에너지과학과기술",
+          "code": "ACH2011",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "고분자화학1",
+          "code": "ACH2002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "공학기초실험2",
+          "code": "CHE2029",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "공정계산2",
+          "code": "CHE1002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "물리화학2",
+          "code": "CHM2002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "유기화학2",
+          "code": "FST2011",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "유체역학",
+          "code": "ACH2006",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "공학연구실험1",
+          "code": "ACH3054",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "열역학",
+          "code": "ACH3006",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "고분자재료",
+          "code": "CHE3014",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "고분자화학2",
+          "code": "ACH3004",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "기기분석",
+          "code": "ENG2002",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "나노계면과학",
+          "code": "ACH3043",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "융합재료시험법",
+          "code": "ACH3040",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "고분자가공1",
+          "code": "ACH3001",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "고분자물성1",
+          "code": "ACH4001",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "공학연구실험2",
+          "code": "ACH3055",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기능성고분자",
+          "code": "ACH4010",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "반응공학",
+          "code": "ACH3008",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "열전달",
+          "code": "ACH3028",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전산재료과학",
+          "code": "ACH3053",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전자정보소재",
+          "code": "CHE4113",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "분리공정",
+          "code": "ACH3023",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "고분자가공2",
+          "code": "ACH4011",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "고분자물성2",
+          "code": "ACH3007",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "고분자복합재료",
+          "code": "ACH4074",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "반도체공학",
+          "code": "ACH4092",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "유변학기초및응용",
+          "code": "ACH4073",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "고분자나노융합소재",
+          "code": "ACH4052",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "고분자물리화학",
+          "code": "ACH4008",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "생체고분자",
+          "code": "ACH4003",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "에너지소재",
+          "code": "ACH4058",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전기화학",
+          "code": "ACH3049",
+          "credits": 3
+        }
+      ]
     },
     {
       "name": "융합섬유공학",
@@ -45,603 +493,495 @@
         "genMax": 45,
         "secondMajor": 59,
         "minorCredits": 21
-      }
+      },
+      "curriculumUrls": [
+        "https://pf.jnu.ac.kr/pf/7861/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "성찰과소통을위한글쓰기",
+          "code": "CLT0590",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "교양",
+          "title": "철학과삶",
+          "code": "CLT0041",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "교양",
+          "title": "경제학개론",
+          "code": "CLT0763",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "수학1",
+          "code": "CLT0082",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "수학2",
+          "code": "CLT0083",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "공업수학1",
+          "code": "ENG1002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "공업수학2",
+          "code": "ENG2001",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "일반화학1",
+          "code": "CLT0084",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "일반화학2",
+          "code": "CLT0085",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "화학실험1",
+          "code": "CLT0089",
+          "credits": 1
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "화학실험2",
+          "code": "CLT0090",
+          "credits": 1
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "일반물리1",
+          "code": "CLT0095",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "교필",
+          "title": "일반물리1",
+          "code": "CLT0096",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "교필",
+          "title": "생활응용컴퓨터",
+          "code": "CLT0670",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "MATLAB및실습",
+          "code": "CHE2024",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "공학설계입문",
+          "code": "ENV1005",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "공학기초설계",
+          "code": "CHE3097",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "캡스톤디자인1",
+          "code": "ACH4089",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "캡스톤디자인2",
+          "code": "ACH4090",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "재료과학",
+          "code": "ENG1004",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "공정계산1",
+          "code": "CHE1001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "공학기초실험1",
+          "code": "CHE2025",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "물리화학1",
+          "code": "CHM2001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "유기화학1",
+          "code": "FST2010",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "에너지과학과기술",
+          "code": "ACH2011",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "고분자화학1",
+          "code": "ACH2002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "공학기초실험2",
+          "code": "CHE2029",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "공정계산2",
+          "code": "CHE1002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "물리화학2",
+          "code": "CHM2002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "유기화학2",
+          "code": "FST2011",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "유체역학",
+          "code": "ACH2006",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "공학연구실험1",
+          "code": "ACH3054",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "단위조작",
+          "code": "ACH3056",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "섬유물리학",
+          "code": "ACH3012",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "고분자재료",
+          "code": "CHE3014",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "고분자화학2",
+          "code": "ACH3004",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "기기분석",
+          "code": "ENG2002",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "나노계면과학",
+          "code": "ACH3043",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "융합재료시험법",
+          "code": "ACH3040",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "공학연구실험2",
+          "code": "ACH3055",
+          "credits": 2
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "섬유기능설계",
+          "code": "ACH4014",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "합성섬유학",
+          "code": "ACH4016",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기능성고분자",
+          "code": "ACH4010",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "반응공학",
+          "code": "ACH3008",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "색채과학",
+          "code": "ACH3015",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전산재료과학",
+          "code": "ACH3053",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전자정보소재",
+          "code": "CHE4113",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "섬유집합체공학",
+          "code": "ACH4020",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "고분자복합재료",
+          "code": "ACH4074",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "기능성섬유",
+          "code": "ACH4015",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "반도체공학",
+          "code": "ACH4092",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "유변학기초및응용",
+          "code": "ACH4073",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "탄소섬유물성설계",
+          "code": "ACH4077",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "고분자나노융합소재",
+          "code": "ACH4052",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "고분자물리화학",
+          "code": "ACH4008",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "생체고분자",
+          "code": "ACH4003",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "에너지소재",
+          "code": "ACH4058",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전기화학",
+          "code": "ACH3049",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 0,
+          "reqCategory": "전선",
+          "title": "현장실습1",
+          "code": "UNV4001",
+          "credits": 2
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "산학특강",
+          "code": "CHE4085",
+          "credits": 1
+        }
+      ]
     }
   ],
-  "courses": [
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "수학1",
-      "code": "CLT0082",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "일반화학1",
-      "code": "CLT0084",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "화학실험1",
-      "code": "CLT0089",
-      "credits": 1,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "일반물리1",
-      "code": "CLT0095",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "생활응용컴퓨터",
-      "code": "CLT0670",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "진로설계와자기이해",
-      "code": "CLT0771",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "성찰과소통을위한글쓰기",
-      "code": "CLT0888",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "MATLAB및실습",
-      "code": "CHE2024",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "수학2",
-      "code": "CLT0083",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "일반화학2",
-      "code": "CLT0085",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "화학실험2",
-      "code": "CLT0090",
-      "credits": 1,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "일반물리2",
-      "code": "CLT0096",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "공학설계입문",
-      "code": "ENV1005",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "에너지과학과기술",
-      "code": "ACH2011",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "공정계산1",
-      "code": "CHE1001",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "공학기초실험1",
-      "code": "CHE2025",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "물리화학1",
-      "code": "CHM2001",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "공업수학1",
-      "code": "ENG1002",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "재료과학",
-      "code": "ENG1004",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "유기화학1",
-      "code": "FST2010",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "고분자화학1",
-      "code": "ACH2002",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "유체역학",
-      "code": "ACH2006",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "공정계산2",
-      "code": "CHE1002",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "공학기초실험2",
-      "code": "CHE2027",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "물리화학2",
-      "code": "CHM2002",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "공업수학2",
-      "code": "ENG2001",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "유기화학2",
-      "code": "FST2011",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "고분자화학2",
-      "code": "ACH3004",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "열역학",
-      "code": "ACH3006",
-      "credits": 3,
-      "note": "고분자공학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "나노계면과학",
-      "code": "ACH3043",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "융합재료시험법",
-      "code": "ACH3047",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "현장실습1",
-      "code": "ACH3052",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "공학연구실험1",
-      "code": "ACH3054",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "고분자재료",
-      "code": "CHE3014",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "공학기초설계",
-      "code": "CHE3097",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "기기분석",
-      "code": "ENG2002",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "고분자물성1",
-      "code": "ACH3001",
-      "credits": 3,
-      "note": "고분자공학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "반응공학",
-      "code": "ACH3008",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "열전달",
-      "code": "ACH3028",
-      "credits": 3,
-      "note": "고분자공학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "공학연구실험2",
-      "code": "ACH3055",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "전산재료과학",
-      "code": "ACH3057",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "고분자가공1",
-      "code": "ACH4001",
-      "credits": 3,
-      "note": "고분자공학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "기능성고분자",
-      "code": "ACH4010",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "전자정보소재",
-      "code": "CHE4113",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "고분자물성2",
-      "code": "ACH3007",
-      "credits": 3,
-      "note": "고분자공학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "분리공정",
-      "code": "ACH3023",
-      "credits": 3,
-      "note": "고분자공학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "고분자가공2",
-      "code": "ACH4011",
-      "credits": 3,
-      "note": "고분자공학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "고분자복합재료",
-      "code": "ACH4074",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "캡스톤디자인1",
-      "code": "ACH4089",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "유변학기초및응용",
-      "code": "ACH4091",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "반도체공학",
-      "code": "ACH4092",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "산학특강",
-      "code": "CHE4085",
-      "credits": 1,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "전기화학",
-      "code": "ACH3049",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "생체고분자",
-      "code": "ACH4003",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "고분자물리화학",
-      "code": "ACH4008",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "고분자나노융합소재",
-      "code": "ACH4052",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "에너지소재",
-      "code": "ACH4058",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "캡스톤디자인2",
-      "code": "ACH4090",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "섬유물리학",
-      "code": "ACH3012",
-      "credits": 3,
-      "note": "융합섬유공학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "단위조작",
-      "code": "ACH3056",
-      "credits": 3,
-      "note": "융합섬유공학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "색채과학",
-      "code": "ACH3015",
-      "credits": 3,
-      "note": "융합섬유공학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "합성섬유학",
-      "code": "ACH3042",
-      "credits": 3,
-      "note": "융합섬유공학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "섬유기능설계",
-      "code": "ACH4014",
-      "credits": 3,
-      "note": "융합섬유공학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "기능성섬유",
-      "code": "ACH4015",
-      "credits": 3,
-      "note": "융합섬유공학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "섬유집합체공학",
-      "code": "ACH4020",
-      "credits": 3,
-      "note": "융합섬유공학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "탄소섬유물성설계",
-      "code": "ACH4077",
-      "credits": 3,
-      "note": "융합섬유공학"
-    }
+  "curriculumUrls": [
+    "https://pf.jnu.ac.kr/pf/7861/subview.do"
   ]
 }

@@ -14,6 +14,9 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
+  "curriculumUrls": [
+    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
+  ],
   "courses": [
     {
       "year": 1,
@@ -66,7 +69,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "재무관리",
       "code": "BUS2017",
       "credits": 3
@@ -74,7 +77,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "실험계획법",
       "code": "STT2003",
       "credits": 3
@@ -82,7 +85,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "수리통계학2",
       "code": "STT3005",
       "credits": 3
@@ -122,7 +125,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "다변량통계분석및실습",
       "code": "STT3010",
       "credits": 3
@@ -138,7 +141,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "범주형자료분석",
       "code": "STT9004",
       "credits": 3
@@ -162,7 +165,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "시계열분석및실습",
       "code": "STT3007",
       "credits": 3

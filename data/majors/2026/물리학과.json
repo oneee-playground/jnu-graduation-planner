@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://physics.jnu.ac.kr/physics/13122/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "광전자현장실습1",
       "code": "PHY4018",
       "credits": 2
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "광전자현장실습2",
       "code": "PHY4019",
       "credits": 2
@@ -34,7 +37,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학1",
       "code": "CLT0082",
       "credits": 3
@@ -42,7 +45,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리1",
       "code": "CLT0095",
       "credits": 3
@@ -50,7 +53,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리실험1",
       "code": "CLT0510",
       "credits": 1
@@ -82,7 +85,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학2",
       "code": "CLT0083",
       "credits": 3
@@ -90,7 +93,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리2",
       "code": "CLT0096",
       "credits": 3
@@ -98,7 +101,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반물리실험2",
       "code": "CLT0511",
       "credits": 1
@@ -170,7 +173,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리교육론",
       "code": "EPH3001",
       "credits": 3
@@ -226,7 +229,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프로그래밍물리학2",
       "code": "PHY9013",
       "credits": 3
@@ -234,7 +237,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리교재연구및지도법",
       "code": "EPH3003",
       "credits": 3
@@ -290,7 +293,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리논리및논술교육",
       "code": "EPH3026",
       "credits": 2

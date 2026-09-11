@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://smartfish.jnu.ac.kr/smartfish/359/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "과학기술글쓰기",
       "code": "CLT0894",
       "credits": 3
@@ -106,7 +109,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "개체군및군집생태학",
       "code": "SFR0067",
       "credits": 3
@@ -114,7 +117,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해양조사방법론및실습",
       "code": "SFR0007",
       "credits": 3
@@ -130,7 +133,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산자원관리정책의이해",
       "code": "SFR0022",
       "credits": 3
@@ -162,7 +165,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "인공지능개론및수산응용",
       "code": "SFR0085",
       "credits": 3
@@ -178,7 +181,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산자원조사방법론및실습",
       "code": "SFR0016",
       "credits": 3
@@ -202,7 +205,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "ICT기반수산자원조사실습",
       "code": "SFR0027",
       "credits": 3
@@ -210,7 +213,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산자원관리법률의이해",
       "code": "SFR0034",
       "credits": 3
@@ -234,7 +237,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산자원관리실무이해1",
       "code": "SFR0087",
       "credits": 3
@@ -242,7 +245,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생물자원량분석및실습I",
       "code": "SFR0042",
       "credits": 3
@@ -258,7 +261,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기계학습기반수산자원관리이해",
       "code": "SFR0045",
       "credits": 3
@@ -282,7 +285,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산자원빅데이터분석및시각화",
       "code": "SFR0075",
       "credits": 3
@@ -298,7 +301,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생물자원량분석및실습II",
       "code": "SFR0050",
       "credits": 3
@@ -322,7 +325,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해양생태계기반수산자원모델",
       "code": "SFR0079",
       "credits": 3
@@ -346,7 +349,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "글로벌수산자원관리이해",
       "code": "SFR0049",
       "credits": 3
@@ -354,7 +357,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생태계데이터패턴분석및실습",
       "code": "SFR0054",
       "credits": 3
@@ -370,7 +373,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해양응용모바일프로그램실습",
       "code": "SFR0081",
       "credits": 3
@@ -378,7 +381,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산자원평가",
       "code": "SFR0083",
       "credits": 3

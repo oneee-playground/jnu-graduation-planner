@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://forestry.jnu.ac.kr/forestry/6992/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반생물1",
       "code": "CLT0097",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "생활영어1",
       "code": "CLT0666",
       "credits": 3
@@ -34,7 +37,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -42,7 +45,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "성찰과소통을위한글쓰기",
       "code": "CLT0888",
       "credits": 3
@@ -50,7 +53,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "기초통계학",
       "code": "CLT0933",
       "credits": 3
@@ -66,7 +69,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "측량학및실습",
       "code": "AGE2007",
       "credits": 3
@@ -170,7 +173,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산림휴양자원관리학",
       "code": "FRT4015",
       "credits": 3
@@ -178,7 +181,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산림치유론및실습",
       "code": "FRT4030",
       "credits": 3
@@ -218,7 +221,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산림자원현장실습1",
       "code": "FRT3023",
       "credits": 2
@@ -242,7 +245,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산림곤충학실습",
       "code": "FRT2015",
       "credits": 1
@@ -258,7 +261,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산림자원현장실습2",
       "code": "FRT3024",
       "credits": 2
@@ -298,7 +301,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "자연해설및실습",
       "code": "FRT3017",
       "credits": 3
@@ -314,7 +317,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "임업기계학",
       "code": "FRT4010",
       "credits": 3
@@ -346,7 +349,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산림지리정보학및실습",
       "code": "FRT4009",
       "credits": 3
@@ -354,7 +357,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산림휴양연구방법론및실습",
       "code": "FRT4018",
       "credits": 3
@@ -362,7 +365,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수목병리학",
       "code": "FRT4020",
       "credits": 3
@@ -378,7 +381,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "영농정착계획서작성법(임학)",
       "code": "FRT4031",
       "credits": 1

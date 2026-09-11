@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://police.jnu.ac.kr/police/2660/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "해양수산전공탐색",
       "code": "CLT1008",
       "credits": 2
@@ -298,7 +301,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "GMDSS통신실습",
       "code": "ONS9017",
       "credits": 2
@@ -306,7 +309,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "선박조종시뮬레이션실습",
       "code": "ONS9039",
       "credits": 3
@@ -314,7 +317,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "리더쉽및팀워크",
       "code": "ONS9042",
       "credits": 3

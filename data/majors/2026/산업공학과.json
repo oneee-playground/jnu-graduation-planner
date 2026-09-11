@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://ie.jnu.ac.kr/ie/22145/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학1",
       "code": "CLT0082",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "생활영어1",
       "code": "CLT0666",
       "credits": 3
@@ -58,7 +61,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "성찰과소통을위한글쓰기",
       "code": "CLT0888",
       "credits": 3
@@ -66,7 +69,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공학수학",
       "code": "ENG2005",
       "credits": 3
@@ -90,7 +93,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산업공학사례연구",
       "code": "IDE4018",
       "credits": 3
@@ -234,7 +237,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "품질관리",
       "code": "IDE3020",
       "credits": 3
@@ -266,7 +269,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "실험계획법",
       "code": "STT2003",
       "credits": 3
@@ -346,7 +349,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "시뮬레이션과S/W실습",
       "code": "IDE4017",
       "credits": 3
@@ -354,7 +357,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "신뢰성분석과설계",
       "code": "IDE4024",
       "credits": 3
@@ -378,7 +381,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "시스템최적화",
       "code": "IDE6003",
       "credits": 3
@@ -402,7 +405,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "제품개발공학",
       "code": "IDE4038",
       "credits": 3
@@ -410,7 +413,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프로젝트관리",
       "code": "IDE4039",
       "credits": 3

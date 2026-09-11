@@ -14,11 +14,14 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
+  "curriculumUrls": [
+    "https://cvg.jnu.ac.kr/cvg/3640/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "일반물리1",
       "code": "CLT0095",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "생활영어1",
       "code": "CLT0666",
       "credits": 3
@@ -34,7 +37,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "기초통계학",
       "code": "CLT0933",
       "credits": 3
@@ -42,7 +45,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "인공지능기초",
       "code": "CLT0961",
       "credits": 3
@@ -50,7 +53,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "응용해석학",
       "code": "AGE2001",
       "credits": 3
@@ -58,7 +61,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "논리회로",
       "code": "ECE2010",
       "credits": 3
@@ -66,7 +69,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공학수학1",
       "code": "ENG1003",
       "credits": 3
@@ -74,7 +77,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기구학",
       "code": "MAE2007",
       "credits": 3
@@ -82,7 +85,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기및전자공학개론",
       "code": "MAE3019",
       "credits": 3
@@ -90,7 +93,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기계제도",
       "code": "MAE9019",
       "credits": 3
@@ -106,7 +109,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공학수학2",
       "code": "ENG2004",
       "credits": 3
@@ -114,7 +117,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "객체지향프로그래밍",
       "code": "IDE2001",
       "credits": 3
@@ -122,7 +125,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "동역학",
       "code": "MAE2012",
       "credits": 3
@@ -130,7 +133,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "메카트로닉스",
       "code": "MAE9029",
       "credits": 3
@@ -138,7 +141,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "바이오시스템모델링및실습",
       "code": "BSE0007",
       "credits": 3
@@ -146,7 +149,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "컴퓨터그래픽스",
       "code": "CIS3020",
       "credits": 3
@@ -154,7 +157,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "계측공학",
       "code": "ENG3001",
       "credits": 3
@@ -162,7 +165,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지식공학",
       "code": "IDE3026",
       "credits": 3
@@ -170,7 +173,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "로봇공학",
       "code": "MAE4019",
       "credits": 3
@@ -178,7 +181,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "시스템공학및신호처리",
       "code": "MAE9018",
       "credits": 3
@@ -186,7 +189,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "머신러닝",
       "code": "ROB0001",
       "credits": 3
@@ -194,7 +197,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "바이오시스템로봇공학및실습",
       "code": "BSE0006",
       "credits": 3
@@ -202,7 +205,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "제어공학",
       "code": "ECE3036",
       "credits": 3
@@ -210,7 +213,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "휴먼인터페이스공학",
       "code": "IDE4030",
       "credits": 3
@@ -218,7 +221,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지능형자동차",
       "code": "MAE3036",
       "credits": 3
@@ -234,7 +237,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "바이오시스템계측공학",
       "code": "AGE4082",
       "credits": 3
@@ -242,7 +245,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "진동공학",
       "code": "MSE9025",
       "credits": 3
@@ -258,7 +261,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "마이크로로봇",
       "code": "ROB0004",
       "credits": 3
@@ -266,7 +269,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "로봇프로그래밍",
       "code": "SAI0010",
       "credits": 3
@@ -274,7 +277,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "MEMS개론",
       "code": "MAE9020",
       "credits": 3
@@ -282,7 +285,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "응용로봇시스템",
       "code": "MAE9043",
       "credits": 3
@@ -290,7 +293,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "응용마이크로로봇",
       "code": "ROB0005",
       "credits": 3
@@ -298,7 +301,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지능형소프트로봇",
       "code": "ROB0006",
       "credits": 3

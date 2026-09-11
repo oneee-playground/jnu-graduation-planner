@@ -14,6 +14,9 @@
     "secondMajor": 72,
     "minorCredits": 38
   },
+  "curriculumUrls": [
+    "https://educate.jnu.ac.kr/educate/15406/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
@@ -82,7 +85,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "교육의이해",
       "code": "CLT0565",
       "credits": 3
@@ -90,7 +93,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "생활영어2",
       "code": "CLT0667",
       "credits": 3
@@ -98,7 +101,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "성찰과소통을위한글쓰기",
       "code": "CLT0888",
       "credits": 3
@@ -122,7 +125,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -130,7 +133,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "에듀테크의이해",
       "code": "CLT0944",
       "credits": 3
@@ -194,7 +197,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "교육조직론",
       "code": "EDU9042",
       "credits": 3
@@ -210,7 +213,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "학교교육과정개발",
       "code": "EDU9064",
       "credits": 3
@@ -258,7 +261,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "비교국제교육학",
       "code": "EDU9043",
       "credits": 3
@@ -274,7 +277,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "온라인학습의설계",
       "code": "EDU9065",
       "credits": 3
@@ -282,7 +285,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "교육봉사활동",
       "code": "EDU9005",
       "credits": 2
@@ -330,7 +333,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "교육법의이해",
       "code": "EDU9044",
       "credits": 3
@@ -346,7 +349,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지역교육과정개발",
       "code": "EDU9063",
       "credits": 3
@@ -354,7 +357,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "청소년심리와교육",
       "code": "EDU1014",
       "credits": 3
@@ -426,7 +429,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "인구변화와교육",
       "code": "EDU9061",
       "credits": 3
@@ -434,7 +437,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "교사교육과정연구",
       "code": "EDU9062",
       "credits": 3
@@ -466,7 +469,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "집단상담과지도",
       "code": "EDU9054",
       "credits": 3
@@ -482,7 +485,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "교육문제의탐구",
       "code": "EDU9066",
       "credits": 3

@@ -14,11 +14,14 @@
     "secondMajor": 39,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://geo.jnu.ac.kr/geo/12718/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "취업영어",
       "code": "CLT0727",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -34,7 +37,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "인문사회글쓰기",
       "code": "CLT0893",
       "credits": 3
@@ -226,7 +229,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "빅데이터및공간분석",
       "code": "GGR4057",
       "credits": 3

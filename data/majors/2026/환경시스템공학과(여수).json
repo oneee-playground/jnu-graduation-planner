@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://environ.jnu.ac.kr/environ/2957/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "공학전공탐색",
       "code": "CLT1006",
       "credits": 2
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "공학에서의인간중심디자인",
       "code": "CLT1007",
       "credits": 3
@@ -42,7 +45,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "환경공학개론",
       "code": "ENV2001",
       "credits": 3
@@ -90,7 +93,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "환경화학",
       "code": "ENV2012",
       "credits": 3
@@ -139,7 +142,7 @@
       "year": 3,
       "term": 1,
       "reqCategory": "전필",
-      "title": "환경시스템공학및설계",
+      "title": "환경시스템공학 및 설계",
       "code": "ENV4045",
       "credits": 3
     },
@@ -178,7 +181,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생물학적수처리공학",
       "code": "ESE9025",
       "credits": 3
@@ -186,7 +189,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "상하수도공학및설계",
       "code": "CVE3023",
       "credits": 3
@@ -202,7 +205,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "환경시스템공학현장실습",
       "code": "ENV4049",
       "credits": 1
@@ -258,7 +261,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "화학물질평가및관리",
       "code": "ENV4057",
       "credits": 3
@@ -282,7 +285,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "환경관계법규",
       "code": "ESE9010",
       "credits": 3
@@ -298,7 +301,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "환경영향평가",
       "code": "ENV3016",
       "credits": 3
@@ -306,8 +309,8 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
-      "title": "해양오염학및실험",
+      "reqCategory": "전선",
+      "title": "해양오염학 및 실험",
       "code": "ENV4046",
       "credits": 3
     },
@@ -330,7 +333,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "환경안전공학및설계",
       "code": "ESE9014",
       "credits": 3

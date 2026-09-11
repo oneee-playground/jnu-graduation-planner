@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://agro.jnu.ac.kr/agro/4806/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "일반화학1",
       "code": "CLT0084",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "일반생물1",
       "code": "CLT0097",
       "credits": 3
@@ -34,7 +37,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "응용식물현장실습1",
       "code": "CRP4017",
       "credits": 2
@@ -98,7 +101,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "식량자원식물학",
       "code": "CRP4021",
       "credits": 3
@@ -162,7 +165,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "작물분자유전학",
       "code": "CRP3017",
       "credits": 3
@@ -194,7 +197,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "캡스톤디자인실습",
       "code": "CRP3027",
       "credits": 3
@@ -218,7 +221,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "품질평가관리학",
       "code": "CRP3019",
       "credits": 3
@@ -234,7 +237,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "실용기상재해관리학",
       "code": "CRP3028",
       "credits": 3
@@ -258,7 +261,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "작물보호학",
       "code": "CRP2009",
       "credits": 3
@@ -266,7 +269,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "약용식물학",
       "code": "CRP4001",
       "credits": 3
@@ -282,7 +285,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지능형농업생태학",
       "code": "CRP4023",
       "credits": 3
@@ -306,7 +309,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기능성물질생산학",
       "code": "CRP4007",
       "credits": 3
@@ -314,7 +317,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "작물수확후관리",
       "code": "CRP4011",
       "credits": 3

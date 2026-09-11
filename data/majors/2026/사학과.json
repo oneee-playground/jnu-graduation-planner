@@ -14,11 +14,14 @@
     "secondMajor": 39,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://history.jnu.ac.kr/history/14355/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "한문",
       "code": "CLT0002",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "인문사회글쓰기",
       "code": "CLT0893",
       "credits": 3
@@ -106,7 +109,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "역사교육론",
       "code": "EHI2004",
       "credits": 3
@@ -162,7 +165,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "역사교재연구및지도법",
       "code": "EHI3014",
       "credits": 3
@@ -218,7 +221,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "역사논리및논술교육",
       "code": "EHI3012",
       "credits": 2

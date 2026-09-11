@@ -14,11 +14,14 @@
     "secondMajor": 73,
     "minorCredits": 38
   },
+  "curriculumUrls": [
+    "https://physicaledu.jnu.ac.kr/physicaledu/16284/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "생활영어1",
       "code": "CLT0666",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -34,7 +37,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "성찰과소통을위한글쓰기",
       "code": "CLT0888",
       "credits": 3
@@ -66,7 +69,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "탁구1",
       "code": "PHE1038",
       "credits": 2
@@ -74,7 +77,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "태권도",
       "code": "PHE1039",
       "credits": 2
@@ -106,7 +109,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육학개론",
       "code": "EDU1009",
       "credits": 2
@@ -114,7 +117,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육심리",
       "code": "EDU2062",
       "credits": 2
@@ -122,7 +125,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "디지털교육",
       "code": "EDU9058",
       "credits": 1
@@ -170,7 +173,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "탁구2",
       "code": "PHE1045",
       "credits": 2
@@ -202,7 +205,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "웨이트트레이닝",
       "code": "PHE4084",
       "credits": 2
@@ -210,7 +213,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육철학및교육사",
       "code": "EDU2060",
       "credits": 2
@@ -290,7 +293,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스포츠영양학",
       "code": "PHE4008",
       "credits": 3
@@ -306,7 +309,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육사회",
       "code": "EDU2058",
       "credits": 2
@@ -314,7 +317,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육방법및교육공학",
       "code": "EDU2063",
       "credits": 2
@@ -386,7 +389,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육행정및교육경영",
       "code": "EDU2059",
       "credits": 2
@@ -394,7 +397,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육과정",
       "code": "EDU2061",
       "credits": 2
@@ -410,7 +413,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스포츠의학과상해처치",
       "code": "PHE2032",
       "credits": 3
@@ -418,7 +421,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "농구2",
       "code": "PHE2057",
       "credits": 2
@@ -466,7 +469,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육평가",
       "code": "EDU2057",
       "credits": 2
@@ -474,7 +477,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "교육봉사활동",
       "code": "EDU9005",
       "credits": 2
@@ -522,7 +525,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "골프2",
       "code": "PHE4065",
       "credits": 2
@@ -530,7 +533,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "야구",
       "code": "PHE4067",
       "credits": 2
@@ -538,7 +541,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스포츠과학실험실습",
       "code": "PHE4069",
       "credits": 2
@@ -610,7 +613,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스포츠컨디셔닝",
       "code": "PHE4085",
       "credits": 2
@@ -626,7 +629,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "학교체육행정및프로그램개발",
       "code": "PHE2035",
       "credits": 3
@@ -634,7 +637,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "배구3",
       "code": "PHE3066",
       "credits": 2
@@ -642,7 +645,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "축구3",
       "code": "PHE3068",
       "credits": 2
@@ -650,7 +653,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "운동발달론",
       "code": "PHE4054",
       "credits": 3
@@ -658,7 +661,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "레크레이션",
       "code": "PHE4066",
       "credits": 2

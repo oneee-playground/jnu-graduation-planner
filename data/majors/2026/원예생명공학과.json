@@ -14,11 +14,14 @@
     "secondMajor": 51,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://hort.jnu.ac.kr/hort/4784/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "일반화학1",
       "code": "CLT0084",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "일반생물1",
       "code": "CLT0097",
       "credits": 3
@@ -34,7 +37,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -42,7 +45,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "성찰과소통을위한글쓰기",
       "code": "CLT0888",
       "credits": 3
@@ -50,7 +53,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "농생명과학을위한컴퓨터과학적사고",
       "code": "CLT0948",
       "credits": 3
@@ -58,24 +61,24 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
-      "title": "원예생명공학현장실습2",
+      "reqCategory": "전선",
+      "title": "원예생명공학현장실습 2",
       "code": "HRT4027",
       "credits": 5
     },
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
-      "title": "원예생명공학현장실습1",
+      "reqCategory": "전선",
+      "title": "원예생명공학현장실습 1",
       "code": "HRT4037",
       "credits": 5
     },
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
-      "title": "원예생명공학현장실습3",
+      "reqCategory": "전선",
+      "title": "원예생명공학현장실습 3",
       "code": "HRT4071",
       "credits": 2
     },
@@ -98,7 +101,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "전필",
+      "reqCategory": "전선",
       "title": "원예학개론",
       "code": "HRT4007",
       "credits": 3
@@ -194,7 +197,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "화훼원예학PBL",
       "code": "HRT4077",
       "credits": 3
@@ -202,7 +205,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전필",
+      "reqCategory": "전선",
       "title": "유전학",
       "code": "BIO2020",
       "credits": 3
@@ -322,7 +325,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "화훼장식실습및창업1",
       "code": "HRT4053",
       "credits": 3
@@ -330,7 +333,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스마트원예학",
       "code": "HRT4067",
       "credits": 3
@@ -354,7 +357,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "화훼장식및이용학",
       "code": "HRT4078",
       "credits": 3
@@ -378,7 +381,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "화훼장식실습및창업2",
       "code": "HRT4048",
       "credits": 3
@@ -394,7 +397,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수직농장학",
       "code": "HRT4068",
       "credits": 3
@@ -402,7 +405,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "화훼정원조성및관리론",
       "code": "HRT4073",
       "credits": 3
@@ -426,7 +429,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "원예작물수확후관리학",
       "code": "HRT4025",
       "credits": 3
@@ -450,7 +453,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "그린바이오치유농업",
       "code": "HRT4069",
       "credits": 3

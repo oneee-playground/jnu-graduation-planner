@@ -148,9 +148,9 @@ const NUM_HELPER_COL = MD_HELPER_COL + 1 + MICRO_SLOTS;
 
 /**
  * 1-based column where the 이수 과목 입력 table sits (right of the 졸업요건 summary,
- * which spans cols A:I).
+ * which now spans cols A:J — a GPA(전공) column was appended after GPA).
  */
-const INPUT_COL = 11;
+const INPUT_COL = 12;
 
 /** 1-based column where the 학생 정보 block sits (right of the 교양 영역 table). */
 const STUDENT_INFO_COL = 6;
@@ -496,6 +496,49 @@ function requiredMajorCodes(m: MajorInput): string[] {
   return m.courses
     .filter((c) => c.reqCategory === CATEGORY.majorReq && courseInTrack(c, m))
     .map((c) => c.code);
+}
+
+/**
+ * 이 전공(복수/부/연계) 교육과정의 전공 과목(전필·전선·전공심화) 코드 목록. 선택 세부전공에
+ * 해당하는 과목만 포함한다(공통 포함). GPA(전공) 산정에 쓰인다.
+ */
+function majorCourseCodes(m: MajorInput): string[] {
+  const majorCats: string[] = [
+    CATEGORY.majorReq,
+    CATEGORY.majorElec,
+    CATEGORY.majorAdv,
+  ];
+  const codes = m.courses
+    .filter((c) => majorCats.includes(c.reqCategory) && courseInTrack(c, m))
+    .map((c) => c.code);
+  return [...new Set(codes)];
+}
+
+/**
+ * 복수/부/연계전공의 GPA(전공): 이 전공 교육과정의 전공 과목(코드 목록) 중 학생이 입력한
+ * 유효 행의 평점 합 / 등급이 매겨진(P·NP 제외) 학점 합. 소속전공(주전공 우선 귀속)과 무관하게
+ * 실제 입력된 코드를 직접 집계하므로, 주전공과 공유하는 전공 과목도 포함된다. code별
+ * SUMIFS 합으로 계산한다(portable subset). 해당 전공 등급 이수가 없으면 0.
+ */
+function secondaryMajorGpaExpr(r: RefApi, codes: string[]): string {
+  if (codes.length === 0) return '0';
+  const points = codes
+    .map((c) =>
+      sumifs(r.refColumn(COL.points), [col(r, COL.code, lit(c)), validCrit(r)]),
+    )
+    .join('+');
+  const graded = codes
+    .map((c) =>
+      NUMERIC_GRADES.map((g) =>
+        creditsSumifsRaw(r, [
+          col(r, COL.code, lit(c)),
+          col(r, COL.grade, lit(g)),
+          validCrit(r),
+        ]),
+      ).join('+'),
+    )
+    .join('+');
+  return `IFERROR(ROUND((${points})/(${graded}),2),0)`;
 }
 
 /**
@@ -919,6 +962,20 @@ export function dashboardSheet(
     return `IFERROR(ROUND((${points})/(${graded}),2),0)`;
   };
 
+  // GPA(전공): 전공 이수구분(전필·전선·전공심화) 과목만의 평점평균. SUMIFS는 OR을
+  // 못하므로 각 이수구분을 개별 SUMIFS 로 더한다. 분자 = 전공 과목 평점 합, 분모 =
+  // 전공 과목 중 등급이 매겨진(P·NP 제외) 학점 합. 전공 등급 이수가 없으면 0.
+  const MAJOR_CATS = [CATEGORY.majorReq, CATEGORY.majorElec, CATEGORY.majorAdv];
+  const majorGpa: CellSpec['formula'] = (r) => {
+    const points = MAJOR_CATS.map((cat) =>
+      sumifs(r.refColumn(COL.points), [catCrit(r, cat), validCrit(r)]),
+    ).join('+');
+    const graded = MAJOR_CATS.map((cat) =>
+      gradedCreditsExpr(r, [catCrit(r, cat)], true),
+    ).join('+');
+    return `IFERROR(ROUND((${points})/(${graded}),2),0)`;
+  };
+
   // 주전공 per-category VISIBLE 이수학점 셀. 인정치(:num, 숨은 숫자셀)를 그대로
   // 보여주되, 물리 취득이 인정치를 초과하는 구분(예 전선 82 > 인정 18)은 사람이
   // 읽는 문자열 "18(82)" (=인정(실제이수)) 로 표시한다. 충족여부·가로합은 :num 을
@@ -941,6 +998,7 @@ export function dashboardSheet(
     ...CATEGORY_COLS.map((c) => ({ value: c.label, style: 'header' as const })),
     { value: '총 이수학점', style: 'header' },
     { value: 'GPA', style: 'header' },
+    { value: 'GPA(전공)', style: 'header' },
   ];
 
   const valueRow: CellSpec[] = [
@@ -962,6 +1020,12 @@ export function dashboardSheet(
       style: 'computedRight',
       numFmt: '0.00',
       formula: gpa,
+    },
+    {
+      name: 'dash:majorGpa:value',
+      style: 'computedRight',
+      numFmt: '0.00',
+      formula: majorGpa,
     },
   ];
 
@@ -985,6 +1049,12 @@ export function dashboardSheet(
       numFmt: '0.00',
       formula: (r: RefApi) => r.ref(NAME.reqMinGpa),
     },
+    {
+      name: 'dash:majorGpa:req',
+      style: 'computedRight',
+      numFmt: '0.00',
+      formula: (r: RefApi) => r.ref(NAME.reqMinGpa),
+    },
   ];
 
   // Summary verdict cells (aligned under each category / total / GPA). 교과구분
@@ -996,6 +1066,7 @@ export function dashboardSheet(
     })),
     { value: 'dash:total:value', req: 'dash:total:req' },
     { value: 'dash:gpa:value', req: 'dash:gpa:req' },
+    { value: 'dash:majorGpa:value', req: 'dash:majorGpa:req' },
   ];
 
   const verdictRow: CellSpec[] = [
@@ -1249,10 +1320,12 @@ export function dashboardSheet(
     { value: '전필충족', style: 'header' },
     { value: '중복/인정', style: 'header' },
     { value: '초과학점', style: 'header' },
+    { value: 'GPA(전공)', style: 'header' },
   ];
   const secondaryRows: CellSpec[][] = secondaries.map((m) => {
     const reqCodes = requiredMajorCodes(m);
     const reqTotal = reqCodes.length;
+    const majorCodes = majorCourseCodes(m);
     return [
       { value: m.displayName, style: 'label' },
       { value: m.role, style: 'computedRight' },
@@ -1327,6 +1400,12 @@ export function dashboardSheet(
           return `${sharedTransferable}+${uniqueLeftover}`;
         },
       },
+      {
+        // GPA(전공): 이 전공 교육과정의 전공 과목(전필·전선·전공심화)만의 평점평균.
+        style: 'computedRight',
+        numFmt: '0.00',
+        formula: (r: RefApi) => secondaryMajorGpaExpr(r, majorCodes),
+      },
     ];
   });
 
@@ -1383,12 +1462,12 @@ export function dashboardSheet(
   // --- Row plan -------------------------------------------------------------
   // LEFT column stack (col A):
   //   Row 1   : "졸업 요건 현황" section title.
-  //   Rows 2-5: 졸업요건 summary (cols A:I).
+  //   Rows 2-5: 졸업요건 summary (cols A:J).
   //   Row 7   : "교양 영역 의무이수 현황" title (+ "학생 정보" title at col F).
   //   Row 8   : 교양 영역 table header; rows 9.. area rows.
   //   Below   : "다중전공 이수 현황" title + table, then, side-by-side at the bottom,
   //             "마이크로디그리 이수 현황" (cols A:D) and "학년·학기별 이수 현황" (cols F:I).
-  // RIGHT of the summary (col K):
+  // RIGHT of the summary (col L):
   //   Row 1   : "이수 과목 입력" title.
   //   Row 2   : input table header; rows 3.. entries.
   const summaryTitleRow = 1;
@@ -1442,9 +1521,12 @@ export function dashboardSheet(
       { index: STUDENT_INFO_COL + 1, width: 20 },
       { index: 8, width: 10 },
       { index: 9, width: 10 },
-      // col J: gap between the summary (A:I) and the input block (K:R).
-      { index: 10, width: 3 },
-      // cols K:R: 이수 과목 입력 table (widths set by the table's own columns).
+      // col J: GPA(전공) — 전공 이수구분(전필·전선·전공심화)만의 평점평균. 요약표를
+      // A:J(10열)로 확장한다.
+      { index: 10, width: 10 },
+      // col K: gap between the summary (A:J) and the input block (L:S).
+      { index: 11, width: 3 },
+      // cols L:S: 이수 과목 입력 table (widths set by the table's own columns).
       // cols AD:AH hidden helpers (유효, 세부영역, 소속전공, 중복대상전공, 중복전공수).
       { index: HELPER_COL, width: 6, hidden: true },
       { index: HELPER_COL + 1, width: 12, hidden: true },
@@ -1476,7 +1558,7 @@ export function dashboardSheet(
       })),
     ],
     regions: [
-      // --- 졸업 요건 현황 (section title + summary, cols A:I) ---
+      // --- 졸업 요건 현황 (section title + summary, cols A:J) ---
       title('졸업 요건 현황', {
         at: summaryTitleRow,
         height: 20,
@@ -1586,7 +1668,7 @@ export function dashboardSheet(
         startCol: SECONDARY_COL,
       }),
 
-      // --- 이수 과목 입력 (right of the summary, cols K:R) ---
+      // --- 이수 과목 입력 (right of the summary, cols L:S) ---
       block([[{ value: '이수 과목 입력', style: 'label' }]], {
         at: inputTitleRow,
         startCol: INPUT_COL,

@@ -14,11 +14,14 @@
     "secondMajor": 74,
     "minorCredits": 39
   },
+  "curriculumUrls": [
+    "https://ethicsedu.jnu.ac.kr/ethicsedu/15782/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "생활영어2",
       "code": "CLT0667",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -34,7 +37,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "성찰과소통을위한글쓰기",
       "code": "CLT0888",
       "credits": 3
@@ -42,7 +45,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육학개론",
       "code": "EDU1009",
       "credits": 2
@@ -66,7 +69,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "동양윤리고전읽기",
       "code": "ETS4023",
       "credits": 3
@@ -82,7 +85,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "논리학",
       "code": "CLT0591",
       "credits": 3
@@ -90,7 +93,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육철학및교육사",
       "code": "EDU2060",
       "credits": 2
@@ -98,7 +101,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "디지털교육",
       "code": "EDU9058",
       "credits": 1
@@ -114,7 +117,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "논리학과윤리교육",
       "code": "ETS1013",
       "credits": 3
@@ -138,7 +141,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육사회",
       "code": "EDU2058",
       "credits": 2
@@ -146,7 +149,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육심리",
       "code": "EDU2062",
       "credits": 2
@@ -178,7 +181,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "국제관계와윤리",
       "code": "ETS2032",
       "credits": 3
@@ -202,7 +205,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "도덕.윤리과교육의이해",
       "code": "ETS3032",
       "credits": 3
@@ -218,7 +221,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육행정및교육경영",
       "code": "EDU2059",
       "credits": 2
@@ -226,7 +229,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육과정",
       "code": "EDU2061",
       "credits": 2
@@ -258,7 +261,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "도덕심리학과도덕철학",
       "code": "ETS2031",
       "credits": 3
@@ -290,7 +293,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육평가",
       "code": "EDU2057",
       "credits": 2
@@ -298,7 +301,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육방법및교육공학",
       "code": "EDU2063",
       "credits": 2
@@ -314,7 +317,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현대윤리학의제문제",
       "code": "ETS3036",
       "credits": 3
@@ -330,7 +333,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "정치철학과윤리",
       "code": "ETS4027",
       "credits": 3
@@ -354,7 +357,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "교육봉사활동",
       "code": "EDU9005",
       "credits": 2
@@ -362,7 +365,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "사회윤리",
       "code": "ETS2011",
       "credits": 3
@@ -418,7 +421,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "인간학",
       "code": "ETS2001",
       "credits": 3
@@ -434,7 +437,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "도덕.윤리교과교수학습및평가",
       "code": "ETS3022",
       "credits": 3
@@ -458,7 +461,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "도덕.윤리교육과정및방법론",
       "code": "ETS3030",
       "credits": 3
@@ -466,7 +469,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공동체주의와윤리",
       "code": "ETS3034",
       "credits": 3
@@ -474,7 +477,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "도덕과교육의현황과전망",
       "code": "ETS4028",
       "credits": 3

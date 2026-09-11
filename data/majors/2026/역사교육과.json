@@ -14,11 +14,14 @@
     "secondMajor": 73,
     "minorCredits": 38
   },
+  "curriculumUrls": [
+    "https://hisedu.jnu.ac.kr/hisedu/18525/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "한문",
       "code": "CLT0002",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -34,7 +37,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육학개론",
       "code": "EDU1009",
       "credits": 2
@@ -58,7 +61,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "생활영어2",
       "code": "CLT0667",
       "credits": 3
@@ -66,7 +69,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육철학및교육사",
       "code": "EDU2060",
       "credits": 2
@@ -74,7 +77,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "디지털교육",
       "code": "EDU9058",
       "credits": 1
@@ -98,7 +101,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육사회",
       "code": "EDU2058",
       "credits": 2
@@ -106,7 +109,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육심리",
       "code": "EDU2062",
       "credits": 2
@@ -170,7 +173,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육행정및교육경영",
       "code": "EDU2059",
       "credits": 2
@@ -178,7 +181,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육과정",
       "code": "EDU2061",
       "credits": 2
@@ -186,7 +189,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육방법및교육공학",
       "code": "EDU2063",
       "credits": 2
@@ -242,7 +245,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "교육봉사활동",
       "code": "EDU9005",
       "credits": 2
@@ -290,7 +293,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육평가",
       "code": "EDU2057",
       "credits": 2
@@ -354,7 +357,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "서양사교재연구",
       "code": "HIS4034",
       "credits": 3
@@ -362,7 +365,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국사교육연습",
       "code": "EHI4008",
       "credits": 3
@@ -370,7 +373,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국현대사",
       "code": "EHI5052",
       "credits": 3
@@ -378,7 +381,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "서양생활문화사",
       "code": "EHI5055",
       "credits": 3
@@ -386,7 +389,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "서양사자료해설",
       "code": "HIS2029",
       "credits": 3
@@ -410,7 +413,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국사교재연구",
       "code": "EHI3004",
       "credits": 3
@@ -418,7 +421,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국사교육특강",
       "code": "EHI4009",
       "credits": 3
@@ -426,7 +429,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "아시아사교육특강",
       "code": "EHI4010",
       "credits": 3
@@ -434,7 +437,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "서양사교육특강",
       "code": "EHI4011",
       "credits": 3

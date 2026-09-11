@@ -14,317 +14,296 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
+  "curriculumUrls": [
+    "https://cvg.jnu.ac.kr/cvg/3640/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
-      "title": "과학기술과지식재산",
-      "code": "CLT0582",
+      "reqCategory": "교필",
+      "title": "일반물리1",
+      "code": "CLT0095",
       "credits": 3
     },
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
-      "title": "문화예술과저작권",
-      "code": "CLT0753",
+      "reqCategory": "교필",
+      "title": "생활영어1",
+      "code": "CLT0666",
       "credits": 3
     },
     {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "기계학습",
-      "code": "BDT0002",
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교필",
+      "title": "기초통계학",
+      "code": "CLT0933",
       "credits": 3
     },
     {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "빅데이터및컴퓨팅",
-      "code": "BDT0016",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "전자통신개론",
-      "code": "ECE6001",
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교필",
+      "title": "인공지능기초",
+      "code": "CLT0961",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
       "reqCategory": "전필",
-      "title": "지식재산법과제도",
-      "code": "IPC0001",
+      "title": "응용해석학",
+      "code": "AGE2001",
       "credits": 3
     },
     {
       "year": 2,
-      "term": 2,
+      "term": 1,
       "reqCategory": "전선",
-      "title": "의사결정론",
-      "code": "BUS2030",
+      "title": "논리회로",
+      "code": "ECE2010",
       "credits": 3
     },
     {
       "year": 2,
-      "term": 2,
+      "term": 1,
       "reqCategory": "전선",
-      "title": "디자인원리와권리",
-      "code": "CDS0083",
+      "title": "공학수학1",
+      "code": "ENG1003",
       "credits": 3
     },
     {
       "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "기초마이크로프로세서",
-      "code": "ECE7012",
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기구학",
+      "code": "MAE2007",
       "credits": 3
     },
     {
       "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "녹색에너지개론",
-      "code": "ENV1004",
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "전기및전자공학개론",
+      "code": "MAE3019",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기계제도",
+      "code": "MAE9019",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전필",
-      "title": "지식재산정보조사분석",
-      "code": "IPC0002",
+      "title": "C프로그래밍기초및실습",
+      "code": "CIS1010",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
-      "title": "인공지능과첨단기술의이해",
-      "code": "PCE1001",
+      "reqCategory": "전선",
+      "title": "공학수학2",
+      "code": "ENG2004",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
-      "title": "지역혁신클러스터",
-      "code": "RDV4011",
+      "reqCategory": "전선",
+      "title": "객체지향프로그래밍",
+      "code": "IDE2001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "동역학",
+      "code": "MAE2012",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "메카트로닉스",
+      "code": "MAE9029",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "의과학개론",
-      "code": "BST4027",
+      "title": "바이오시스템모델링및실습",
+      "code": "BSE0007",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "오퍼레이션스경영",
-      "code": "BUS9079",
+      "title": "컴퓨터그래픽스",
+      "code": "CIS3020",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "시각콘텐츠디자인",
-      "code": "CDS0027",
+      "title": "계측공학",
+      "code": "ENG3001",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "지식공학",
+      "code": "IDE3026",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전필",
-      "title": "지식재산금융의이해",
-      "code": "IPC0003",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "정보검색론",
-      "code": "LIS3001",
+      "title": "로봇공학",
+      "code": "MAE4019",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "지식재산권의이해",
-      "code": "LIS4017",
+      "title": "시스템공학및신호처리",
+      "code": "MAE9018",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "머신러닝",
+      "code": "ROB0001",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
       "reqCategory": "전선",
-      "title": "지식경영과지식재산권관리",
-      "code": "BUS4033",
+      "title": "바이오시스템로봇공학및실습",
+      "code": "BSE0006",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
-      "title": "인공지능비즈니스개론",
-      "code": "BUS9089",
+      "reqCategory": "전선",
+      "title": "제어공학",
+      "code": "ECE3036",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
-      "title": "자료구조",
-      "code": "CIS3001",
+      "reqCategory": "전선",
+      "title": "휴먼인터페이스공학",
+      "code": "IDE4030",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
-      "title": "디지털공학",
-      "code": "ECE7002",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "공학설계입문",
-      "code": "ENV1005",
+      "reqCategory": "전선",
+      "title": "지능형자동차",
+      "code": "MAE3036",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
       "reqCategory": "전필",
-      "title": "지식재산전략",
-      "code": "IPC0004",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "기술경제안보와지식재산",
-      "code": "IPC0009",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "도시공간정보분석",
-      "code": "RDV4018",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "데이터과학",
-      "code": "SAI0002",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "통계패키지및실습",
-      "code": "STT1007",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "반응공학",
-      "code": "ACH3008",
+      "title": "로봇공학실습1",
+      "code": "ROB0002",
       "credits": 3
     },
     {
       "year": 4,
       "term": 1,
       "reqCategory": "전선",
-      "title": "신경생물학",
-      "code": "BST4028",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "디지털신호처리",
-      "code": "ECE3030",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "환경전기화학",
-      "code": "ENV4030",
+      "title": "바이오시스템계측공학",
+      "code": "AGE4082",
       "credits": 3
     },
     {
       "year": 4,
       "term": 1,
       "reqCategory": "전선",
-      "title": "지식재산과AI활용창업실무",
-      "code": "IPC0010",
+      "title": "진동공학",
+      "code": "MSE9025",
       "credits": 3
     },
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
-      "title": "지식재산출원실무",
-      "code": "IPC0011",
+      "reqCategory": "전필",
+      "title": "로봇공학실습2",
+      "code": "ROB0003",
       "credits": 3
     },
     {
       "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "딥러닝",
-      "code": "AIC0023",
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "마이크로로봇",
+      "code": "ROB0004",
       "credits": 3
     },
     {
       "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "기술경영혁신론",
-      "code": "BUS4035",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "창의적문제해결과창업",
-      "code": "IDE2026",
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "로봇프로그래밍",
+      "code": "SAI0010",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "지식재산캡스톤디자인",
-      "code": "IPC0008",
+      "title": "MEMS개론",
+      "code": "MAE9020",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "응용로봇시스템",
+      "code": "MAE9043",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "응용마이크로로봇",
+      "code": "ROB0005",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지능형소프트로봇",
+      "code": "ROB0006",
       "credits": 3
     }
   ]

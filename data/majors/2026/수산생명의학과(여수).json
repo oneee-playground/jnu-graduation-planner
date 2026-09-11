@@ -14,11 +14,14 @@
     "secondMajor": 83,
     "minorCredits": 45
   },
+  "curriculumUrls": [
+    "https://fishpath.jnu.ac.kr/fishpath/3496/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "과학기술글쓰기",
       "code": "CLT0894",
       "credits": 3
@@ -162,7 +165,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산생물의영양과질병",
       "code": "ALM7023",
       "credits": 3
@@ -194,7 +197,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해조류질병학및실험",
       "code": "ALM9018",
       "credits": 3
@@ -210,7 +213,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "진균학및실험",
       "code": "ALM8020",
       "credits": 3
@@ -274,7 +277,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "전필",
+      "reqCategory": "전선",
       "title": "수산생명기초의학",
       "code": "ALM9026",
       "credits": 3
@@ -282,7 +285,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산질병관리원경영과실습",
       "code": "ALM9044",
       "credits": 3
@@ -322,7 +325,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "전필",
+      "reqCategory": "전선",
       "title": "수산생명임상의학",
       "code": "ALM9028",
       "credits": 3

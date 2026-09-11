@@ -14,253 +14,296 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
+  "curriculumUrls": [
+    "https://cvg.jnu.ac.kr/cvg/3640/subview.do"
+  ],
   "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교필",
+      "title": "일반물리1",
+      "code": "CLT0095",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교필",
+      "title": "생활영어1",
+      "code": "CLT0666",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교필",
+      "title": "기초통계학",
+      "code": "CLT0933",
+      "credits": 3
+    },
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교필",
+      "title": "인공지능기초",
+      "code": "CLT0961",
+      "credits": 3
+    },
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
-      "title": "바이오시스템전자회로및실습",
-      "code": "AGE4076",
+      "reqCategory": "전필",
+      "title": "응용해석학",
+      "code": "AGE2001",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
       "reqCategory": "전선",
-      "title": "아프리카ODA",
-      "code": "IDC0003",
+      "title": "논리회로",
+      "code": "ECE2010",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
-      "title": "인공지능(AI)과행정",
-      "code": "PBA9021",
+      "reqCategory": "전선",
+      "title": "공학수학1",
+      "code": "ENG1003",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
-      "title": "국제개발협력의이해",
-      "code": "POS4029",
+      "reqCategory": "전선",
+      "title": "기구학",
+      "code": "MAE2007",
       "credits": 3
     },
     {
       "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "여행지리교육",
-      "code": "EGG5053",
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "전기및전자공학개론",
+      "code": "MAE3019",
       "credits": 3
     },
     {
       "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "생애주기영양학",
-      "code": "FDN3001",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "인간행동과사회환경",
-      "code": "HMM3032",
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기계제도",
+      "code": "MAE9019",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전필",
-      "title": "디자인사고와ODA",
-      "code": "IDC0001",
+      "title": "C프로그래밍기초및실습",
+      "code": "CIS1010",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
-      "title": "평화재건과난민국제구호",
-      "code": "IDC0004",
+      "reqCategory": "전선",
+      "title": "공학수학2",
+      "code": "ENG2004",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
-      "title": "국제기구및NGO",
-      "code": "POS2016",
+      "reqCategory": "전선",
+      "title": "객체지향프로그래밍",
+      "code": "IDE2001",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
-      "title": "북한정치",
-      "code": "POS2021",
+      "reqCategory": "전필",
+      "title": "동역학",
+      "code": "MAE2012",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
-      "title": "디아스포라의정치경제",
-      "code": "POS2027",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "식물생리학",
-      "code": "BIO3046",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "디지털농업공학",
-      "code": "BSE0012",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "인공지능기계학습",
-      "code": "ECE8016",
+      "reqCategory": "전선",
+      "title": "메카트로닉스",
+      "code": "MAE9029",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "북한SOC와농수산ODA",
-      "code": "IDC0005",
+      "title": "바이오시스템모델링및실습",
+      "code": "BSE0007",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "데이터베이스론",
-      "code": "LIS3004",
+      "title": "컴퓨터그래픽스",
+      "code": "CIS3020",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
-      "title": "국제지역분쟁론",
-      "code": "POS3016",
+      "reqCategory": "전선",
+      "title": "계측공학",
+      "code": "ENG3001",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
-      "title": "남북한관계론",
-      "code": "POS4002",
+      "reqCategory": "전선",
+      "title": "지식공학",
+      "code": "IDE3026",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
-      "title": "해외지역개발론",
-      "code": "RDV3006",
+      "reqCategory": "전필",
+      "title": "로봇공학",
+      "code": "MAE4019",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
+      "title": "시스템공학및신호처리",
+      "code": "MAE9018",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
       "title": "머신러닝",
       "code": "ROB0001",
       "credits": 3
     },
     {
       "year": 3,
-      "term": 1,
-      "reqCategory": "",
-      "title": "인공지능시스템",
-      "code": "SAI0028",
-      "credits": 3
-    },
-    {
-      "year": 3,
       "term": 2,
-      "reqCategory": "",
-      "title": "인공지능개론",
-      "code": "BSE0013",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "국제정치경제학",
-      "code": "ECN4006",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "서양현대사",
-      "code": "EHI5049",
+      "reqCategory": "전선",
+      "title": "바이오시스템로봇공학및실습",
+      "code": "BSE0006",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
       "reqCategory": "전선",
-      "title": "글로컬평화공동체실습",
-      "code": "IDC0002",
+      "title": "제어공학",
+      "code": "ECE3036",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
       "reqCategory": "전선",
-      "title": "BigData와히말라야",
-      "code": "IDC0006",
+      "title": "휴먼인터페이스공학",
+      "code": "IDE4030",
       "credits": 3
     },
     {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "빅데이터와프랑스문화",
-      "code": "FLL4063",
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지능형자동차",
+      "code": "MAE3036",
       "credits": 3
     },
     {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "유기농산물인증론및실습",
-      "code": "GEN4021",
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "로봇공학실습1",
+      "code": "ROB0002",
       "credits": 3
     },
     {
       "year": 4,
       "term": 1,
       "reqCategory": "전선",
-      "title": "Smart병원과국제협력",
-      "code": "IDC0007",
+      "title": "바이오시스템계측공학",
+      "code": "AGE4082",
       "credits": 3
     },
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
-      "title": "사회문제와R데이터분석",
-      "code": "LIS4051",
+      "reqCategory": "전선",
+      "title": "진동공학",
+      "code": "MSE9025",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "로봇공학실습2",
+      "code": "ROB0003",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "마이크로로봇",
+      "code": "ROB0004",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "로봇프로그래밍",
+      "code": "SAI0010",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "MEMS개론",
+      "code": "MAE9020",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "응용로봇시스템",
+      "code": "MAE9043",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "응용마이크로로봇",
+      "code": "ROB0005",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지능형소프트로봇",
+      "code": "ROB0006",
       "credits": 3
     }
   ]

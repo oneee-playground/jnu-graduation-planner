@@ -14,6 +14,9 @@
     "secondMajor": 39,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://nihon.jnu.ac.kr/nihon/10703/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
@@ -42,7 +45,7 @@
     {
       "year": 0,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2

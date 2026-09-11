@@ -14,6 +14,9 @@
     "secondMajor": 73,
     "minorCredits": 38
   },
+  "curriculumUrls": [
+    "https://earthedu.jnu.ac.kr/earthedu/16096/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
@@ -34,7 +37,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육학개론",
       "code": "EDU1009",
       "credits": 2
@@ -82,7 +85,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육철학및교육사",
       "code": "EDU2060",
       "credits": 2
@@ -122,7 +125,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "과학철학및과학교육",
       "code": "EDU2055",
       "credits": 2
@@ -130,7 +133,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육사회",
       "code": "EDU2058",
       "credits": 2
@@ -138,7 +141,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육심리",
       "code": "EDU2062",
       "credits": 2
@@ -162,7 +165,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지구과학사지도법",
       "code": "EGL2002",
       "credits": 3
@@ -194,7 +197,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육행정및교육경영",
       "code": "EDU2059",
       "credits": 2
@@ -202,7 +205,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육과정",
       "code": "EDU2061",
       "credits": 2
@@ -242,7 +245,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지구환경과학",
       "code": "GLG2017",
       "credits": 3
@@ -274,7 +277,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육평가",
       "code": "EDU2057",
       "credits": 2
@@ -282,7 +285,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "전선",
+      "reqCategory": "전필",
       "title": "교육방법및교육공학",
       "code": "EDU2063",
       "credits": 2
@@ -290,7 +293,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지구과학학습평가",
       "code": "EDU3079",
       "credits": 2
@@ -322,7 +325,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리해양학탐구학습",
       "code": "OCN3045",
       "credits": 3
@@ -338,7 +341,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "위치천문학",
       "code": "AST3004",
       "credits": 3
@@ -378,7 +381,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지구화학교육",
       "code": "GLG3045",
       "credits": 3
@@ -394,7 +397,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "은하와우주",
       "code": "AST4001",
       "credits": 3
@@ -410,7 +413,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "대기물리학",
       "code": "ATP4003",
       "credits": 3
@@ -418,7 +421,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지구과학지도방법",
       "code": "EDU4065",
       "credits": 3
@@ -434,7 +437,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "교육봉사활동",
       "code": "EDU9005",
       "credits": 2
@@ -450,7 +453,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "미화석탐구",
       "code": "GLG2002",
       "credits": 3
@@ -474,7 +477,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지구과학영재교육론",
       "code": "EDU4064",
       "credits": 2
@@ -490,7 +493,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기후학",
       "code": "GGR2010",
       "credits": 3
@@ -498,7 +501,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "자원지질",
       "code": "GLG4005",
       "credits": 3
@@ -506,7 +509,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "연료지질학탐구",
       "code": "GLG4030",
       "credits": 3

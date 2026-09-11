@@ -1,432 +1,435 @@
 {
   "id": "경제학부",
   "displayName": "경제학부",
-  "defaultThresholds": {
-    "genReq": 3,
-    "genElec": 27,
-    "majorReq": 12,
-    "majorElec": 27,
-    "majorAdv": 21,
-    "genSelect": 40,
-    "total": 130,
-    "minGpa": 1.75,
-    "genMax": 45,
-    "secondMajor": 39,
-    "minorCredits": 21
-  },
   "tracks": [
     {
-      "name": "경제학 (데이터 없음)"
-    },
-    {
-      "name": "지역개발학 (데이터 없음)"
+      "name": "경제학 (데이터 없음)",
+      "thresholds": {
+        "genReq": 3,
+        "genElec": 27,
+        "majorReq": 12,
+        "majorElec": 27,
+        "majorAdv": 21,
+        "genSelect": 40,
+        "total": 130,
+        "minGpa": 1.75,
+        "genMax": 45,
+        "secondMajor": 39,
+        "minorCredits": 21
+      },
+      "curriculumUrls": [
+        "https://eco.jnu.ac.kr/eco/16372/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교선",
+          "title": "한국경제의이해",
+          "code": "CLT0054",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "",
+          "title": "일반사회교육론",
+          "code": "EDU0131",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "",
+          "title": "일반사회교재연구및지도법",
+          "code": "EDU0132",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "",
+          "title": "일반사회논리및논술교육",
+          "code": "EDU0235",
+          "credits": 2,
+          "note": "공통"
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "경제학원론1",
+          "code": "ECN1007",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지역개발론",
+          "code": "RDV1001",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경제수학",
+          "code": "ECN1004",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "경제학원론2",
+          "code": "ECN1008",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "부동산학개론",
+          "code": "RDV1003",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 0,
+          "reqCategory": "전필",
+          "title": "미시경제이론",
+          "code": "ECN1003",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 0,
+          "reqCategory": "전필",
+          "title": "거시경제이론",
+          "code": "ECN2001",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "경제통계",
+          "code": "ECN1001",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "경제사",
+          "code": "ECN2002",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "도시·지역계획론",
+          "code": "RDV4010",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "사회적경제와소셜리빙랩",
+          "code": "RDV4013",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "부동산투자및금융론",
+          "code": "RDV4015",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "게임이론",
+          "code": "ECN2003",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "계량경제학",
+          "code": "ECN3001",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "공공경제학",
+          "code": "ECN3007",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "",
+          "title": "경제사상사",
+          "code": "ECN4001",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "AI와도시경제분석",
+          "code": "ECN9012",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "도시경제학",
+          "code": "RDV2011",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지역경제학",
+          "code": "RDV3011",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지역혁신클러스터",
+          "code": "RDV4011",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "국제무역론",
+          "code": "BUS3007",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "노동경제학",
+          "code": "ECN2005",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "산업조직론",
+          "code": "ECN2006",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "자원및환경경제학",
+          "code": "ECN3003",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "금융경제학",
+          "code": "ECN3013",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "경제학세미나",
+          "code": "ECN4005",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "미시경제특론",
+          "code": "ECN9007",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "재정학",
+          "code": "ECN9011",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "부동산시장개발론",
+          "code": "RDV4016",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "국제통상론",
+          "code": "BUS3019",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "국제금융론",
+          "code": "BUS4002",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "한국경제사",
+          "code": "ECN2007",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "화폐금융론",
+          "code": "ECN2008",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경제발전론",
+          "code": "ECN3008",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "법경제학",
+          "code": "ECN4002",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "거시경제특론",
+          "code": "ECN9008",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "금융계량경제학",
+          "code": "ECN9010",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해외지역개발론",
+          "code": "RDV3006",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "도시공간정보분석",
+          "code": "RDV4018",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지역산업·공간분석론",
+          "code": "RDV4014",
+          "credits": 3,
+          "note": "공통"
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "문화경제학",
+          "code": "ECN3019",
+          "credits": 3,
+          "note": "공통"
+        }
+      ]
     }
   ],
-  "courses": [
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교선",
-      "title": "한국경제의이해",
-      "code": "CLT0054",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "",
-      "title": "일반사회교육론",
-      "code": "EDU0131",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "",
-      "title": "일반사회교재연구및지도법",
-      "code": "EDU0132",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "",
-      "title": "일반사회논리및논술교육",
-      "code": "EDU0235",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "경제학원론1",
-      "code": "ECN1007",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "지역개발론",
-      "code": "RDV1001",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "경제수학",
-      "code": "ECN1004",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "경제학원론2",
-      "code": "ECN1008",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "부동산학개론",
-      "code": "RDV1003",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "전필",
-      "title": "미시경제이론",
-      "code": "ECN1003",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "전필",
-      "title": "거시경제이론",
-      "code": "ECN2001",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "경제통계",
-      "code": "ECN1001",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "경제사",
-      "code": "ECN2002",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "도시·지역계획론",
-      "code": "RDV4010",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "사회적경제와소셜리빙랩",
-      "code": "RDV4013",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "부동산투자및금융론",
-      "code": "RDV4015",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "게임이론",
-      "code": "ECN2003",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "계량경제학",
-      "code": "ECN3001",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "공공경제학",
-      "code": "ECN3007",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "경제사상사",
-      "code": "ECN4001",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "AI와도시경제분석",
-      "code": "ECN9012",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "도시경제학",
-      "code": "RDV2011",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "지역경제학",
-      "code": "RDV3011",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "지역혁신클러스터",
-      "code": "RDV4011",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "국제무역론",
-      "code": "BUS3007",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "노동경제학",
-      "code": "ECN2005",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "산업조직론",
-      "code": "ECN2006",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "자원및환경경제학",
-      "code": "ECN3003",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "금융경제학",
-      "code": "ECN3013",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "경제학세미나",
-      "code": "ECN4005",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "미시경제특론",
-      "code": "ECN9007",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "재정학",
-      "code": "ECN9011",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "부동산시장개발론",
-      "code": "RDV4016",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "국제통상론",
-      "code": "BUS3019",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "국제금융론",
-      "code": "BUS4002",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "한국경제사",
-      "code": "ECN2007",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "화폐금융론",
-      "code": "ECN2008",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "경제발전론",
-      "code": "ECN3008",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "법경제학",
-      "code": "ECN4002",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "거시경제특론",
-      "code": "ECN9008",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "금융계량경제학",
-      "code": "ECN9010",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "해외지역개발론",
-      "code": "RDV3006",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "도시공간정보분석",
-      "code": "RDV4018",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "지역산업·공간분석론",
-      "code": "RDV4014",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "문화경제학",
-      "code": "ECN3019",
-      "credits": 3,
-      "note": "공통"
-    }
+  "curriculumUrls": [
+    "https://eco.jnu.ac.kr/eco/16372/subview.do"
   ]
 }

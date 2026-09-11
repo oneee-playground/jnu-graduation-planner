@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://marine.jnu.ac.kr/marine/2769/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -26,7 +29,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "해양수산전공탐색",
       "code": "CLT1008",
       "credits": 2
@@ -114,7 +117,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전산어구설계및실습",
       "code": "ONS8026",
       "credits": 3
@@ -234,7 +237,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "레저낚시및실습",
       "code": "ONS8024",
       "credits": 3
@@ -242,7 +245,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "원양어업론",
       "code": "ONS8027",
       "credits": 3
@@ -266,7 +269,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해양생산시스템제어론및실습",
       "code": "ONS9021",
       "credits": 3
@@ -274,7 +277,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "어업정보학",
       "code": "ONS8009",
       "credits": 3
@@ -282,7 +285,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기상학실습",
       "code": "ONS9002",
       "credits": 2
@@ -322,7 +325,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수산학총론",
       "code": "ONS9027",
       "credits": 3

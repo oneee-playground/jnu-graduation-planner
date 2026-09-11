@@ -14,6 +14,9 @@
     "secondMajor": 39,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://politics.jnu.ac.kr/politics/14170/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
@@ -178,7 +181,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "여성과정치",
       "code": "POS4003",
       "credits": 3

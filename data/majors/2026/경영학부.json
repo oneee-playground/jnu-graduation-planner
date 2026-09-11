@@ -1,19 +1,6 @@
 {
   "id": "경영학부",
   "displayName": "경영학부",
-  "defaultThresholds": {
-    "genReq": 8,
-    "genElec": 24,
-    "majorReq": 18,
-    "majorElec": 27,
-    "majorAdv": 21,
-    "genSelect": 32,
-    "total": 130,
-    "minGpa": 1.75,
-    "genMax": 45,
-    "secondMajor": 45,
-    "minorCredits": 21
-  },
   "tracks": [
     {
       "name": "경영학",
@@ -29,10 +16,556 @@
         "genMax": 45,
         "secondMajor": 45,
         "minorCredits": 21
-      }
-    },
-    {
-      "name": "무역학 (데이터 없음)"
+      },
+      "curriculumUrls": [
+        "https://biz.jnu.ac.kr/biz/16366/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "진로설계와자기이해",
+          "code": "CLT0771",
+          "credits": 2
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "성찰과소통을위한글쓰기",
+          "code": "CLT0888",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "전선",
+          "title": "상업정보교육론",
+          "code": "EDU0181",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "전선",
+          "title": "상업정보교재연구및지도법",
+          "code": "EDU0182",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "전선",
+          "title": "상업정보논리및논술교육",
+          "code": "EDU0234",
+          "credits": 2
+        },
+        {
+          "year": 1,
+          "term": 0,
+          "reqCategory": "전선",
+          "title": "무역학개론",
+          "code": "BUS1003",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경영수학",
+          "code": "BUS2013",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "경영정보시스템",
+          "code": "BUS2020",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "경영정보와빅데이터",
+          "code": "BUS2032",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "중급회계2",
+          "code": "BUS2023",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "의사결정론",
+          "code": "BUS2030",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "관리회계1",
+          "code": "BUS2033",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 0,
+          "reqCategory": "전선",
+          "title": "회계데이터애널리틱스",
+          "code": "BUS9116",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "관리회계2",
+          "code": "BUS2034",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "소비자행동",
+          "code": "BUS3001",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "투자론",
+          "code": "BUS3002",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "회계감사",
+          "code": "BUS3003",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "다국적기업론",
+          "code": "BUS3005",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "고급회계",
+          "code": "BUS3006",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "세무회계1",
+          "code": "BUS3008",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "노사관계론",
+          "code": "BUS4003",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "오퍼레이션스경영",
+          "code": "BUS9079",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "ESG디지털경영전략",
+          "code": "BUS9085",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "전산회계실습",
+          "code": "BUS9086",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경영조직론",
+          "code": "BUS2014",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "세무회계2",
+          "code": "BUS3015",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "정부회계",
+          "code": "BUS3033",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "재무회계연습",
+          "code": "BUS3036",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "관리회계연습",
+          "code": "BUS3037",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "마케팅조사론",
+          "code": "BUS9031",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해외투자론",
+          "code": "BUS9065",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "보험과위험관리",
+          "code": "BUS9080",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "인공지능비즈니스개론",
+          "code": "BUS9089",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "인공지능콘텐츠이해와활용",
+          "code": "BUS9090",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "창업중소기업금융의이해",
+          "code": "BUS9109",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "정책공공금융이론과실무",
+          "code": "BUS9110",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기업가정신과창업경영",
+          "code": "BUS9113",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "무역실무",
+          "code": "BUS3024",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "글로벌마케팅",
+          "code": "BUS3031",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "금융기관경영론",
+          "code": "BUS4005",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "경영혁신",
+          "code": "BUS4025",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "서비스마케팅",
+          "code": "BUS4026",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "기업윤리",
+          "code": "BUS4028",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "빅데이터기반마케팅",
+          "code": "BUS9111",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "기업재무",
+          "code": "BUS9112",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "조직개발론",
+          "code": "BUS3022",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "광고론",
+          "code": "BUS4023",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "파생상품론",
+          "code": "BUS4031",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "지식경영과지식재산권관리",
+          "code": "BUS4033",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기술경영혁신론",
+          "code": "BUS4035",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "글로벌가치사슬경영",
+          "code": "BUS9081",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기업전략적품질경영",
+          "code": "BUS9084",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기업및벤처경영사례연구",
+          "code": "BUS9114",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "데이터기반비즈니스컴퓨팅",
+          "code": "CLT0983",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "빅데이터활용비즈니스의사결정",
+          "code": "CLT0984",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 0,
+          "reqCategory": "전선",
+          "title": "경영학원론",
+          "code": "BUS1001",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 0,
+          "reqCategory": "전선",
+          "title": "회계원리",
+          "code": "BUS1002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "경영통계",
+          "code": "BUS2001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "중급회계1",
+          "code": "BUS2004",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "조직행동론",
+          "code": "BUS2012",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "민법입문",
+          "code": "BUS2027",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지속가능기업가치와ESG프로젝트",
+          "code": "BUS9115",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "재무관리",
+          "code": "BUS2017",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "마케팅관리론",
+          "code": "BUS2018",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기업법",
+          "code": "BUS2021",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "글로벌경영론",
+          "code": "BUS2035",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "인적자원관리",
+          "code": "BUS3011",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "사회적기업가정신실습",
+          "code": "BUS9072",
+          "credits": 3
+        }
+      ]
     },
     {
       "name": "회계학",
@@ -48,624 +581,415 @@
         "genMax": 45,
         "secondMajor": 45,
         "minorCredits": 21
-      }
-    },
-    {
-      "name": "AI비즈니스 (데이터 없음)"
+      },
+      "curriculumUrls": [
+        "https://biz.jnu.ac.kr/biz/16367/subview.do"
+      ],
+      "curriculum": [
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "진로설계와자기이해",
+          "code": "CLT0771",
+          "credits": 2
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "성찰과소통을위한글쓰기",
+          "code": "CLT0888",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "경영정보와빅데이터",
+          "code": "BUS2032",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "중급회계2",
+          "code": "BUS2023",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "관리회계1",
+          "code": "BUS2033",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 0,
+          "reqCategory": "전필",
+          "title": "회계데이터애널리틱스",
+          "code": "BUS9116",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "관리회계2",
+          "code": "BUS2034",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "소비자행동",
+          "code": "BUS3001",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "투자론",
+          "code": "BUS3002",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "회계감사",
+          "code": "BUS3003",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "다국적기업론",
+          "code": "BUS3005",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "고급회계",
+          "code": "BUS3006",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "세무회계1",
+          "code": "BUS3008",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "오퍼레이션스경영",
+          "code": "BUS9079",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "ESG디지털경영전략",
+          "code": "BUS9085",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "전산회계실습",
+          "code": "BUS9086",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경영조직론",
+          "code": "BUS2014",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "세무회계2",
+          "code": "BUS3015",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "조직개발론",
+          "code": "BUS3022",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "정부회계",
+          "code": "BUS3033",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "재무회계연습",
+          "code": "BUS3036",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "관리회계연습",
+          "code": "BUS3037",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "마케팅조사론",
+          "code": "BUS9031",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "해외투자론",
+          "code": "BUS9065",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "인공지능비즈니스개론",
+          "code": "BUS9089",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기업가정신과창업경영",
+          "code": "BUS9113",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "글로벌마케팅",
+          "code": "BUS3031",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "노사관계론",
+          "code": "BUS4003",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "금융기관경영론",
+          "code": "BUS4005",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "경영혁신",
+          "code": "BUS4025",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "서비스마케팅",
+          "code": "BUS4026",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "기업재무",
+          "code": "BUS9112",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "광고론",
+          "code": "BUS4023",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기업윤리",
+          "code": "BUS4028",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "파생상품론",
+          "code": "BUS4031",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "데이터기반비즈니스컴퓨팅",
+          "code": "CLT0983",
+          "credits": 3
+        },
+        {
+          "year": 0,
+          "term": 0,
+          "reqCategory": "교필",
+          "title": "빅데이터활용비즈니스의사결정",
+          "code": "CLT0984",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 0,
+          "reqCategory": "전선",
+          "title": "경영학원론",
+          "code": "BUS1001",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 0,
+          "reqCategory": "전선",
+          "title": "회계원리",
+          "code": "BUS1002",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "경영통계",
+          "code": "BUS2001",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "중급회계1",
+          "code": "BUS2004",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "조직행동론",
+          "code": "BUS2012",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "민법입문",
+          "code": "BUS2027",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "지속가능기업가치와ESG프로젝트",
+          "code": "BUS9115",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "재무관리",
+          "code": "BUS2017",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "마케팅관리론",
+          "code": "BUS2018",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기업법",
+          "code": "BUS2021",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "글로벌경영론",
+          "code": "BUS2035",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "인적자원관리",
+          "code": "BUS3011",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "사회적기업가정신실습",
+          "code": "BUS9072",
+          "credits": 3
+        }
+      ]
     }
   ],
-  "courses": [
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교선",
-      "title": "진로설계와자기이해",
-      "code": "CLT0771",
-      "credits": 2,
-      "note": "공통"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교선",
-      "title": "성찰과소통을위한글쓰기",
-      "code": "CLT0888",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교선",
-      "title": "데이터기반비즈니스컴퓨팅",
-      "code": "CLT0983",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교선",
-      "title": "빅데이터활용비즈니스의사결정",
-      "code": "CLT0984",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 0,
-      "reqCategory": "전선",
-      "title": "경영학원론",
-      "code": "BUS1001",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 1,
-      "term": 0,
-      "reqCategory": "전선",
-      "title": "회계원리",
-      "code": "BUS1002",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "경영통계",
-      "code": "BUS2001",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "중급회계1",
-      "code": "BUS2004",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "조직행동론",
-      "code": "BUS2012",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "민법입문",
-      "code": "BUS2027",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "지속가능기업가치와ESG프로젝트",
-      "code": "BUS9115",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "재무관리",
-      "code": "BUS2017",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "마케팅관리론",
-      "code": "BUS2018",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "기업법",
-      "code": "BUS2021",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "글로벌경영론",
-      "code": "BUS2035",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "인적자원관리",
-      "code": "BUS3011",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "사회적기업가정신실습",
-      "code": "BUS9072",
-      "credits": 3,
-      "note": "공통"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "전선",
-      "title": "상업정보교육론",
-      "code": "EDU0181",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "전선",
-      "title": "상업정보교재연구및지도법",
-      "code": "EDU0182",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "전선",
-      "title": "상업정보논리및논술교육",
-      "code": "EDU0234",
-      "credits": 2,
-      "note": "경영학"
-    },
-    {
-      "year": 1,
-      "term": 0,
-      "reqCategory": "전선",
-      "title": "무역학개론",
-      "code": "BUS1003",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "경영수학",
-      "code": "BUS2013",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "경영정보시스템",
-      "code": "BUS2020",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "경영정보와빅데이터",
-      "code": "BUS2032",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "중급회계2",
-      "code": "BUS2023",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "의사결정론",
-      "code": "BUS2030",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "관리회계1",
-      "code": "BUS2033",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "회계데이터애널리틱스",
-      "code": "BUS9116",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "관리회계2",
-      "code": "BUS2034",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "소비자행동",
-      "code": "BUS3001",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "투자론",
-      "code": "BUS3002",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "회계감사",
-      "code": "BUS3003",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "다국적기업론",
-      "code": "BUS3005",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "고급회계",
-      "code": "BUS3006",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "세무회계1",
-      "code": "BUS3008",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "노사관계론",
-      "code": "BUS4003",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "오퍼레이션스경영",
-      "code": "BUS9079",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "ESG디지털경영전략",
-      "code": "BUS9085",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "전산회계실습",
-      "code": "BUS9086",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "경영조직론",
-      "code": "BUS2014",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "세무회계2",
-      "code": "BUS3015",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "정부회계",
-      "code": "BUS3033",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "재무회계연습",
-      "code": "BUS3036",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "관리회계연습",
-      "code": "BUS3037",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "마케팅조사론",
-      "code": "BUS9031",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "해외투자론",
-      "code": "BUS9065",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "보험과위험관리",
-      "code": "BUS9080",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "인공지능비즈니스개론",
-      "code": "BUS9089",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "인공지능콘텐츠이해와활용",
-      "code": "BUS9090",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "창업중소기업금융의이해",
-      "code": "BUS9109",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "정책공공금융이론과실무",
-      "code": "BUS9110",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "기업가정신과창업경영",
-      "code": "BUS9113",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "무역실무",
-      "code": "BUS3024",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "글로벌마케팅",
-      "code": "BUS3031",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "금융기관경영론",
-      "code": "BUS4005",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "경영혁신",
-      "code": "BUS4025",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "서비스마케팅",
-      "code": "BUS4026",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "기업윤리",
-      "code": "BUS4028",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "빅데이터기반마케팅",
-      "code": "BUS9111",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "기업재무",
-      "code": "BUS9112",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "조직개발론",
-      "code": "BUS3022",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "광고론",
-      "code": "BUS4023",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "파생상품론",
-      "code": "BUS4031",
-      "credits": 3,
-      "note": "경영학, 회계학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "지식경영과지식재산권관리",
-      "code": "BUS4033",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "기술경영혁신론",
-      "code": "BUS4035",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "글로벌가치사슬경영",
-      "code": "BUS9081",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "기업전략적품질경영",
-      "code": "BUS9084",
-      "credits": 3,
-      "note": "경영학"
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "기업및벤처경영사례연구",
-      "code": "BUS9114",
-      "credits": 3,
-      "note": "경영학"
-    }
+  "curriculumUrls": [
+    "https://biz.jnu.ac.kr/biz/16365/subview.do"
   ]
 }

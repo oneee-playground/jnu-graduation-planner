@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://bigdata.jnu.ac.kr/bigdata/467/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "생활영어2",
       "code": "CLT0667",
       "credits": 3
@@ -26,7 +29,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "빅데이터의과학적탐구",
       "code": "CLT0824",
       "credits": 3
@@ -34,7 +37,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "빅데이터시대의금융투자",
       "code": "CLT0936",
       "credits": 3
@@ -42,7 +45,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -50,7 +53,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "기초통계학",
       "code": "CLT0933",
       "credits": 3
@@ -218,7 +221,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생존분석",
       "code": "BDT0027",
       "credits": 3
@@ -274,7 +277,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "데이터마이닝및실습",
       "code": "STT4006",
       "credits": 3
@@ -314,7 +317,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "시계열분석및실습",
       "code": "STT3007",
       "credits": 3
@@ -322,7 +325,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "확률과정론",
       "code": "STT3029",
       "credits": 3
@@ -331,7 +334,7 @@
       "year": 4,
       "term": 1,
       "reqCategory": "전선",
-      "title": "빅데이터캡스톤디자인",
+      "title": "빅데이터 캡스톤 디자인",
       "code": "STT9006",
       "credits": 3
     },
@@ -346,7 +349,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "빅데이터처리및실습",
       "code": "STT9013",
       "credits": 3

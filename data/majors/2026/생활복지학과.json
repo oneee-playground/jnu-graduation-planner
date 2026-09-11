@@ -14,11 +14,14 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
+  "curriculumUrls": [
+    "https://welfare.jnu.ac.kr/welfare/11237/subview.do"
+  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "인문사회글쓰기",
       "code": "CLT0893",
       "credits": 3
@@ -50,7 +53,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "주거학",
       "code": "HMM4052",
       "credits": 3
@@ -82,7 +85,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "주거복지개론",
       "code": "HMM2051",
       "credits": 3
@@ -106,7 +109,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "가정교육론",
       "code": "EHM3012",
       "credits": 3
@@ -114,7 +117,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "가족자원의사결정론",
       "code": "HMM2029",
       "credits": 3
@@ -178,7 +181,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "인간과복지",
       "code": "PSY4029",
       "credits": 3
@@ -274,7 +277,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공공가정관리",
       "code": "HMM3034",
       "credits": 2
@@ -306,7 +309,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "가정교재연구및지도법",
       "code": "EHM3013",
       "credits": 3
@@ -394,7 +397,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "가정논리및논술교육",
       "code": "EHM4010",
       "credits": 2
@@ -458,7 +461,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "가족자원관리실습(캡스톤디자인)",
       "code": "HMM4037",
       "credits": 3

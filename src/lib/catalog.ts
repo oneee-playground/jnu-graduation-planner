@@ -34,6 +34,13 @@ export interface MajorTrack {
    * 로 대체된다. (근거: [별표 1] 학부(과)별 졸업소요학점 구성표.)
    */
   thresholds?: MajorThresholds;
+  /**
+   * 이 트랙의 교육과정 course list. 학부(track) 카탈로그는 트랙마다 독립된 교육과정을
+   * 담으며, 선택된 트랙의 {@link MajorTrack.curriculum}이 곧 해당 전공의 과목 목록이 된다.
+   */
+  curriculum?: CatalogCourse[];
+  /** 이 트랙 교육과정의 출처 URL(들). Display/추적용. */
+  curriculumUrls?: string[];
 }
 
 /** One selectable major catalog (JSON file under website/data/majors/). */
@@ -43,17 +50,18 @@ export interface MajorCatalog {
   /** Human display name, e.g. "전자컴퓨터공학부". */
   displayName: string;
   /**
-   * Default graduation thresholds (form-overridable). For a 학부 whose tracks
-   * carry their own {@link MajorTrack.thresholds}, this is the fallback used
-   * when the selected track has none (typically the first data-bearing track).
+   * Default graduation thresholds (form-overridable). 단일 학과(비트랙) 카탈로그의
+   * 졸업요건이다. 학부(track) 카탈로그는 트랙마다 {@link MajorTrack.thresholds}를
+   * 직접 담으므로 이 필드가 없어도 된다.
    */
-  defaultThresholds: MajorThresholds;
+  defaultThresholds?: MajorThresholds;
+  /** 교육과정 출처 URL(들). Display/추적용. */
+  curriculumUrls?: string[];
   /**
    * 세부전공 목록. Present only for a 학부 (division with self-selected tracks,
-   * 전공자율선택제); omit or empty for a single 학과. When present, a course's
-   * {@link CatalogCourse.note} names the owning track(s) (or "공통"), and the
-   * user picks one track whose 전필 (plus 공통) become the required courses.
-   * 각 트랙은 자신의 졸업요건({@link MajorTrack.thresholds})을 함께 담는다.
+   * 전공자율선택제); omit or empty for a single 학과. 각 트랙은 자신의 교육과정
+   * ({@link MajorTrack.curriculum})과 졸업요건({@link MajorTrack.thresholds})을
+   * 함께 담는다. 사용자가 트랙을 고르면 그 트랙의 curriculum이 곧 필수/과목 목록이 된다.
    */
   tracks?: MajorTrack[];
   /**
@@ -62,8 +70,11 @@ export interface MajorCatalog {
    * 선택할 수 있고, 부/복수/연계 행의 드롭다운에는 나타나지 않는다.
    */
   noSecondMajor?: boolean;
-  /** 교육과정 course list. */
-  courses: CatalogCourse[];
+  /**
+   * 교육과정 course list. 단일 학과(비트랙) 카탈로그에서만 사용한다. 학부(track)
+   * 카탈로그는 과목을 트랙별 {@link MajorTrack.curriculum}에 담으므로 생략된다.
+   */
+  courses?: CatalogCourse[];
 }
 
 /** Entry in the catalog index (website/data/majors/index.json). */
@@ -86,13 +97,10 @@ export function assertCatalog(value: unknown, source: string): MajorCatalog {
   if (typeof c.id !== 'string' || typeof c.displayName !== 'string') {
     throw new Error(`Malformed catalog (${source}): missing id/displayName`);
   }
-  if (!c.defaultThresholds || typeof c.defaultThresholds !== 'object') {
-    throw new Error(`Malformed catalog (${source}): missing defaultThresholds`);
-  }
-  if (!Array.isArray(c.courses)) {
-    throw new Error(`Malformed catalog (${source}): courses is not an array`);
-  }
-  if (c.tracks !== undefined) {
+  const hasTracks = c.tracks !== undefined;
+  if (hasTracks) {
+    // 학부(track) 카탈로그: 과목·졸업요건을 트랙별로 담는다. 최상위
+    // defaultThresholds/courses는 선택 사항.
     if (!Array.isArray(c.tracks)) {
       throw new Error(`Malformed catalog (${source}): tracks must be an array`);
     }
@@ -107,6 +115,21 @@ export function assertCatalog(value: unknown, source: string): MajorCatalog {
           `Malformed catalog (${source}): track "${t.name}" thresholds must be an object`,
         );
       }
+      if (t.curriculum !== undefined && !Array.isArray(t.curriculum)) {
+        throw new Error(
+          `Malformed catalog (${source}): track "${t.name}" curriculum must be an array`,
+        );
+      }
+    }
+  } else {
+    // 단일 학과(비트랙) 카탈로그: defaultThresholds + courses 필수.
+    if (!c.defaultThresholds || typeof c.defaultThresholds !== 'object') {
+      throw new Error(
+        `Malformed catalog (${source}): missing defaultThresholds`,
+      );
+    }
+    if (!Array.isArray(c.courses)) {
+      throw new Error(`Malformed catalog (${source}): courses is not an array`);
     }
   }
   if (c.noSecondMajor !== undefined && typeof c.noSecondMajor !== 'boolean') {
@@ -149,6 +172,70 @@ export function majorSheetName(
 }
 
 /**
+ * 학부(track) 카탈로그의 전 트랙 curriculum을 하나의 교육과정으로 병합한다.
+ *
+ * 트랙마다 curriculum이 분리 저장돼 있을 수 있으므로(예: 전자컴퓨터공학부 전자공학
+ * 48 / 컴퓨터정보통신 54 / 시스템반도체 53), 같은 교과목코드는 한 번만 남기고(첫
+ * 등장 순서 유지) 해당 과목이 어느 세부전공(트랙)에 속하는지를 note(비고)에 기록한다.
+ *
+ * 세부전공(note) 규칙:
+ *  - 원본 course에 이미 note가 있으면(예: 생명과학기술학부의 "공통"/트랙명) 그 값을 존중한다.
+ *  - 그 외에는 이 코드를 담은 트랙 이름들을 모아 채운다. 모든 트랙이 담고 있으면 "공통",
+ *    일부만 담으면 그 트랙명들을 ", "로 이어 붙인다.
+ *
+ * 병합 결과의 note는 dashboard의 courseInTrack / requiredMajorCodes 와
+ * majorSheet의 trackCellValue 가 선택 세부전공을 판정·강조하는 근거가 된다.
+ */
+function mergeTrackCurricula(tracks: MajorTrack[]): MajorCourse[] {
+  const trackCount = tracks.length;
+  const order: string[] = []; // 첫 등장 순서 유지용 코드 목록
+  const byCode = new Map<
+    string,
+    { course: CatalogCourse; trackNames: Set<string>; explicitNote?: string }
+  >();
+  for (const t of tracks) {
+    for (const c of t.curriculum ?? []) {
+      const existing = byCode.get(c.code);
+      const rawNote = (c.note ?? '').trim();
+      if (existing) {
+        existing.trackNames.add(t.name);
+        if (rawNote !== '' && existing.explicitNote === undefined) {
+          existing.explicitNote = rawNote;
+        }
+      } else {
+        order.push(c.code);
+        byCode.set(c.code, {
+          course: c,
+          trackNames: new Set([t.name]),
+          explicitNote: rawNote === '' ? undefined : rawNote,
+        });
+      }
+    }
+  }
+  return order.map((code) => {
+    const { course: c, trackNames, explicitNote } = byCode.get(code)!;
+    // 세부전공(note): 데이터가 명시한 값 우선, 없으면 소속 트랙에서 유도한다.
+    const note =
+      explicitNote ??
+      (trackNames.size >= trackCount && trackCount > 1
+        ? '공통'
+        : tracks
+            .map((t) => t.name)
+            .filter((name) => trackNames.has(name))
+            .join(', '));
+    return {
+      year: c.year,
+      term: c.term,
+      reqCategory: c.reqCategory,
+      title: c.title,
+      code: c.code,
+      credits: c.credits,
+      note,
+    };
+  });
+}
+
+/**
  * Turns a catalog + chosen role (+ optional threshold overrides + index-derived
  * key) into a {@link MajorInput} ready for the workbook builder.
  */
@@ -159,15 +246,6 @@ export function toMajorInput(
   overrides?: Partial<MajorThresholds>,
   selectedTrack?: string,
 ): MajorInput {
-  const courses: MajorCourse[] = catalog.courses.map((c) => ({
-    year: c.year,
-    term: c.term,
-    reqCategory: c.reqCategory,
-    title: c.title,
-    code: c.code,
-    credits: c.credits,
-    note: c.note ?? '',
-  }));
   const catalogTracks = catalog.tracks ?? [];
   const trackNames = catalogTracks.map((t) => t.name);
   const selected =
@@ -181,9 +259,36 @@ export function toMajorInput(
   }
   // A track only applies to a 학부 (tracks present); otherwise it's ignored.
   const track = catalogTracks.length > 0 ? selected : undefined;
+  // 졸업요건 fallback 트랙: 선두에 "(데이터 없음)" placeholder(thresholds 없음)가 올 수
+  // 있으므로, thresholds를 실제로 담은 첫 트랙을 우선 쓰고 없으면 첫 트랙으로 떨어진다.
+  const thresholdTrack =
+    catalogTracks.find((t) => t.thresholds) ?? catalogTracks[0];
+  // 과목 소스: 학부(track) 카탈로그는 전 트랙 curriculum을 코드 기준 병합(중복 제거)해
+  // 카탈로그에 모두 표시하고, 세부전공(note)에 소속 트랙명을 채운다. 단일 학과는
+  // catalog.courses 를 그대로 쓴다.
+  const courses: MajorCourse[] =
+    catalogTracks.length > 0
+      ? mergeTrackCurricula(catalogTracks)
+      : (catalog.courses ?? []).map((c) => ({
+          year: c.year,
+          term: c.term,
+          reqCategory: c.reqCategory,
+          title: c.title,
+          code: c.code,
+          credits: c.credits,
+          note: c.note ?? '',
+        }));
   const displayName = majorDisplayName(catalog.displayName, track?.name);
-  // 트랙별 졸업요건이 있으면 선택 트랙 값을 우선 적용하고, 없으면 defaultThresholds.
-  const base: MajorThresholds = track?.thresholds ?? catalog.defaultThresholds;
+  // 졸업요건: 선택 트랙 → threshold 보유 트랙 → 카탈로그 defaultThresholds → (없으면 오류).
+  const base: MajorThresholds | undefined =
+    track?.thresholds ??
+    thresholdTrack?.thresholds ??
+    catalog.defaultThresholds;
+  if (!base) {
+    throw new Error(
+      `Catalog ${catalog.id} has no thresholds (no track thresholds nor defaultThresholds)`,
+    );
+  }
   return {
     key: index === 0 ? 'major0' : `major${index}`,
     role,

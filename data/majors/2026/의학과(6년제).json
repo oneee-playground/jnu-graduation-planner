@@ -15,11 +15,46 @@
     "minorCredits": 0
   },
   "noSecondMajor": true,
+  "curriculumUrls": [
+    "http://medicine.jnu.ac.kr/sub/page.php?page_code=college_01_01_03"
+  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
+      "title": "대학과사회봉사1",
+      "code": "CLT0812",
+      "credits": 1
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교필",
+      "title": "진로설계와자기이해",
+      "code": "CLT0771",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교필",
+      "title": "성찰과소통을위한글쓰기",
+      "code": "CLT0888",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교필",
+      "title": "의생명과학을위한컴퓨터과학적사고",
+      "code": "CLT0949",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교필",
       "title": "심리학개론",
       "code": "CLT0046",
       "credits": 3
@@ -27,7 +62,215 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교필",
+      "title": "삶을바꾸는고전읽기",
+      "code": "CLT0945",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교필",
+      "title": "자기계발을위한코칭리더십",
+      "code": "CLT0761",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교필",
+      "title": "영어읽기와토론",
+      "code": "CLT0847",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교필",
+      "title": "인공지능기초",
+      "code": "CLT0961",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교필",
+      "title": "일반생물2",
+      "code": "CLT0098",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교필",
+      "title": "일반화학1",
+      "code": "CLT0084",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "연구기본과정",
+      "code": "MED4103",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "세포분자생물학",
+      "code": "MED4104",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "인체의발생과형태",
+      "code": "MED4105",
+      "credits": 4
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "인체의육안구조",
+      "code": "MED4078",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "미생물학",
+      "code": "MED4106",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "비교해부학",
+      "code": "MED4107",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "의학어원론",
+      "code": "MED4108",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "유기화학1",
+      "code": "MED4109",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "의학물리",
+      "code": "MED4110",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "의학생화학",
+      "code": "MED4111",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "의학면역학",
+      "code": "MED4112",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "신경해부학",
+      "code": "MED4113",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "생리학",
+      "code": "MED1002",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "인체해부실습",
+      "code": "MED1028",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "기생충학",
+      "code": "MED1017",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "유전학",
+      "code": "MED4123",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "의학통계학",
+      "code": "MED4114",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "의학인문학의이해",
+      "code": "MED4089",
+      "credits": 2
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "경제학개론",
+      "code": "CLT0763",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "현대과학론",
+      "code": "CLT0746",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
       "title": "수학1",
       "code": "CLT0082",
       "credits": 3
@@ -35,15 +278,15 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
-      "title": "환경과학",
-      "code": "CLT0086",
+      "reqCategory": "교선",
+      "title": "일반생물1",
+      "code": "CLT0097",
       "credits": 3
     },
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "일반물리1",
       "code": "CLT0095",
       "credits": 3
@@ -51,9 +294,9 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
-      "title": "일반생물1",
-      "code": "CLT0097",
+      "reqCategory": "교선",
+      "title": "논리학",
+      "code": "CLT0591",
       "credits": 3
     },
     {
@@ -67,105 +310,9 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
-      "title": "논리학",
-      "code": "CLT0591",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "",
-      "title": "현대사회의이해",
-      "code": "CLT0594",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "",
-      "title": "현대과학론",
-      "code": "CLT0746",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "",
-      "title": "과학사의이해",
-      "code": "CLT0747",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "",
-      "title": "경제학개론",
-      "code": "CLT0763",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 1,
       "reqCategory": "교선",
-      "title": "진로설계와자기이해",
-      "code": "CLT0771",
-      "credits": 2
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "대학과사회봉사1",
-      "code": "CLT0812",
-      "credits": 1
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "",
-      "title": "36.5도의물리학",
-      "code": "CLT0820",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "",
-      "title": "한국인의삶과문학",
-      "code": "CLT0829",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "",
-      "title": "분쟁의세계지리",
-      "code": "CLT0833",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "",
-      "title": "결혼과가족의이해",
-      "code": "CLT0841",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "성찰과소통을위한글쓰기",
-      "code": "CLT0888",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 1,
-      "reqCategory": "교선",
-      "title": "토론과민주지성",
-      "code": "CLT0889",
+      "title": "지능정보기술과미래사회",
+      "code": "CLT0960",
       "credits": 3
     },
     {
@@ -180,6 +327,46 @@
       "year": 1,
       "term": 1,
       "reqCategory": "교선",
+      "title": "토론과민주지성",
+      "code": "CLT0889",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "과학사의이해",
+      "code": "CLT0747",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "환경과학",
+      "code": "CLT0086",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "36.5도의물리학",
+      "code": "CLT0820",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
+      "title": "한국인의삶과문학",
+      "code": "CLT0829",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 1,
+      "reqCategory": "교선",
       "title": "사랑과폭력의인문학",
       "code": "CLT0902",
       "credits": 3
@@ -187,7 +374,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "디지털시대로컬문화큐레이팅",
       "code": "CLT0925",
       "credits": 3
@@ -196,30 +383,30 @@
       "year": 1,
       "term": 1,
       "reqCategory": "교선",
-      "title": "삶을바꾸는고전읽기",
-      "code": "CLT0945",
+      "title": "현대사회의이해",
+      "code": "CLT0594",
       "credits": 3
     },
     {
       "year": 1,
       "term": 1,
       "reqCategory": "교선",
-      "title": "의생명과학을위한컴퓨터과학적사고",
-      "code": "CLT0949",
+      "title": "분쟁의세계지리",
+      "code": "CLT0833",
       "credits": 3
     },
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
-      "title": "지능정보기술과미래사회",
-      "code": "CLT0960",
+      "reqCategory": "교선",
+      "title": "결혼과가족의이해",
+      "code": "CLT0841",
       "credits": 3
     },
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "음악의이해",
       "code": "CLT0020",
       "credits": 3
@@ -227,7 +414,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "미술의이해",
       "code": "CLT0021",
       "credits": 3
@@ -235,103 +422,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
-      "title": "인간과가치",
-      "code": "CLT0031",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "한국사",
-      "code": "CLT0032",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "역사의이해",
-      "code": "CLT0039",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "철학과삶",
-      "code": "CLT0041",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "현대한국정치의이해",
-      "code": "CLT0057",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "수학2",
-      "code": "CLT0083",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
       "reqCategory": "교선",
-      "title": "일반화학1",
-      "code": "CLT0084",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "일반물리2",
-      "code": "CLT0096",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "일반생물2",
-      "code": "CLT0098",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "식품과영양",
-      "code": "CLT0110",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "현대인권과법",
-      "code": "CLT0609",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "생활법률",
-      "code": "CLT0611",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
       "title": "건축의이해",
       "code": "CLT0698",
       "credits": 3
@@ -340,14 +431,86 @@
       "year": 1,
       "term": 2,
       "reqCategory": "교선",
-      "title": "자기계발을위한코칭리더십",
-      "code": "CLT0761",
+      "title": "역사의이해",
+      "code": "CLT0039",
       "credits": 3
     },
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교선",
+      "title": "생활법률",
+      "code": "CLT0611",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "현대인권과법",
+      "code": "CLT0609",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "현대한국정치의이해",
+      "code": "CLT0057",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "고전과우리문화",
+      "code": "CLT0850",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "인간과가치",
+      "code": "CLT0031",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "식품과영양",
+      "code": "CLT0110",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "말하기의전략",
+      "code": "CLT0887",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "수학2",
+      "code": "CLT0083",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "일반물리2",
+      "code": "CLT0096",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
       "title": "빅데이터의과학적탐구",
       "code": "CLT0824",
       "credits": 3
@@ -355,7 +518,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "삶속의생명과학",
       "code": "CLT0825",
       "credits": 3
@@ -371,762 +534,26 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교선",
+      "title": "철학과삶",
+      "code": "CLT0041",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
+      "title": "한국사",
+      "code": "CLT0032",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "reqCategory": "교선",
       "title": "민주주의와공동체",
       "code": "CLT0840",
       "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "영어읽기와토론",
-      "code": "CLT0847",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "고전과우리문화",
-      "code": "CLT0850",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "",
-      "title": "말하기의전략",
-      "code": "CLT0887",
-      "credits": 3
-    },
-    {
-      "year": 1,
-      "term": 2,
-      "reqCategory": "교선",
-      "title": "인공지능기초",
-      "code": "CLT0961",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "생리학",
-      "code": "MED1002",
-      "credits": 2
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "기생충학",
-      "code": "MED1017",
-      "credits": 1
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "인체해부실습",
-      "code": "MED1028",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "인체의육안구조",
-      "code": "MED4078",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "의학인문학의이해",
-      "code": "MED4089",
-      "credits": 2
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "연구기본과정",
-      "code": "MED4103",
-      "credits": 2
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "세포분자생물학",
-      "code": "MED4104",
-      "credits": 2
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "인체의발생과형태",
-      "code": "MED4105",
-      "credits": 4
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "미생물학",
-      "code": "MED4106",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "비교해부학",
-      "code": "MED4107",
-      "credits": 2
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "의학어원론",
-      "code": "MED4108",
-      "credits": 2
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "유기화학1",
-      "code": "MED4109",
-      "credits": 2
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "의학물리",
-      "code": "MED4110",
-      "credits": 2
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "의학생화학",
-      "code": "MED4111",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "의학면역학",
-      "code": "MED4112",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "신경해부학",
-      "code": "MED4113",
-      "credits": 2
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "의학통계학",
-      "code": "MED4114",
-      "credits": 2
-    },
-    {
-      "year": 2,
-      "term": 0,
-      "reqCategory": "",
-      "title": "유전학",
-      "code": "MED4123",
-      "credits": 2
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "환자-의사-사회1",
-      "code": "MED1013",
-      "credits": 2
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "문제중심학습1",
-      "code": "MED1015",
-      "credits": 1
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "조직병리실습",
-      "code": "MED1030",
-      "credits": 2
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "임상의학입문2",
-      "code": "MED1042",
-      "credits": 2
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "기초의학실습",
-      "code": "MED1048",
-      "credits": 2
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "순환기학",
-      "code": "MED1052",
-      "credits": 4
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "임상의학입문1",
-      "code": "MED1053",
-      "credits": 2
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "호흡기학",
-      "code": "MED1063",
-      "credits": 4
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "질병예방및건강증진",
-      "code": "MED1066",
-      "credits": 4
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "약리학",
-      "code": "MED3005",
-      "credits": 5
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "내분비와생식",
-      "code": "MED4115",
-      "credits": 1
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "소화와조절",
-      "code": "MED4116",
-      "credits": 1
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "병리학",
-      "code": "MED4117",
-      "credits": 5
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "체액의순환과조절",
-      "code": "MED4118",
-      "credits": 2
-    },
-    {
-      "year": 3,
-      "term": 0,
-      "reqCategory": "",
-      "title": "호흡과혈액",
-      "code": "MED4119",
-      "credits": 1
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "피부및감각기학",
-      "code": "MED1039",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "감염학",
-      "code": "MED1046",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "근골격계학",
-      "code": "MED1047",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "내분비대사학",
-      "code": "MED1049",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "생식의학",
-      "code": "MED1050",
-      "credits": 4
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "소화기학",
-      "code": "MED1051",
-      "credits": 5
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "혈액종양학",
-      "code": "MED1054",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "신장및요로계학",
-      "code": "MED1056",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "신경과학",
-      "code": "MED1057",
-      "credits": 4
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "환자-의사-사회2",
-      "code": "MED2009",
-      "credits": 1
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "알레르기및임상면역학",
-      "code": "MED2010",
-      "credits": 2
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "문제중심학습2",
-      "code": "MED2012",
-      "credits": 1
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "개체발달",
-      "code": "MED4011",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "응급의학",
-      "code": "MED4016",
-      "credits": 1
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "정신건강의학",
-      "code": "MED4099",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 0,
-      "reqCategory": "",
-      "title": "마취통증의학",
-      "code": "MED4120",
-      "credits": 1
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "감염내과학실습",
-      "code": "MED1019",
-      "credits": 1
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "류마티스내과학실습",
-      "code": "MED1021",
-      "credits": 1
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "소화기내과학실습",
-      "code": "MED1024",
-      "credits": 2
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "순환기내과학실습",
-      "code": "MED1025",
-      "credits": 2
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "알레르기내과학실습",
-      "code": "MED1027",
-      "credits": 1
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "호흡기내과학실습",
-      "code": "MED1036",
-      "credits": 2
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "신장내과학실습",
-      "code": "MED1038",
-      "credits": 1
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "임상추론1",
-      "code": "MED1043",
-      "credits": 2
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "내분비대사내과학실습",
-      "code": "MED1045",
-      "credits": 1
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "신경과학실습",
-      "code": "MED1058",
-      "credits": 2
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "혈액종양내과학실습",
-      "code": "MED1064",
-      "credits": 1
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "비뇨의학실습",
-      "code": "MED1065",
-      "credits": 1
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "환자-의사-사회3",
-      "code": "MED3015",
-      "credits": 2
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "임상실습전준비교육",
-      "code": "MED3017",
-      "credits": 1
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "응급의학실습",
-      "code": "MED4025",
-      "credits": 2
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "신경외과학실습",
-      "code": "MED4052",
-      "credits": 1
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "흉부외과학실습",
-      "code": "MED4053",
-      "credits": 1
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "외과학실습",
-      "code": "MED4065",
-      "credits": 5
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "산부인과학실습",
-      "code": "MED4067",
-      "credits": 4
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "임상추론2",
-      "code": "MED4082",
-      "credits": 2
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "소아청소년과학실습",
-      "code": "MED4091",
-      "credits": 4
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "정신건강의학실습",
-      "code": "MED4100",
-      "credits": 4
-    },
-    {
-      "year": 5,
-      "term": 0,
-      "reqCategory": "",
-      "title": "종합평가1",
-      "code": "MED4121",
-      "credits": 3
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "가정의학실습",
-      "code": "MED1018",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "직업환경의학실습",
-      "code": "MED1033",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "특성화자율실습",
-      "code": "MED1034",
-      "credits": 2
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "임상추론3",
-      "code": "MED1044",
-      "credits": 2
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "지역사회의학실습",
-      "code": "MED4029",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "피부과학실습",
-      "code": "MED4049",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "재활의학실습",
-      "code": "MED4050",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "정형외과학실습",
-      "code": "MED4051",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "성형외과학실습",
-      "code": "MED4054",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "안과학실습",
-      "code": "MED4055",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "이비인후과학실습",
-      "code": "MED4056",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "영상의학실습",
-      "code": "MED4069",
-      "credits": 2
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "진단검사의학실습",
-      "code": "MED4070",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "핵의학실습",
-      "code": "MED4072",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "방사선종양학실습",
-      "code": "MED4073",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "법의학실습",
-      "code": "MED4074",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "마취통증의학실습",
-      "code": "MED4096",
-      "credits": 1
-    },
-    {
-      "year": 6,
-      "term": 0,
-      "reqCategory": "",
-      "title": "종합평가2",
-      "code": "MED4122",
-      "credits": 2
     }
   ]
 }

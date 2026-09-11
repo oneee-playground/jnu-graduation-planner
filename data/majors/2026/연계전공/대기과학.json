@@ -14,6 +14,9 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
+  "curriculumUrls": [
+    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
+  ],
   "courses": [
     {
       "year": 1,
@@ -170,7 +173,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기후역학및기후변화모델링",
       "code": "OCN3044",
       "credits": 3

@@ -15,6 +15,9 @@
     "minorCredits": 0
   },
   "noSecondMajor": true,
+  "curriculumUrls": [
+    "https://nursing.jnu.ac.kr/nursing/20154/subview.do"
+  ],
   "courses": [
     {
       "year": 1,
