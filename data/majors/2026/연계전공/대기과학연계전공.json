@@ -1,6 +1,6 @@
 {
-  "id": "대기과학",
-  "displayName": "대기과학",
+  "id": "대기과학연계전공",
+  "displayName": "대기과학연계전공",
   "defaultThresholds": {
     "genReq": 0,
     "genElec": 0,
@@ -14,14 +14,11 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "환경지질학및실험",
       "code": "GLG3005",
       "credits": 3
@@ -37,7 +34,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "광물학및실험",
       "code": "GLG2005",
       "credits": 3
@@ -45,7 +42,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지질자료해석및실습",
       "code": "GLG2012",
       "credits": 3
@@ -77,7 +74,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전필",
+      "reqCategory": "전선",
       "title": "물리해양학및실험1",
       "code": "OCN2020",
       "credits": 3
@@ -85,7 +82,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수리통계학1",
       "code": "STT3001",
       "credits": 3
@@ -101,7 +98,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "대기해양역학및실험",
       "code": "OCN3042",
       "credits": 3
@@ -109,7 +106,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "회귀분석및실습",
       "code": "STT3017",
       "credits": 3
@@ -117,7 +114,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지진학및실습",
       "code": "GLG3049",
       "credits": 3
@@ -125,7 +122,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "암석지구화학및실험",
       "code": "GLG3050",
       "credits": 3
@@ -133,7 +130,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "대기해양수치해석및실습",
       "code": "OCN3043",
       "credits": 3
@@ -149,7 +146,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "다변량통계분석및실습",
       "code": "STT3010",
       "credits": 3
@@ -157,7 +154,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기후환경학및실습",
       "code": "GLG4027",
       "credits": 3
@@ -165,7 +162,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "제4기의고기후·고해양및실험",
       "code": "GLG4039",
       "credits": 3
@@ -189,7 +186,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "대기물리학및실험",
       "code": "OCN4062",
       "credits": 3
@@ -197,7 +194,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "시계열분석및실습",
       "code": "STT3007",
       "credits": 3

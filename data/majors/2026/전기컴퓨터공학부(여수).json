@@ -17,9 +17,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://eec.jnu.ac.kr/eec/1651/subview.do"
-      ],
       "curriculum": [
         {
           "year": 1,
@@ -438,9 +435,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://eec.jnu.ac.kr/eec/1652/subview.do"
-      ],
       "curriculum": [
         {
           "year": 1,
@@ -764,8 +758,5 @@
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://eec.jnu.ac.kr/eec/1649/subview.do"
   ]
 }

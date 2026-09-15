@@ -17,9 +17,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://eceng.jnu.ac.kr/eceng/20047/subview.do"
-      ],
       "curriculum": [
         {
           "year": 1,
@@ -422,9 +419,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://eceng.jnu.ac.kr/eceng/20048/subview.do"
-      ],
       "curriculum": [
         {
           "year": 1,
@@ -875,9 +869,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://eceng.jnu.ac.kr/eceng/20049/subview.do"
-      ],
       "curriculum": [
         {
           "year": 1,
@@ -1305,8 +1296,5 @@
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://eceng.jnu.ac.kr/eceng/20046/subview.do"
   ]
 }

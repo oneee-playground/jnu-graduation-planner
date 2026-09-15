@@ -14,9 +14,6 @@
     "secondMajor": 51,
     "minorCredits": 21
   },
-  "curriculumUrls": [
-    "https://bse.jnu.ac.kr/bse/16836/subview.do"
-  ],
   "courses": [
     {
       "year": 1,
@@ -182,7 +179,7 @@
       "year": 2,
       "term": 1,
       "reqCategory": "전선",
-      "title": "기계제도및2D CAD",
+      "title": "기계제도및2DCAD",
       "code": "BSE9005",
       "credits": 3
     },

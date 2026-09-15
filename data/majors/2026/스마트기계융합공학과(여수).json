@@ -14,14 +14,11 @@
     "secondMajor": 75,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://smartplant.jnu.ac.kr/smartplant/3268/subview.do"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국사",
       "code": "CLT0032",
       "credits": 3
@@ -29,7 +26,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국경제의이해",
       "code": "CLT0054",
       "credits": 3
@@ -37,7 +34,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국어와문화1(생활과문화)",
       "code": "CLT0707",
       "credits": 3
@@ -45,7 +42,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국사회의이해",
       "code": "CLT0733",
       "credits": 3
@@ -53,7 +50,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국어초급1",
       "code": "CLTK001",
       "credits": 3
@@ -61,7 +58,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국어초급2",
       "code": "CLTK002",
       "credits": 3
@@ -69,7 +66,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국어초급3",
       "code": "CLTK003",
       "credits": 3
@@ -77,7 +74,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국어초급4",
       "code": "CLTK004",
       "credits": 3
@@ -85,7 +82,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국어중급1",
       "code": "CLTK005",
       "credits": 3
@@ -93,7 +90,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국어중급2",
       "code": "CLTK006",
       "credits": 3
@@ -101,7 +98,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국어중급3",
       "code": "CLTK007",
       "credits": 3
@@ -109,7 +106,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "한국어중급4",
       "code": "CLTK008",
       "credits": 3
@@ -117,7 +114,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "직무이해와경력개발2",
       "code": "SCP3015",
       "credits": 3
@@ -125,7 +122,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "직무이해와경력개발1",
       "code": "SCP3017",
       "credits": 3
@@ -133,7 +130,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기초공학수학",
       "code": "SEF0002",
       "credits": 3
@@ -157,7 +154,7 @@
     {
       "year": 2,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "기초영어",
       "code": "CLT0592",
       "credits": 3
@@ -165,7 +162,7 @@
     {
       "year": 2,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "AutoCAD",
       "code": "SEF0001",
       "credits": 3
@@ -173,7 +170,7 @@
     {
       "year": 2,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "정역학",
       "code": "SEF0003",
       "credits": 3
@@ -181,7 +178,7 @@
     {
       "year": 2,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산업안전",
       "code": "SEF0005",
       "credits": 3
@@ -189,7 +186,7 @@
     {
       "year": 2,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "ICT기초실습",
       "code": "SEF0006",
       "credits": 3
@@ -197,7 +194,7 @@
     {
       "year": 2,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "센서공학기초",
       "code": "SEF0009",
       "credits": 3
@@ -205,7 +202,7 @@
     {
       "year": 2,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "CAD3D",
       "code": "SEF0010",
       "credits": 3
@@ -213,7 +210,7 @@
     {
       "year": 2,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "머신러닝기초",
       "code": "SEF0011",
       "credits": 3
@@ -221,7 +218,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "정역학",
       "code": "SAD0001",
       "credits": 3
@@ -229,7 +226,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "R&D프로젝트수행기초",
       "code": "SAD0027",
       "credits": 3
@@ -245,7 +242,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "ICT공학개론",
       "code": "SIT0001",
       "credits": 3
@@ -253,7 +250,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스마트전기전자공학개론",
       "code": "SPC6004",
       "credits": 3
@@ -261,7 +258,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "2DCAD",
       "code": "SAD0004",
       "credits": 3
@@ -285,7 +282,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "도면이해및실무",
       "code": "SAD0010",
       "credits": 3
@@ -293,7 +290,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "센서기초공학",
       "code": "SAD0036",
       "credits": 3
@@ -309,7 +306,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "컴퓨터고급활용",
       "code": "SEF0030",
       "credits": 3
@@ -317,7 +314,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기초무선통신",
       "code": "SIT0007",
       "credits": 3
@@ -325,7 +322,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "마이크로프로세서응용",
       "code": "SIT0008",
       "credits": 3
@@ -333,7 +330,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "도면이해및실무",
       "code": "SEF0013",
       "credits": 3
@@ -341,7 +338,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스마트CAD1",
       "code": "SEF0014",
       "credits": 3
@@ -349,7 +346,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스마트시스템설계1",
       "code": "SEF0015",
       "credits": 3
@@ -357,7 +354,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현장실습1",
       "code": "SEF0017",
       "credits": 3
@@ -365,7 +362,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현장실습2",
       "code": "SEF0018",
       "credits": 3
@@ -373,7 +370,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스마트CAD2",
       "code": "SEF0020",
       "credits": 3
@@ -381,7 +378,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프로그래밍",
       "code": "SEF0021",
       "credits": 3
@@ -389,7 +386,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스마트시스템설계2",
       "code": "SEF0022",
       "credits": 3
@@ -397,7 +394,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "P&ID실무",
       "code": "SEF0023",
       "credits": 3
@@ -405,7 +402,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "시스템진동",
       "code": "SEF0024",
       "credits": 3
@@ -413,7 +410,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "C프로그래밍",
       "code": "SAD0003",
       "credits": 3
@@ -421,7 +418,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "유체역학",
       "code": "SAD0014",
       "credits": 3
@@ -429,7 +426,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "회로이론",
       "code": "SEC1038",
       "credits": 3
@@ -437,7 +434,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기실무기초",
       "code": "SEC1044",
       "credits": 3
@@ -445,7 +442,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "3DCAD1",
       "code": "SEF0031",
       "credits": 3
@@ -453,7 +450,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스마트팩토리개론",
       "code": "SIT0002",
       "credits": 3
@@ -461,7 +458,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "전필",
+      "reqCategory": "전선",
       "title": "기구학",
       "code": "SAD0009",
       "credits": 3
@@ -469,7 +466,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "CAM",
       "code": "SAD0012",
       "credits": 3
@@ -477,7 +474,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "동역학",
       "code": "SAD0013",
       "credits": 3
@@ -485,7 +482,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "플랜트계측공학",
       "code": "SAD0015",
       "credits": 3
@@ -493,7 +490,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "플랜트요소설계",
       "code": "SAD0016",
       "credits": 3
@@ -501,7 +498,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기계재료",
       "code": "SAD0019",
       "credits": 3
@@ -509,7 +506,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기자기학",
       "code": "SEC2001",
       "credits": 3
@@ -517,7 +514,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기기기",
       "code": "SEC2009",
       "credits": 3
@@ -525,7 +522,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "3DCAD2",
       "code": "SEF0032",
       "credits": 3
@@ -533,7 +530,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "어드밴처디자인1",
       "code": "SIT0005",
       "credits": 3
@@ -541,7 +538,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "파이썬프로그래밍",
       "code": "SIT0006",
       "credits": 3
@@ -549,7 +546,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "어드벤처디자인2",
       "code": "SIT0012",
       "credits": 3
@@ -557,7 +554,7 @@
     {
       "year": 4,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "취업영어",
       "code": "CLT0727",
       "credits": 3
@@ -565,7 +562,7 @@
     {
       "year": 4,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현장실습3",
       "code": "SEF0019",
       "credits": 3
@@ -573,7 +570,7 @@
     {
       "year": 4,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "CAM",
       "code": "SEF0025",
       "credits": 3
@@ -581,7 +578,7 @@
     {
       "year": 4,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기실무응용",
       "code": "SEF0026",
       "credits": 3
@@ -589,7 +586,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "자동제어",
       "code": "SAD0021",
       "credits": 3
@@ -597,7 +594,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "플랜트용접공학",
       "code": "SAD0022",
       "credits": 3
@@ -605,7 +602,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "유한요소해석",
       "code": "SAD0017",
       "credits": 3
@@ -613,7 +610,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "캡스톤디자인",
       "code": "SAD0026",
       "credits": 3
@@ -621,7 +618,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "로봇공학",
       "code": "SEC1037",
       "credits": 3
@@ -629,7 +626,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기전자회로실습",
       "code": "SIT0004",
       "credits": 3

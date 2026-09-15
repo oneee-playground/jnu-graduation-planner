@@ -14,9 +14,6 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
-  "curriculumUrls": [
-    "https://mechse.jnu.ac.kr/mechse/17815/subview.do"
-  ],
   "courses": [
     {
       "year": 1,
@@ -262,7 +259,7 @@
       "year": 3,
       "term": 2,
       "reqCategory": "전선",
-      "title": "CAD 3D",
+      "title": "CAD3D",
       "code": "MSE8057",
       "credits": 3
     },

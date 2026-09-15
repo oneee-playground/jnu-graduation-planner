@@ -1,6 +1,6 @@
 {
-  "id": "금융통계",
-  "displayName": "금융통계",
+  "id": "국제통상연계전공",
+  "displayName": "국제통상연계전공",
   "defaultThresholds": {
     "genReq": 0,
     "genElec": 0,
@@ -14,14 +14,11 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "경영학원론",
       "code": "BUS1001",
       "credits": 3
@@ -29,15 +26,31 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "회계원리",
       "code": "BUS1002",
       "credits": 3
     },
     {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "무역학개론",
+      "code": "BUS1003",
+      "credits": 3
+    },
+    {
       "year": 2,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
+      "title": "미시경제이론",
+      "code": "ECN1003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "전선",
       "title": "거시경제이론",
       "code": "ECN2001",
       "credits": 3
@@ -45,31 +58,15 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
-      "title": "경영통계",
-      "code": "BUS2001",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "경제통계",
-      "code": "ECN1001",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "수리통계학1",
-      "code": "STT3001",
+      "reqCategory": "전선",
+      "title": "국제관계론",
+      "code": "POS3006",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전필",
+      "reqCategory": "전선",
       "title": "재무관리",
       "code": "BUS2017",
       "credits": 3
@@ -78,22 +75,22 @@
       "year": 2,
       "term": 2,
       "reqCategory": "전선",
-      "title": "실험계획법",
-      "code": "STT2003",
+      "title": "글로벌경영론",
+      "code": "BUS2035",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전필",
-      "title": "수리통계학2",
-      "code": "STT3005",
+      "reqCategory": "전선",
+      "title": "국제기구및NGO",
+      "code": "POS2016",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "투자론",
       "code": "BUS3002",
       "credits": 3
@@ -101,73 +98,65 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
-      "title": "금융경제학",
-      "code": "ECN3013",
+      "reqCategory": "전선",
+      "title": "국제무역론",
+      "code": "BUS3007",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "회귀분석및실습",
-      "code": "STT3017",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "화폐금융론",
-      "code": "ECN2008",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "다변량통계분석및실습",
-      "code": "STT3010",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "",
-      "title": "데이터마이닝및실습",
-      "code": "STT4006",
+      "title": "전산회계실습",
+      "code": "BUS9086",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
       "reqCategory": "전선",
-      "title": "범주형자료분석",
-      "code": "STT9004",
+      "title": "국제통상론",
+      "code": "BUS3019",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
-      "title": "금융통계및실습",
-      "code": "STT9027",
+      "reqCategory": "전선",
+      "title": "국제금융론",
+      "code": "BUS4002",
       "credits": 3
     },
     {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "기업재무",
-      "code": "BUS9112",
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "해외투자론",
+      "code": "BUS9065",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "국제정치경제학",
+      "code": "ECN4006",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "외교정책론",
+      "code": "POS4004",
       "credits": 3
     },
     {
       "year": 4,
       "term": 1,
       "reqCategory": "전선",
-      "title": "시계열분석및실습",
-      "code": "STT3007",
+      "title": "무역실무",
+      "code": "BUS3024",
       "credits": 3
     }
   ]

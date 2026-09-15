@@ -14,9 +14,6 @@
     "secondMajor": 51,
     "minorCredits": 21
   },
-  "curriculumUrls": [
-    "https://hort.jnu.ac.kr/hort/4784/subview.do"
-  ],
   "courses": [
     {
       "year": 0,
@@ -62,7 +59,7 @@
       "year": 0,
       "term": 0,
       "reqCategory": "전선",
-      "title": "원예생명공학현장실습 2",
+      "title": "원예생명공학현장실습2",
       "code": "HRT4027",
       "credits": 5
     },
@@ -70,7 +67,7 @@
       "year": 0,
       "term": 0,
       "reqCategory": "전선",
-      "title": "원예생명공학현장실습 1",
+      "title": "원예생명공학현장실습1",
       "code": "HRT4037",
       "credits": 5
     },
@@ -78,7 +75,7 @@
       "year": 0,
       "term": 0,
       "reqCategory": "전선",
-      "title": "원예생명공학현장실습 3",
+      "title": "원예생명공학현장실습3",
       "code": "HRT4071",
       "credits": 2
     },

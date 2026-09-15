@@ -17,7 +17,6 @@
         "secondMajor": 39,
         "minorCredits": 21
       },
-      "curriculumUrls": [],
       "curriculum": [
         {
           "year": 2,
@@ -316,70 +315,29 @@
         "secondMajor": 39,
         "minorCredits": 21
       },
-      "curriculumUrls": [],
       "curriculum": [
         {
           "year": 2,
           "term": 1,
           "reqCategory": "전선",
-          "title": "국제경영",
-          "code": "BUS7002",
+          "title": "회계원리",
+          "code": "BUS1002",
           "credits": 3
         },
         {
           "year": 2,
           "term": 1,
           "reqCategory": "전선",
-          "title": "비지니스커뮤니케이션",
-          "code": "BUS7009",
+          "title": "경영통계",
+          "code": "BUS2001",
           "credits": 3
         },
         {
           "year": 2,
           "term": 1,
           "reqCategory": "전선",
-          "title": "유통과무역창업",
-          "code": "BUS7013",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "회계학원론",
-          "code": "BUS9049",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "글로벌금융시장론",
-          "code": "BUS9106",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "기후변동과통상정책",
-          "code": "BUS9108",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "미시경제학",
-          "code": "ECN7002",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "무역영어",
-          "code": "BUS2002",
+          "title": "글로벌비즈니스한국어",
+          "code": "MGB0031",
           "credits": 3
         },
         {
@@ -393,105 +351,89 @@
         {
           "year": 2,
           "term": 2,
-          "reqCategory": "전필",
-          "title": "국제통상학",
-          "code": "BUS9053",
+          "reqCategory": "전선",
+          "title": "비즈니스무역영어",
+          "code": "MGB0007",
           "credits": 3
         },
         {
           "year": 2,
           "term": 2,
           "reqCategory": "전선",
-          "title": "화폐금융",
-          "code": "BUS9066",
+          "title": "현대경영이론",
+          "code": "MGB0008",
           "credits": 3
         },
         {
           "year": 2,
           "term": 2,
           "reqCategory": "전선",
-          "title": "AI비즈니스데이터분석",
-          "code": "BUS9102",
+          "title": "대중문화론",
+          "code": "MGB0009",
           "credits": 3
         },
         {
           "year": 2,
           "term": 2,
           "reqCategory": "전선",
-          "title": "거시경제학",
-          "code": "ECN7001",
+          "title": "경영무역한국어",
+          "code": "MGB0032",
           "credits": 3
         },
         {
           "year": 3,
           "term": 1,
           "reqCategory": "전선",
-          "title": "무역실무",
-          "code": "BUS3024",
+          "title": "글로벌사회와한국",
+          "code": "MGB0003",
           "credits": 3
         },
         {
           "year": 3,
           "term": 1,
           "reqCategory": "전선",
-          "title": "국제협상과비즈니스계약",
-          "code": "BUS9029",
+          "title": "일본의정치경제",
+          "code": "MGB0010",
           "credits": 3
         },
         {
           "year": 3,
           "term": 1,
           "reqCategory": "전선",
-          "title": "국제마케팅전략",
-          "code": "BUS9052",
+          "title": "국제재무론",
+          "code": "MGB0011",
           "credits": 3
         },
         {
           "year": 3,
           "term": 1,
           "reqCategory": "전선",
-          "title": "행동재무학",
-          "code": "BUS9105",
+          "title": "국제경영전략과조직",
+          "code": "MGB0013",
           "credits": 3
         },
         {
           "year": 3,
           "term": 1,
           "reqCategory": "전선",
-          "title": "글로벌기업환경과전략",
-          "code": "BUS9107",
+          "title": "기술경영전략",
+          "code": "MGB0014",
           "credits": 3
         },
         {
           "year": 3,
           "term": 1,
-          "reqCategory": "전필",
-          "title": "국제경제학",
-          "code": "ECN8001",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
           "reqCategory": "전선",
-          "title": "전자상거래론",
-          "code": "BUS8015",
+          "title": "세계화론",
+          "code": "MGB0018",
           "credits": 3
         },
         {
           "year": 3,
-          "term": 2,
+          "term": 1,
           "reqCategory": "전선",
-          "title": "국제물류와전시컨벤션",
-          "code": "BUS8029",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "국제경영전략",
-          "code": "BUS9006",
+          "title": "경영한국어-발표와토론1",
+          "code": "MGB0029",
           "credits": 3
         },
         {
@@ -506,102 +448,131 @@
           "year": 3,
           "term": 2,
           "reqCategory": "전선",
-          "title": "동아시아기업과경영",
-          "code": "BUS9070",
+          "title": "한국학세미나",
+          "code": "MGB0004",
           "credits": 3
         },
         {
           "year": 3,
           "term": 2,
           "reqCategory": "전선",
-          "title": "디지털금융생태계",
-          "code": "BUS9100",
+          "title": "국제정치경제학",
+          "code": "MGB0015",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "국제개발경제론",
+          "code": "MGB0016",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "전략경영학",
+          "code": "MGB0017",
           "credits": 3
         },
         {
           "year": 4,
           "term": 1,
           "reqCategory": "전선",
-          "title": "아시아문화와비즈니스",
-          "code": "BUS9030",
+          "title": "조사방법론",
+          "code": "MGB0005",
           "credits": 3
         },
         {
           "year": 4,
           "term": 1,
           "reqCategory": "전선",
-          "title": "기술경영전략",
-          "code": "BUS9037",
+          "title": "공공외교론",
+          "code": "MGB0020",
           "credits": 3
         },
         {
           "year": 4,
           "term": 1,
           "reqCategory": "전선",
-          "title": "디지털수출마케팅",
-          "code": "BUS9094",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "디지털무역결제",
-          "code": "BUS9095",
+          "title": "아시아경제론",
+          "code": "MGB0021",
           "credits": 3
         },
         {
           "year": 4,
           "term": 1,
           "reqCategory": "전선",
-          "title": "정보경제학",
-          "code": "BUS9104",
+          "title": "글로벌경영전략",
+          "code": "MGB0022",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "글로벌마케팅",
+          "code": "MGB0023",
           "credits": 3
         },
         {
           "year": 4,
           "term": 2,
           "reqCategory": "전선",
-          "title": "국제매너와해외지역연구",
-          "code": "BUS9033",
+          "title": "글로벌비즈니스세미나",
+          "code": "MGB0006",
           "credits": 3
         },
         {
           "year": 4,
           "term": 2,
           "reqCategory": "전선",
-          "title": "CEO와함께하는무역학세미나(캡스톤디자인)",
-          "code": "BUS9047",
+          "title": "다국적기업분석론",
+          "code": "MGB0019",
           "credits": 3
         },
         {
           "year": 4,
           "term": 2,
           "reqCategory": "전선",
-          "title": "금융공학의이해",
-          "code": "BUS9074",
+          "title": "글로벌경영조직",
+          "code": "MGB0024",
           "credits": 3
         },
         {
           "year": 4,
           "term": 2,
           "reqCategory": "전선",
-          "title": "AI무역시뮬레이션",
-          "code": "BUS9096",
+          "title": "글로벌광고와브랜드전략",
+          "code": "MGB0026",
           "credits": 3
         },
         {
           "year": 4,
           "term": 2,
           "reqCategory": "전선",
-          "title": "디지털비즈니스창업",
-          "code": "BUS9103",
+          "title": "혁신경영론",
+          "code": "MGB0027",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "아시아시장연구(캡스톤디자인)",
+          "code": "MGB0028",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "경영한국어-발표와토론2",
+          "code": "MGB0030",
           "credits": 3
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://trade.jnu.ac.kr/trade/2526/subview.do"
   ]
 }

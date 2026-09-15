@@ -1,6 +1,6 @@
 {
-  "id": "인문기반융합",
-  "displayName": "인문기반융합",
+  "id": "인문기반융합연계전공",
+  "displayName": "인문기반융합연계전공",
   "defaultThresholds": {
     "genReq": 0,
     "genElec": 0,
@@ -14,14 +14,11 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디자인원리와권리",
       "code": "CDS0083",
       "credits": 3
@@ -29,7 +26,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "감성과상상력",
       "code": "COH0001",
       "credits": 3
@@ -37,7 +34,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "콘텐츠기획및개발",
       "code": "COH0006",
       "credits": 3
@@ -45,7 +42,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "서양신화와문화",
       "code": "ELL9026",
       "credits": 3
@@ -53,7 +50,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "문화유산의이해",
       "code": "HIS1001",
       "credits": 3
@@ -61,7 +58,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "민속학과문화융복합",
       "code": "KLL4051",
       "credits": 3
@@ -69,7 +66,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "C프로그래밍기초및실습",
       "code": "CIS1010",
       "credits": 3
@@ -77,7 +74,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "중국의예술과문화",
       "code": "CLL3039",
       "credits": 3
@@ -93,7 +90,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "문화기술과콘텐츠산업",
       "code": "COH0010",
       "credits": 3
@@ -101,7 +98,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "JAVA프로그래밍및실습",
       "code": "STT3019",
       "credits": 3
@@ -109,7 +106,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "사진디자인1",
       "code": "VCD9025",
       "credits": 3
@@ -117,7 +114,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "마케팅커뮤니케이션디자인1",
       "code": "CDS0046",
       "credits": 3
@@ -125,7 +122,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "일러스트레이션",
       "code": "CDS0085",
       "credits": 3
@@ -133,7 +130,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디지털아트그래픽2",
       "code": "CDS0087",
       "credits": 3
@@ -141,7 +138,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디자인AI솔루션",
       "code": "CDS0090",
       "credits": 3
@@ -149,7 +146,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "컴퓨터구조",
       "code": "CIS2004",
       "credits": 3
@@ -157,7 +154,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "자료구조",
       "code": "CIS3001",
       "credits": 3
@@ -173,7 +170,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "일본영상문화",
       "code": "JLL2016",
       "credits": 3
@@ -181,7 +178,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "서비스디자인",
       "code": "CDS0063",
       "credits": 3
@@ -189,7 +186,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "웹어플리케이션디자인(캡스톤디자인)",
       "code": "CDS0073",
       "credits": 3
@@ -197,7 +194,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "운영체제",
       "code": "CIS2001",
       "credits": 3
@@ -205,7 +202,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "데이타베이스시스템",
       "code": "CIS3009",
       "credits": 3
@@ -213,7 +210,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "소프트웨어공학론",
       "code": "CIS3030",
       "credits": 3
@@ -229,7 +226,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "독일어문화권의이해",
       "code": "GLL4009",
       "credits": 3
@@ -237,7 +234,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "가상콘텐츠디자인",
       "code": "CDS0035",
       "credits": 3
@@ -245,7 +242,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "알고리즘",
       "code": "CIS3016",
       "credits": 3
@@ -261,7 +258,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "인문융복합프로젝트",
       "code": "COH0011",
       "credits": 3
@@ -269,7 +266,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "컴퓨터네트워크",
       "code": "ECE3026",
       "credits": 3
@@ -277,7 +274,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "웹프로그래밍및실습",
       "code": "STT3015",
       "credits": 3
@@ -285,7 +282,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "역사와문화콘텐츠",
       "code": "COH0004",
       "credits": 3
@@ -293,7 +290,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "영상콘텐츠창작과분석",
       "code": "COH0005",
       "credits": 3
@@ -301,7 +298,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "빅데이터와프랑스문화",
       "code": "FLL4063",
       "credits": 3
@@ -309,7 +306,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프랑스융복합문학과스토리텔링",
       "code": "FLL4062",
       "credits": 3
@@ -317,7 +314,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "사회철학",
       "code": "PHL4001",
       "credits": 3

@@ -14,14 +14,11 @@
     "secondMajor": 90,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://smartplant.jnu.ac.kr/smartplant/3280/subview.do"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기전자회로실습",
       "code": "SIT0004",
       "credits": 3
@@ -29,7 +26,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "어드밴처디자인1",
       "code": "SIT0005",
       "credits": 3
@@ -37,7 +34,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전자CAD실습",
       "code": "SIT0011",
       "credits": 3
@@ -45,7 +42,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "어드벤처디자인2",
       "code": "SIT0012",
       "credits": 3
@@ -181,7 +178,7 @@
     {
       "year": 2,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "취업영어",
       "code": "CLT0727",
       "credits": 3
@@ -189,7 +186,7 @@
     {
       "year": 2,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "플랜트설계공학",
       "code": "SEC2005",
       "credits": 3
@@ -261,7 +258,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "사물인공지능",
       "code": "SIT0022",
       "credits": 3
@@ -269,7 +266,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생산시스템구축실무",
       "code": "SIT0026",
       "credits": 3
@@ -277,7 +274,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "R&D프로젝트수행3",
       "code": "SAD0030",
       "credits": 3
@@ -285,7 +282,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스마트센서네트워크1",
       "code": "SIT0019",
       "credits": 3
@@ -293,7 +290,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "데이터통신",
       "code": "SIT0020",
       "credits": 3
@@ -301,7 +298,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "딥러닝",
       "code": "SIT0021",
       "credits": 3
@@ -309,7 +306,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산업체직무훈련2",
       "code": "MIC3017",
       "credits": 3
@@ -317,7 +314,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "메카트로닉스기초",
       "code": "SCP2011",
       "credits": 3
@@ -325,7 +322,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공장에너지관리",
       "code": "SIT0023",
       "credits": 3
@@ -333,7 +330,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "스마트센서네트워크2",
       "code": "SIT0025",
       "credits": 3

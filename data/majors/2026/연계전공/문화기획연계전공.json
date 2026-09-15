@@ -1,6 +1,6 @@
 {
-  "id": "문화기획",
-  "displayName": "문화기획",
+  "id": "문화기획연계전공",
+  "displayName": "문화기획연계전공",
   "defaultThresholds": {
     "genReq": 0,
     "genElec": 0,
@@ -14,14 +14,11 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "영미문화",
       "code": "ELL1025",
       "credits": 3
@@ -29,7 +26,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "독일어권문화",
       "code": "GLL1004",
       "credits": 3
@@ -37,7 +34,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "문화유산의이해",
       "code": "HIS1001",
       "credits": 3
@@ -45,7 +42,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "일본대중문화",
       "code": "JLL1005",
       "credits": 3
@@ -53,7 +50,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "대중매체와중국문화",
       "code": "CLL2007",
       "credits": 3
@@ -61,7 +58,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "중국의예술과문화",
       "code": "CLL3039",
       "credits": 3
@@ -69,7 +66,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현대영어권문화",
       "code": "ELL9025",
       "credits": 3
@@ -77,7 +74,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "유럽문화의이해",
       "code": "GLL2040",
       "credits": 3
@@ -85,7 +82,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "일본생활문화",
       "code": "JLL2012",
       "credits": 3
@@ -93,7 +90,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현대사회와비판이론",
       "code": "PHL2010",
       "credits": 3
@@ -101,7 +98,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프랑스어권의이해",
       "code": "FLL4072",
       "credits": 3
@@ -109,7 +106,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "일본역사문화",
       "code": "JLL2015",
       "credits": 3
@@ -117,7 +114,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "일본영상문화",
       "code": "JLL2016",
       "credits": 3
@@ -125,7 +122,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "서양문명:포스트모더니즘-현대",
       "code": "PHL4029",
       "credits": 3
@@ -133,7 +130,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "문학창작과창의적글쓰기",
       "code": "KLL4057",
       "credits": 3
@@ -141,7 +138,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "현대영상문학론",
       "code": "KLL4063",
       "credits": 3
@@ -149,7 +146,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "중국문학과영화",
       "code": "CLL3040",
       "credits": 3
@@ -157,7 +154,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프랑스어권아프리카의사회",
       "code": "FLL4065",
       "credits": 3
@@ -165,7 +162,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "서양생활문화사",
       "code": "HIS4013",
       "credits": 3
@@ -173,7 +170,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "로컬문학과고전문학",
       "code": "KLL4035",
       "credits": 3
@@ -181,7 +178,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한중문화비교",
       "code": "CLL4007",
       "credits": 3
@@ -189,7 +186,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "영문학과영화예술",
       "code": "ELL9054",
       "credits": 3
@@ -197,7 +194,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프랑스대중문화",
       "code": "FLL4030",
       "credits": 3
@@ -205,7 +202,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프랑스어권유럽·북미의사회",
       "code": "FLL4068",
       "credits": 3
@@ -213,7 +210,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국문화예술사",
       "code": "HIS4018",
       "credits": 3
@@ -221,7 +218,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "사회철학",
       "code": "PHL4001",
       "credits": 3

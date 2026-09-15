@@ -17,9 +17,6 @@
         "secondMajor": 39,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://eco.jnu.ac.kr/eco/16372/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -428,8 +425,5 @@
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://eco.jnu.ac.kr/eco/16372/subview.do"
   ]
 }

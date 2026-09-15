@@ -14,10 +14,15 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://cvg.jnu.ac.kr/cvg/3640/subview.do"
-  ],
   "courses": [
+    {
+      "year": 0,
+      "term": 0,
+      "reqCategory": "교필",
+      "title": "일반화학1",
+      "code": "CLT0084",
+      "credits": 3
+    },
     {
       "year": 0,
       "term": 0,
@@ -38,272 +43,320 @@
       "year": 0,
       "term": 0,
       "reqCategory": "교필",
-      "title": "기초통계학",
-      "code": "CLT0933",
+      "title": "과학사의이해",
+      "code": "CLT0747",
       "credits": 3
     },
     {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교필",
-      "title": "인공지능기초",
-      "code": "CLT0961",
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "에너지과학과기술",
+      "code": "ACH2011",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
       "reqCategory": "전필",
-      "title": "응용해석학",
-      "code": "AGE2001",
+      "title": "공정계산1",
+      "code": "CHE1001",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
       "reqCategory": "전선",
-      "title": "논리회로",
-      "code": "ECE2010",
+      "title": "MATLAB프로그래밍",
+      "code": "CHE2030",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "물리화학1",
+      "code": "CHM2001",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
       "reqCategory": "전선",
-      "title": "공학수학1",
-      "code": "ENG1003",
+      "title": "C프로그래밍및실습",
+      "code": "CIS9017",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
       "reqCategory": "전선",
-      "title": "기구학",
-      "code": "MAE2007",
+      "title": "재료과학",
+      "code": "ENG1004",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "차세대전기시스템공학이론1",
+      "code": "FEC0008",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
       "reqCategory": "전선",
-      "title": "전기및전자공학개론",
-      "code": "MAE3019",
+      "title": "유기화학1",
+      "code": "FST2010",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
       "reqCategory": "전선",
-      "title": "기계제도",
-      "code": "MAE9019",
+      "title": "신재생에너지",
+      "code": "MAE4074",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "결정구조와결함",
+      "code": "MSE2024",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "IT융합공학개론",
+      "code": "ACH2012",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "공정계산2",
+      "code": "CHE1002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "물리화학2",
+      "code": "CHM2002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "환경반응공학및설계",
+      "code": "ENV2017",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전필",
-      "title": "C프로그래밍기초및실습",
-      "code": "CIS1010",
+      "title": "차세대전기시스템공학이론2",
+      "code": "FEC0007",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전선",
-      "title": "공학수학2",
-      "code": "ENG2004",
+      "title": "에너지와지식재산",
+      "code": "FEC0009",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전선",
-      "title": "객체지향프로그래밍",
-      "code": "IDE2001",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "동역학",
-      "code": "MAE2012",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "메카트로닉스",
-      "code": "MAE9029",
+      "title": "유기화학2",
+      "code": "FST2011",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "바이오시스템모델링및실습",
-      "code": "BSE0007",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "컴퓨터그래픽스",
-      "code": "CIS3020",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "계측공학",
-      "code": "ENG3001",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "지식공학",
-      "code": "IDE3026",
+      "title": "전기화학",
+      "code": "CHE3015",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전필",
-      "title": "로봇공학",
-      "code": "MAE4019",
+      "title": "스마트전력계통공학1",
+      "code": "EEE3027",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "시스템공학및신호처리",
-      "code": "MAE9018",
+      "title": "대기오염및기후변화대응공학",
+      "code": "ENV3027",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "머신러닝",
-      "code": "ROB0001",
+      "title": "연소장치설계",
+      "code": "ENV4020",
       "credits": 3
     },
     {
       "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "바이오시스템로봇공학및실습",
-      "code": "BSE0006",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "제어공학",
-      "code": "ECE3036",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "휴먼인터페이스공학",
-      "code": "IDE4030",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "지능형자동차",
-      "code": "MAE3036",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "로봇공학실습1",
-      "code": "ROB0002",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "바이오시스템계측공학",
-      "code": "AGE4082",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "진동공학",
-      "code": "MSE9025",
-      "credits": 3
-    },
-    {
-      "year": 4,
       "term": 1,
       "reqCategory": "전필",
-      "title": "로봇공학실습2",
-      "code": "ROB0003",
+      "title": "환경에너지공학및실습",
+      "code": "ENV4034",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "고체화학",
+      "code": "MSE3060",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "계면화학",
+      "code": "ACH3005",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "융합재료시험법",
+      "code": "ACH3047",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "무기재료",
+      "code": "CHE3041",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "에너지저장시스템공학",
+      "code": "CHE4108",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전기에너지저장시스템",
+      "code": "EEE3031",
       "credits": 3
     },
     {
       "year": 4,
       "term": 1,
       "reqCategory": "전선",
-      "title": "마이크로로봇",
-      "code": "ROB0004",
+      "title": "기술경영혁신론",
+      "code": "BUS4035",
       "credits": 3
     },
     {
       "year": 4,
       "term": 1,
       "reqCategory": "전선",
-      "title": "로봇프로그래밍",
-      "code": "SAI0010",
+      "title": "환경전기화학",
+      "code": "ENV4030",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "미래에너지-SW융합캡스톤",
+      "code": "FEC0011",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "미래에너지신산업-IP융합캡스톤",
+      "code": "FEC0013",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "MEMS개론",
-      "code": "MAE9020",
+      "title": "에너지소재",
+      "code": "ACH4058",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "응용로봇시스템",
-      "code": "MAE9043",
+      "title": "기술경영과창업",
+      "code": "CHE3086",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "응용마이크로로봇",
-      "code": "ROB0005",
+      "title": "배전계통공학",
+      "code": "EEE4031",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "지능형소프트로봇",
-      "code": "ROB0006",
+      "title": "전력계통운영실무",
+      "code": "EEE4045",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "스마트그리드최신기술",
+      "code": "EEE4046",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "미래에너지-ICT융합캡스톤",
+      "code": "FEC0012",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "재료전기화학",
+      "code": "MSE4040",
       "credits": 3
     }
   ]

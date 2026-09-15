@@ -1,32 +1,40 @@
 /**
- * 전남대학교 교육과정검색(CurriCulumnSM.aspx)에서 학부 교육과정을 크롤링해
- * `data/majors/<year>/*.json` (MajorCatalog 형태)로 저장하는 일회성 수집 스크립트.
+ * 전남대학교 교육과정검색(CurriCulumnSM.aspx)을 source of truth 로 삼아 학부 교육과정을
+ * 크롤링하고, 기존 `data/majors/<year>/*.json` 카탈로그의 과목 목록을 새 크롤 결과로
+ * 교체(merge)하는 수집 스크립트.
  *
- * 이 사이트는 이수구분(전필/전선/교필/교선)을 제공하지 않으므로 여기서는 과목명·
- * 학수번호·학점·개설학년/학기만 수집하고 `reqCategory`는 빈 문자열로 둔다(후속
- * 분류 작업에서 채운다). 수집 결과는 `index.json`에 등록하지 않는다.
+ * 사이트는 이제 결과 테이블에 **교과구분**(이수구분) 컬럼을 제공하므로 과목명·학수번호·
+ * 학점·개설학년/학기와 함께 `reqCategory` 를 그대로 채운다. 사이트가 쓰는 교과구분 값은
+ * 전필/전선/교필/교선/부선 5종이다(전공심화·일선·복선은 사이트에 없음). 값은 원문 그대로
+ * 저장한다(예: 융합전공의 "부선"). 전공심화는 과목 단위 이수구분이 아니라 졸업소요학점
+ * (threshold)이므로 어떤 과목에도 붙지 않는다.
+ *
+ * 병합(merge) 정책(사용자 결정):
+ *   - 사이트에 없는 정보(졸업소요학점 thresholds, 학부 track 구조/이름)는 기존 파일 값을
+ *     그대로 보존한다.
+ *   - 과목 목록만 새 크롤 결과로 교체한다. flat 카탈로그는 `courses[]` 를, 학부(track)
+ *     카탈로그는 각 track 의 `curriculum[]` 를 교체한다(track 이름으로 매칭).
+ *   - `curriculumUrls` 필드는 더 이상 쓰지 않으므로 출력에서 제거한다.
  *
  * 크롤링 메커니즘(검증됨):
  *   - 세션: 초기 GET(브라우저 User-Agent 필수)으로 ASP.NET_SessionId 확보.
  *   - 학과 목록: GET ?aColl=<대학코드>&aDept=&... → ddl_sch_DEPT 옵션.
  *   - 과목 목록: GET ?aColl=<대학>&aDept=<학과>&aPageNum=<N> → 결과 테이블 +
- *                uChangePage(N) 페이지 링크.
+ *                uChangePage(N) 페이지 링크. 테이블 컬럼:
+ *                NO | 학년 | 학기 | 교과구분 | 교과목명 | 교과목No | 학점 | 이론 | 실험.
  *
  * 학부 + 세부전공 묶기: ddl_sch_DEPT 는 "인공지능학부"(학부 공통)와 "인공지능학부
  * 소프트웨어전공"처럼 학부명 + 트랙을 함께 노출한다. 같은 학부명으로 시작하는
- * 항목들을 하나의 학부 카탈로그로 합치고, 학부 자체 항목은 note="공통", 트랙 항목은
- * note=<트랙명> 으로 표기한다(인공지능학부.json 방식). 트랙이 없는 단일 학과는
- * tracks 없이 단일 카탈로그로 만든다.
+ * 항목들을 하나의 학부 그룹으로 합쳐 track 별로 크롤한다.
  *
  * 실행: `./node_modules/.bin/tsx scripts/crawl-curriculum.ts [--year 2026] [--coll <코드>] [--dry]`
  */
 
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 import type { MajorThresholds } from '../src/lib/majors.js';
-import type { CatalogIndexEntry } from '../src/lib/catalog.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = resolve(__dirname, '..');
@@ -45,17 +53,22 @@ function argVal(flag: string): string | undefined {
 const YEAR = argVal('--year') ?? '2026';
 const ONLY_COLL = argVal('--coll'); // debug: crawl a single college code
 const DRY = args.includes('--dry'); // don't write files, just report
+/**
+ * 기존 파일이 없는(unmatched) group 을 이 디렉터리에 새 카탈로그로 생성한다(격리용).
+ * 예: `--missing-dir _new` → `data/majors/<year>/_new/`. thresholds 는 사이트에 없으므로
+ * 넣지 않고, 크롤 결과(과목/트랙)만 담아 검토용으로 쓴다.
+ */
+const MISSING_DIR = argVal('--missing-dir');
+/**
+ * unmatched(기존 파일 없음) group 만 처리한다. 기존 파일이 있는 group 은 크롤조차
+ * 건너뛰어 시간을 절약한다. `--missing-dir` 와 함께 쓴다.
+ */
+const ONLY_MISSING = args.includes('--only-missing');
 
 /** 카탈로그 출력 디렉터리: 편성 연도별로 `data/majors/<year>/`. */
 const OUT_MAJORS_DIR = resolve(REPO_ROOT, 'data/majors', YEAR);
 /** 연계전공 카탈로그 출력 디렉터리 (부/복수/연계 행 전용, 주전공 제외). */
 const OUT_LINKED_DIR = resolve(OUT_MAJORS_DIR, '연계전공');
-
-/**
- * 이미 이수구분(reqCategory)이 채워진 카탈로그. 크롤로 덮어쓰지 않고, 대신 크롤
- * 결과와 (code, note) 집합이 일치하는지 검증만 한다.
- */
-const PROTECTED = new Set(['전자컴퓨터공학부', '인공지능학부']);
 
 /**
  * 여수 캠퍼스 대학 코드. 이 대학 산하 모든 학과명 뒤에 " (여수)"를 붙인다.
@@ -76,26 +89,6 @@ const YEOSU_SUFFIX = '(여수)';
  * "연계전공" 을 벗겨 짧은 이름으로 쓴다(학칙 §50②, 이수 지침).
  */
 const LINKED_COLLEGE = '30000593';
-
-/**
- * 부·복수·연계전공 이수 대상이 될 수 없는 학과명(학칙 §50①, 이수 지침 §2 —
- * 간호대학·수의과대학·약학대학·예대(디자인·미술 제외)·의과대학·치의학전문대학원
- * 학·석사통합·자율전공학부·창의융합학부). 해당 카탈로그에 noSecondMajor=true 를
- * 심어 부/복수/연계 드롭다운에서 제외한다. 이름은 여수 접미어 부착 전 base 로 비교.
- */
-const NO_SECOND_MAJOR = new Set([
-  '간호학과',
-  '수의예과',
-  '수의학과',
-  '약학부',
-  '의학과(6년제)',
-  '의예과',
-  '치의학과',
-  '자율전공학부',
-  '창의융합학부',
-  '국악학과',
-  '음악학과',
-]);
 
 /** ------------------------------ HTTP layer ------------------------------ */
 let cookie = '';
@@ -202,28 +195,46 @@ function parseSelect(html: string, nameFragment: string): Option[] {
 interface CrawledCourse {
   year: number;
   term: number;
+  reqCategory: string;
   title: string;
   code: string;
   credits: number;
 }
 
-/** Parses the result table rows of a course-list page. */
+/**
+ * 사이트 교과구분(이수구분) 원문을 카탈로그 reqCategory 로 정규화한다. 원문은 그대로
+ * 저장하는 것이 원칙이나, "부선"(부전공선택)만은 예외로 "전선"(전공선택)으로 리매핑한다.
+ * 대시보드의 CATEGORY 매핑에 "부선"이 없어 그대로 두면 GPA(전공)·이수구분 버킷 집계가
+ * 깨지기 때문이다(부전공선택은 실질적으로 전공선택 성격이며, 부전공 학점 총량 요건은
+ * 소속전공(owner) 기반이라 이 리매핑에 영향받지 않는다). 유일 사례: 양자보안차세대통신
+ * 융합전공(부선 전용).
+ */
+function normalizeCategory(raw: string): string {
+  return raw === '부선' ? '전선' : raw;
+}
+
+/**
+ * Parses the result table rows of a course-list page. 사이트가 이수구분을 제공하므로
+ * 컬럼은 이제 9개다: NO | 학년 | 학기 | 교과구분 | 교과목명 | 교과목No | 학점 | 이론 | 실험.
+ * 교과구분(cells[3])을 reqCategory 로 담되 normalizeCategory 로 정규화한다("부선"→"전선").
+ */
 function parseCourses(html: string): CrawledCourse[] {
   const out: CrawledCourse[] = [];
   for (const tr of html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
     const cells = [...tr[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((c) =>
       stripTags(c[1]),
     );
-    // NO | 학년 | 학기 | 교과목명 | 교과목No | 학점 | 이론 | 실험
-    if (cells.length < 6) continue;
-    const code = cells[4];
+    // NO | 학년 | 학기 | 교과구분 | 교과목명 | 교과목No | 학점 | 이론 | 실험
+    if (cells.length < 8) continue;
+    const code = cells[5];
     if (!/^[A-Z]{2,4}\d/.test(code)) continue;
     out.push({
       year: Number(cells[1]) || 0,
       term: Number(cells[2]) || 0,
-      title: cells[3].replace(/\s+/g, ''),
+      reqCategory: normalizeCategory(cells[3]),
+      title: cells[4].replace(/\s+/g, ''),
       code,
-      credits: Number(cells[5]) || 0,
+      credits: Number(cells[6]) || 0,
     });
   }
   return out;
@@ -359,27 +370,11 @@ function groupDepts(opts: Option[]): DeptGroup[] {
   return order.map((k) => groups.get(k)!).filter(Boolean);
 }
 
-/** Conservative placeholder thresholds; refined later with [별표 1]. */
-function placeholderThresholds(): MajorThresholds {
-  return {
-    genReq: 0,
-    genElec: 0,
-    majorReq: 0,
-    majorElec: 0,
-    majorAdv: 0,
-    genSelect: 0,
-    total: 130,
-    minGpa: 1.75,
-    genMax: 45,
-    secondMajor: 0,
-    minorCredits: 0,
-  };
-}
-
 function sanitizeFileName(name: string): string {
   return name.replace(/[\\/:*?"<>|]/g, '_');
 }
 
+/** 카탈로그 파일에 저장되는 과목 행(사이트 크롤 결과 그대로). */
 interface OutCourse {
   year: number;
   term: number;
@@ -390,195 +385,236 @@ interface OutCourse {
   note?: string;
 }
 
-interface OutTrack {
-  name: string;
-  thresholds?: MajorThresholds;
-}
-
-interface OutCatalog {
+/**
+ * 기존 카탈로그 파일 형태(부분). thresholds/track 구조 등 사이트에 없는 값은 이 객체를
+ * 통째로 보존하고, 과목(courses / tracks[].curriculum)만 새 크롤 결과로 교체한다.
+ */
+interface ExistingCatalog {
   id: string;
   displayName: string;
-  defaultThresholds: MajorThresholds;
+  defaultThresholds?: MajorThresholds;
+  curriculumUrls?: string[];
   noSecondMajor?: boolean;
-  tracks?: OutTrack[];
-  courses: OutCourse[];
+  tracks?: {
+    name: string;
+    thresholds?: MajorThresholds;
+    curriculumUrls?: string[];
+    curriculum?: OutCourse[];
+  }[];
+  courses?: OutCourse[];
 }
 
-/**
- * 보호 대상 카탈로그를 덮어쓰지 않고, 크롤 결과의 (code, note) 집합이 기존 파일과
- * 일치하는지 검증한다. note 는 트랙 순서 차이를 무시하기 위해 토큰 집합으로 비교.
- */
-function verifyAgainstExisting(
-  base: string,
-  file: string,
-  crawled: OutCourse[],
-): void {
-  const path = resolve(OUT_MAJORS_DIR, file);
-  let existing: OutCatalog;
-  try {
-    existing = JSON.parse(readFileSync(path, 'utf-8')) as OutCatalog;
-  } catch {
-    console.log(`    - ${base}: [검증] 기존 파일 없음(skip)`);
-    return;
-  }
-  const norm = (note?: string): string =>
-    (note ?? '').split(', ').filter(Boolean).sort().join(',');
-  const toSet = (cs: OutCourse[]): Set<string> =>
-    new Set(cs.map((c) => `${c.code}|${norm(c.note)}`));
-  const ex = toSet(existing.courses);
-  const cr = toSet(crawled);
-  const onlyEx = [...ex].filter((x) => !cr.has(x));
-  const onlyCr = [...cr].filter((x) => !ex.has(x));
-  if (onlyEx.length === 0 && onlyCr.length === 0) {
-    console.log(
-      `    - ${base}: [검증] 일치 OK (${crawled.length}과목, 미저장)`,
-    );
-  } else {
-    console.log(
-      `    - ${base}: [검증] 불일치! 기존 ${existing.courses.length} / 크롤 ${crawled.length}`,
-    );
-    if (onlyEx.length) console.log(`        기존에만: ${onlyEx.join(' ')}`);
-    if (onlyCr.length) console.log(`        크롤에만: ${onlyCr.join(' ')}`);
-  }
-}
-
-/** 병렬 group 처리 결과. main 에서 순서대로 로그/저장한다. */
-interface GroupResult {
+/** 한 학과/학부 group 을 크롤한 결과(파일 I/O 없음). */
+interface GroupCrawl {
   base: string;
-  name: string;
-  file: string;
-  catalog: OutCatalog | null;
-  courses: OutCourse[];
-  trackCount: number;
+  /** flat 카탈로그용: division/track 을 코드 기준으로 합친 전체 과목. */
+  merged: OutCourse[];
+  /** track 이름 -> 해당 track 의 과목. 학부(track) 카탈로그 병합에 쓴다. */
+  byTrack: Map<string, OutCourse[]>;
+  /** 학부 공통(division) 과목. track 카탈로그에서 각 track 에 합쳐준다. */
+  common: OutCourse[];
   hasTracks: boolean;
-  protectedName: boolean;
-  /** 연계전공(별도 디렉터리 + index) 여부. */
   linked: boolean;
 }
 
-/** 한 학과/학부 group 의 과목을 크롤해 카탈로그를 만든다(파일 I/O 없음). */
-async function buildGroup(
-  collCode: string,
-  g: DeptGroup,
-): Promise<GroupResult> {
-  const hasTracks = g.tracks.length > 0;
-  // code -> merged course. 공통에 있으면 note="공통"으로 고정하고, 없으면
-  // 등장한 트랙들을 note 에 누적("전자공학, 시스템반도체" 방식). 같은 코드는
-  // 한 행으로 합쳐 기존 카탈로그(과목당 1행)와 동일한 형태를 만든다.
-  const byCode = new Map<string, OutCourse>();
-  const commonCodes = new Set<string>();
+/** CrawledCourse -> OutCourse (note 없음). */
+function toOut(c: CrawledCourse): OutCourse {
+  return {
+    year: c.year,
+    term: c.term,
+    reqCategory: c.reqCategory,
+    title: c.title,
+    code: c.code,
+    credits: c.credits,
+  };
+}
 
+/** 한 학과/학부 group 의 과목을 크롤한다(파일 I/O 없음). */
+async function crawlGroup(collCode: string, g: DeptGroup): Promise<GroupCrawl> {
+  const hasTracks = g.tracks.length > 0;
+
+  // 학부 공통(division) 과목: 과목이 나오는 첫 후보 코드만 사용.
+  const common: OutCourse[] = [];
+  const commonCodes = new Set<string>();
   for (const divCode of g.divisionCodes) {
     await delay(REQUEST_DELAY);
     const list = await crawlCourses(collCode, divCode);
-    if (list.length === 0) continue; // 빈 후보 코드는 건너뛴다.
+    if (list.length === 0) continue;
     for (const c of list) {
+      if (commonCodes.has(c.code)) continue;
       commonCodes.add(c.code);
-      byCode.set(c.code, {
-        year: c.year,
-        term: c.term,
-        reqCategory: '',
-        title: c.title,
-        code: c.code,
-        credits: c.credits,
-        ...(hasTracks ? { note: '공통' } : {}),
-      });
+      common.push(toOut(c));
     }
-    break; // 과목이 나온 첫 후보 코드만 사용.
+    break;
   }
 
-  const trackCourseCount = new Map<string, number>();
-  {
-    for (const t of g.tracks) {
-      await delay(REQUEST_DELAY);
-      const list = await crawlCourses(collCode, t.code);
-      trackCourseCount.set(t.name, list.length);
-      for (const c of list) {
-        if (commonCodes.has(c.code)) continue; // 공통이 우선.
-        const existing = byCode.get(c.code);
-        if (existing) {
-          const tracks = (existing.note ?? '').split(', ').filter(Boolean);
-          if (!tracks.includes(t.name)) tracks.push(t.name);
-          existing.note = tracks.join(', ');
-        } else {
-          byCode.set(c.code, {
-            year: c.year,
-            term: c.term,
-            reqCategory: '',
-            title: c.title,
-            code: c.code,
-            credits: c.credits,
-            note: t.name,
-          });
-        }
-      }
+  // track 별 과목.
+  const byTrack = new Map<string, OutCourse[]>();
+  for (const t of g.tracks) {
+    await delay(REQUEST_DELAY);
+    const list = await crawlCourses(collCode, t.code);
+    const seen = new Set<string>();
+    const rows: OutCourse[] = [];
+    for (const c of list) {
+      if (seen.has(c.code)) continue;
+      seen.add(c.code);
+      rows.push(toOut(c));
     }
+    byTrack.set(t.name, rows);
   }
 
-  // 트랙별 과목 note 정리: 모든 트랙에 등장하면 "공통"으로 승격, 아니면 트랙
-  // 이름을 드롭다운 순서로 정렬해 안정적으로 표기.
-  if (hasTracks) {
-    const trackOrder = g.tracks.map((t) => t.name);
-    for (const c of byCode.values()) {
-      if (c.note === '공통' || !c.note) continue;
-      const owned = c.note.split(', ').filter(Boolean);
-      if (owned.length === trackOrder.length) {
-        c.note = '공통';
+  // flat 카탈로그용 merged 목록: 공통 + 트랙 과목을 코드 기준으로 합치고 note 로 소속을
+  // 표기(공통/트랙명). 트랙이 없으면 공통 과목만.
+  const merged: OutCourse[] = [];
+  const mergedByCode = new Map<string, OutCourse>();
+  const trackNamesOf = new Map<string, Set<string>>();
+  for (const c of common) {
+    const row: OutCourse = { ...c, ...(hasTracks ? { note: '공통' } : {}) };
+    mergedByCode.set(c.code, row);
+    merged.push(row);
+  }
+  for (const t of g.tracks) {
+    for (const c of byTrack.get(t.name) ?? []) {
+      if (commonCodes.has(c.code)) continue;
+      const existing = mergedByCode.get(c.code);
+      if (existing) {
+        (
+          trackNamesOf.get(c.code) ??
+          trackNamesOf.set(c.code, new Set()).get(c.code)!
+        ).add(t.name);
       } else {
-        c.note = trackOrder.filter((t) => owned.includes(t)).join(', ');
+        const row: OutCourse = { ...c, note: t.name };
+        mergedByCode.set(c.code, row);
+        trackNamesOf.set(c.code, new Set([t.name]));
+        merged.push(row);
       }
     }
   }
-
-  const courses = [...byCode.values()];
-
-  // 트랙 목록: 2026 미개설(과목 0개)인 세부전공은 "(데이터 없음)"으로 명시해
-  // 드롭다운에서 구분되게 한다(트랙 자체는 유지). thresholds 는 크롤로 알 수 없어
-  // 비워 두고, 이후 [별표 1] 기반 분류 작업에서 채운다(MajorTrack.thresholds).
-  const trackList: OutTrack[] = g.tracks.map((t) => ({
-    name:
-      (trackCourseCount.get(t.name) ?? 0) === 0
-        ? `${t.name} (데이터 없음)`
-        : t.name,
-  }));
-
-  // 연계전공: 이름의 "연계전공 " 접두어와 꼬리 "연계전공" 을 벗겨 짧게 쓴다
-  // (예: "세무학연계전공" -> "세무학"). 별도 디렉터리(연계전공/)로 저장된다.
-  const linked = collCode === LINKED_COLLEGE;
-
-  // 여수 캠퍼스 학과명에 "(여수)" 접미어. 보호 대상 검증은 원래 base 로 한다.
-  const isYeosu = YEOSU_COLLEGES.has(collCode) || YEOSU_DEPTS.has(g.base);
-  const name = linked
-    ? g.base.replace(/^연계전공\s+/, '').replace(/연계전공$/, '')
-    : isYeosu
-      ? `${g.base}${YEOSU_SUFFIX}`
-      : g.base;
-
-  const noSecondMajor = NO_SECOND_MAJOR.has(g.base);
-
-  const catalog: OutCatalog | null =
-    courses.length === 0
-      ? null
-      : {
-          id: name,
-          displayName: name,
-          defaultThresholds: placeholderThresholds(),
-          ...(noSecondMajor ? { noSecondMajor: true } : {}),
-          ...(hasTracks ? { tracks: trackList } : {}),
-          courses,
-        };
+  // note 정리: 모든 트랙에 있으면 "공통", 일부면 드롭다운 순서로 이름 나열.
+  if (hasTracks) {
+    const order = g.tracks.map((t) => t.name);
+    for (const row of merged) {
+      if (row.note === '공통') continue;
+      const owned = trackNamesOf.get(row.code);
+      if (!owned || owned.size === 0) continue;
+      row.note =
+        owned.size === order.length
+          ? '공통'
+          : order.filter((n) => owned.has(n)).join(', ');
+    }
+  }
 
   return {
     base: g.base,
-    name,
-    linked,
-    file: `${sanitizeFileName(name)}.json`,
-    catalog,
-    courses,
-    trackCount: g.tracks.length,
+    merged,
+    byTrack,
+    common,
     hasTracks,
-    protectedName: PROTECTED.has(g.base),
+    linked: collCode === LINKED_COLLEGE,
   };
+}
+
+/**
+ * group -> 카탈로그 이름. id·displayName·파일명이 모두 이 값을 공유한다.
+ * 연계전공은 원본의 "연계전공 " 접두어/"연계전공" 접미어를 정리한 뒤 UI 구분을 위해
+ * "연계전공" 접미어를 붙여쓰기로 다시 단다(예: "연계전공 국제통상" -> "국제통상연계전공").
+ * 여수는 여수 접미어를 붙인다.
+ */
+function groupName(collCode: string, g: DeptGroup): string {
+  const isYeosu = YEOSU_COLLEGES.has(collCode) || YEOSU_DEPTS.has(g.base);
+  if (collCode === LINKED_COLLEGE) {
+    const base = g.base.replace(/^연계전공\s+/, '').replace(/연계전공$/, '');
+    return `${base}연계전공`;
+  }
+  return isYeosu ? `${g.base}${YEOSU_SUFFIX}` : g.base;
+}
+
+/** group -> 저장 파일명(여수 접미어/연계전공 이름 정리 반영). */
+function groupFileName(collCode: string, g: DeptGroup): string {
+  return `${sanitizeFileName(groupName(collCode, g))}.json`;
+}
+
+/**
+ * 크롤 결과를 기존 카탈로그 파일에 병합한다. thresholds/track 이름 등 사이트에 없는
+ * 값은 보존하고, 과목만 교체한다. `curriculumUrls` 는 최상위/트랙 모두에서 제거한다.
+ * 병합 후 파일을 저장하고 교체된 과목 수를 반환한다. 기존 파일이 없으면 -1.
+ */
+function mergeIntoFile(
+  path: string,
+  crawl: GroupCrawl,
+): { courseCount: number; missing: boolean } {
+  if (!existsSync(path)) return { courseCount: 0, missing: true };
+  const existing = JSON.parse(readFileSync(path, 'utf-8')) as ExistingCatalog;
+  delete existing.curriculumUrls;
+
+  let courseCount = 0;
+  if (existing.tracks && existing.tracks.length > 0) {
+    // 학부(track) 카탈로그: 각 track 의 curriculum 을 새 과목으로 교체.
+    //
+    // 사이트의 track 세부전공 dept 는 학부 공통 과목을 포함한 self-contained 목록을
+    // 준다(예: 전자컴퓨터공학부 전자공학전공 48과목 = 공통 17 + 전자공학 고유). 따라서
+    // 크롤 track 목록을 그대로 curriculum 으로 쓴다(공통을 따로 더하지 않는다).
+    //
+    // track 이름은 사이트("컴퓨터정보통신공학")와 기존 파일("컴퓨터정보통신")이 다를 수
+    // 있어 이름 대신 교과목코드 집합의 겹침(overlap)이 가장 큰 크롤 track 으로 매칭한다.
+    const crawlTracks = [...crawl.byTrack.entries()].filter(
+      ([, rows]) => rows.length > 0,
+    );
+    const usedCrawl = new Set<string>();
+    for (const t of existing.tracks) {
+      delete t.curriculumUrls;
+      const existingCodes = new Set((t.curriculum ?? []).map((c) => c.code));
+      let best: { name: string; rows: OutCourse[]; overlap: number } | null =
+        null;
+      for (const [name, rows] of crawlTracks) {
+        if (usedCrawl.has(name)) continue;
+        const overlap = rows.filter((c) => existingCodes.has(c.code)).length;
+        if (!best || overlap > best.overlap) best = { name, rows, overlap };
+      }
+      // 겹침이 있고(같은 트랙으로 판단) 가장 잘 맞는 크롤 track 을 채택.
+      if (best && best.overlap > 0) {
+        usedCrawl.add(best.name);
+        t.curriculum = best.rows;
+      }
+      // 매칭 실패(미개설/데이터 없음)면 기존 curriculum 유지.
+      courseCount += t.curriculum?.length ?? 0;
+    }
+  } else {
+    // 단일 학과(flat) 카탈로그: courses 를 merged 로 교체(note 포함).
+    existing.courses = crawl.merged;
+    courseCount = crawl.merged.length;
+  }
+
+  writeFileSync(path, JSON.stringify(existing, null, 2) + '\n', 'utf-8');
+  return { courseCount, missing: false };
+}
+
+/**
+ * unmatched(기존 파일 없음) group 을 새 카탈로그 파일로 생성한다(검토용). thresholds 는
+ * 사이트에 없으므로 넣지 않고, 크롤한 과목/트랙만 담는다. flat 이면 `courses`, 트랙이 있으면
+ * `tracks[].curriculum` 을 채운다. 생성한 과목 수를 반환한다.
+ */
+function writeNewFile(
+  path: string,
+  id: string,
+  displayName: string,
+  crawl: GroupCrawl,
+): number {
+  let courseCount: number;
+  let payload: ExistingCatalog;
+  if (crawl.hasTracks) {
+    const tracks = [...crawl.byTrack.entries()]
+      .filter(([, rows]) => rows.length > 0)
+      .map(([name, rows]) => ({ name, curriculum: rows }));
+    courseCount = tracks.reduce((n, t) => n + t.curriculum.length, 0);
+    payload = { id, displayName, tracks };
+  } else {
+    payload = { id, displayName, courses: crawl.merged };
+    courseCount = crawl.merged.length;
+  }
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, JSON.stringify(payload, null, 2) + '\n', 'utf-8');
+  return courseCount;
 }
 
 /** ------------------------------- main ----------------------------------- */
@@ -590,8 +626,7 @@ async function main(): Promise<void> {
 
   let fileCount = 0;
   let courseCount = 0;
-  /** 연계전공 카탈로그의 index 항목(별도 index.json 으로 저장). */
-  const linkedIndex: CatalogIndexEntry[] = [];
+  const missing: string[] = [];
 
   for (const coll of colleges) {
     await delay(REQUEST_DELAY);
@@ -600,70 +635,80 @@ async function main(): Promise<void> {
       console.log(`  [${coll.text}] 학과 없음(skip)`);
       continue;
     }
-    const groups = groupDepts(depts);
-    console.log(`  [${coll.text}] 학과/학부 ${groups.length}개`);
+    const allGroups = groupDepts(depts);
 
-    // 학과 group 을 동시성 CONCURRENCY 로 병렬 크롤. 결과는 입력 순서대로 처리.
-    const results = await mapPool(groups, CONCURRENCY, (g) =>
-      buildGroup(coll.value, g),
+    // --only-missing: 크롤 전에 기존 파일이 있는 group 은 걸러낸다(크롤조차 안 함).
+    const groups = ONLY_MISSING
+      ? allGroups.filter((g) => {
+          const dir =
+            coll.value === LINKED_COLLEGE ? OUT_LINKED_DIR : OUT_MAJORS_DIR;
+          return !existsSync(resolve(dir, groupFileName(coll.value, g)));
+        })
+      : allGroups;
+    console.log(
+      `  [${coll.text}] 학과/학부 ${allGroups.length}개${ONLY_MISSING ? ` (unmatched ${groups.length}개만)` : ''}`,
+    );
+    if (groups.length === 0) continue;
+
+    const crawled = await mapPool(groups, CONCURRENCY, (g) =>
+      crawlGroup(coll.value, g),
     );
 
-    for (const r of results) {
-      if (r.courses.length === 0) {
-        console.log(`    - ${r.base}: 과목 0개(skip)`);
+    for (let i = 0; i < groups.length; i++) {
+      const g = groups[i];
+      const crawl = crawled[i];
+      if (crawl.merged.length === 0 && crawl.byTrack.size === 0) {
+        console.log(`    - ${g.base}: 과목 0개(skip)`);
+        continue;
+      }
+      const file = groupFileName(coll.value, g);
+      const dir = crawl.linked ? OUT_LINKED_DIR : OUT_MAJORS_DIR;
+      const path = resolve(dir, file);
+
+      if (DRY) {
+        if (!existsSync(path)) {
+          console.log(`    - ${g.base}: 기존 파일 없음 -> ${file} (skip, dry)`);
+          missing.push(file);
+          continue;
+        }
+        const total = crawl.hasTracks ? '(track merge)' : crawl.merged.length;
+        console.log(`    - ${g.base}: ${total}과목 -> ${file} (dry)`);
         continue;
       }
 
-      // 보호 대상(이미 분류됨): 덮어쓰지 않고 (code, note) 집합만 검증.
-      if (r.protectedName) {
-        verifyAgainstExisting(
-          r.base,
-          `${sanitizeFileName(r.base)}.json`,
-          r.courses,
-        );
+      // 기존 파일 없음: --missing-dir 지정 시 새 파일로 생성, 아니면 skip.
+      if (!existsSync(path)) {
+        if (MISSING_DIR) {
+          const newPath = resolve(OUT_MAJORS_DIR, MISSING_DIR, file);
+          const name = groupName(coll.value, g);
+          const n = writeNewFile(newPath, sanitizeFileName(name), name, crawl);
+          console.log(
+            `    - ${g.base}: ${n}과목 신규 생성${crawl.hasTracks ? ' (track)' : ''} -> ${MISSING_DIR}/${file}`,
+          );
+          courseCount += n;
+          fileCount++;
+        } else {
+          console.log(`    - ${g.base}: 기존 파일 없음 -> ${file} (skip)`);
+        }
+        missing.push(file);
         continue;
       }
 
-      const outDir = r.linked ? OUT_LINKED_DIR : OUT_MAJORS_DIR;
+      const res = mergeIntoFile(path, crawl);
       console.log(
-        `    - ${r.name}: ${r.courses.length}과목${r.hasTracks ? ` (트랙 ${r.trackCount})` : ''}${r.linked ? ' [연계전공]' : ''} -> ${r.file}`,
+        `    - ${g.base}: ${res.courseCount}과목 교체${crawl.hasTracks ? ' (track)' : ''}${crawl.linked ? ' [연계전공]' : ''} -> ${file}`,
       );
-      courseCount += r.courses.length;
+      courseCount += res.courseCount;
       fileCount++;
-      if (r.linked && r.catalog) {
-        linkedIndex.push({
-          id: r.catalog.id,
-          displayName: r.catalog.displayName,
-          file: r.file,
-        });
-      }
-      if (!DRY && r.catalog) {
-        if (r.linked) mkdirSync(OUT_LINKED_DIR, { recursive: true });
-        writeFileSync(
-          resolve(outDir, r.file),
-          JSON.stringify(r.catalog, null, 2) + '\n',
-          'utf-8',
-        );
-      }
     }
   }
 
-  // 연계전공 index.json (부/복수/연계 행 전용 목록). 이름순 정렬.
-  if (!DRY && linkedIndex.length > 0) {
-    linkedIndex.sort((a, b) =>
-      a.displayName.localeCompare(b.displayName, 'ko'),
-    );
-    mkdirSync(OUT_LINKED_DIR, { recursive: true });
-    writeFileSync(
-      resolve(OUT_LINKED_DIR, 'index.json'),
-      JSON.stringify(linkedIndex, null, 2) + '\n',
-      'utf-8',
-    );
-    console.log(`\n연계전공 index.json: ${linkedIndex.length}개`);
+  if (missing.length > 0) {
+    console.log(`\n기존 파일 없어 건너뛴 group ${missing.length}개:`);
+    for (const m of missing) console.log(`  - ${m}`);
   }
-
   console.log(
-    `\n완료: ${fileCount}개 파일 / ${courseCount}개 과목${DRY ? ' (dry-run, 미저장)' : ''}`,
+    `\n완료: ${fileCount}개 파일 병합 / ${courseCount}개 과목${DRY ? ' (dry-run, 미저장)' : ''}`,
   );
 }
 

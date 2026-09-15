@@ -35,15 +35,20 @@ function allEntries() {
 /**
  * The catalog list a given role may pick from:
  *  - 연계전공 → 연계전공 index.
- *  - 복수전공/부전공 → 주전공 카탈로그 중 부·복수 불가 학과(noSecondMajor)를 뺀 것.
- *  - else (주전공) → 전체 주전공 카탈로그.
+ *  - 부전공 → 주전공 카탈로그 중 부·복수 불가 학과(noSecondMajor)를 뺀 것. 부전공
+ *    전용 학과(minorOnly, 예: 양자보안차세대통신융합전공)는 여기에만 나타난다.
+ *  - 복수전공 → 주전공 카탈로그 중 noSecondMajor·minorOnly 를 모두 뺀 것.
+ *  - else (주전공) → 주전공 카탈로그 중 minorOnly(부전공 전용)를 뺀 것.
  */
 function entriesForRole(role) {
   if (role === '연계전공') return linkedIndex;
-  if (role === '복수전공' || role === '부전공') {
+  if (role === '부전공') {
     return catalogIndex.filter((e) => !e.noSecondMajor);
   }
-  return catalogIndex;
+  if (role === '복수전공') {
+    return catalogIndex.filter((e) => !e.noSecondMajor && !e.minorOnly);
+  }
+  return catalogIndex.filter((e) => !e.minorOnly);
 }
 
 /** Fills a <select> with the given catalog entries (clearing it first). */
@@ -153,8 +158,9 @@ async function init() {
       setStatus('등록된 전공 카탈로그가 없습니다.', 'error');
       return;
     }
-    // 주전공 드롭다운은 주전공 카탈로그만(연계전공은 별도 index 라 자동 제외).
-    fillCatalogOptions(primarySel, catalogIndex);
+    // 주전공 드롭다운은 주전공 카탈로그만(연계전공은 별도 index 라 자동 제외,
+    // 부전공 전용 minorOnly 학과는 entriesForRole 에서 제외).
+    fillCatalogOptions(primarySel, entriesForRole('주전공'));
     primarySel.addEventListener('change', () => {
       void syncTrackField(
         primarySel.value,

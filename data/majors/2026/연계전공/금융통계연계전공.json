@@ -1,0 +1,171 @@
+{
+  "id": "금융통계연계전공",
+  "displayName": "금융통계연계전공",
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 0,
+    "majorReq": 0,
+    "majorElec": 39,
+    "majorAdv": 0,
+    "genSelect": 0,
+    "total": 39,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "secondMajor": 39,
+    "minorCredits": 0
+  },
+  "courses": [
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "경영학원론",
+      "code": "BUS1001",
+      "credits": 3
+    },
+    {
+      "year": 1,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "회계원리",
+      "code": "BUS1002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "거시경제이론",
+      "code": "ECN2001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "경영통계",
+      "code": "BUS2001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "경제통계",
+      "code": "ECN1001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "수리통계학1",
+      "code": "STT3001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "재무관리",
+      "code": "BUS2017",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "실험계획법",
+      "code": "STT2003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수리통계학2",
+      "code": "STT3005",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "투자론",
+      "code": "BUS3002",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "금융경제학",
+      "code": "ECN3013",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "회귀분석및실습",
+      "code": "STT3017",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "화폐금융론",
+      "code": "ECN2008",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "다변량통계분석및실습",
+      "code": "STT3010",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "데이터마이닝및실습",
+      "code": "STT4006",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "범주형자료분석",
+      "code": "STT9004",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "금융통계및실습",
+      "code": "STT9027",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "기업재무",
+      "code": "BUS9112",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "시계열분석및실습",
+      "code": "STT3007",
+      "credits": 3
+    }
+  ]
+}

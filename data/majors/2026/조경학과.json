@@ -14,9 +14,6 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
-  "curriculumUrls": [
-    "https://jnula.jnu.ac.kr/jnula/5556/subview.do"
-  ],
   "courses": [
     {
       "year": 0,
@@ -390,7 +387,7 @@
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "조경디자인론과 미학",
+      "title": "조경디자인론과미학",
       "code": "LAR4048",
       "credits": 3
     },

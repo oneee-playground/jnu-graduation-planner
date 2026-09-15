@@ -14,9 +14,6 @@
     "secondMajor": 93,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://smartplant.jnu.ac.kr/smartplant/21284/subview.do"
-  ],
   "courses": [
     {
       "year": 1,
@@ -93,7 +90,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "컴퓨터중급활용",
       "code": "SEF0029",
       "credits": 3
@@ -101,7 +98,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "어드밴처디자인1",
       "code": "SIT0005",
       "credits": 3
@@ -109,7 +106,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "파이썬프로그래밍",
       "code": "SIT0006",
       "credits": 3
@@ -117,7 +114,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교선",
       "title": "성찰과소통을위한글쓰기",
       "code": "CLT0888",
       "credits": 3
@@ -141,7 +138,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디지털경제와비즈니스전략",
       "code": "DIC0009",
       "credits": 3
@@ -165,7 +162,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "도면이해및실무",
       "code": "SAD0010",
       "credits": 3
@@ -189,7 +186,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "컴퓨터고급활용",
       "code": "SEF0030",
       "credits": 3
@@ -197,7 +194,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "어드벤처디자인2",
       "code": "SIT0012",
       "credits": 3
@@ -205,7 +202,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "빅데이터분석",
       "code": "DIC0010",
       "credits": 3
@@ -213,7 +210,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "조사방법론",
       "code": "DIC0011",
       "credits": 3
@@ -221,7 +218,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "비즈니스애널리틱스",
       "code": "DIC0012",
       "credits": 3
@@ -229,7 +226,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "경영실무와세법",
       "code": "DIC0016",
       "credits": 3
@@ -237,7 +234,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "회계정보시스템",
       "code": "DIC0017",
       "credits": 3
@@ -245,7 +242,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "데이터베이스",
       "code": "DIC0018",
       "credits": 3
@@ -253,7 +250,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물류유통관리",
       "code": "DIC0019",
       "credits": 3
@@ -261,7 +258,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산업체직무훈련1",
       "code": "MIC3016",
       "credits": 3
@@ -269,7 +266,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "취업영어",
       "code": "CLT0727",
       "credits": 3
@@ -277,7 +274,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "데이터베이스시스템및응용",
       "code": "DIC0013",
       "credits": 3
@@ -285,7 +282,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "데이터사이언스",
       "code": "DIC0020",
       "credits": 3
@@ -293,7 +290,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "창업기초",
       "code": "DIC0021",
       "credits": 3
@@ -301,7 +298,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "노동관계법",
       "code": "DIC0022",
       "credits": 3
@@ -309,7 +306,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디지털마케팅",
       "code": "DIC0023",
       "credits": 3
@@ -317,7 +314,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "R&D프로젝트수행2",
       "code": "SAD0029",
       "credits": 3
@@ -325,7 +322,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "머신러닝",
       "code": "SIT0016",
       "credits": 3
@@ -333,7 +330,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "의사결정론",
       "code": "DIC0024",
       "credits": 3
@@ -341,7 +338,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "뉴미디어와디지털융합콘텐츠",
       "code": "DIC0025",
       "credits": 3
@@ -349,7 +346,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "정보보완개론",
       "code": "DIC0026",
       "credits": 3
@@ -357,7 +354,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "E비즈니스전략론",
       "code": "DIC0027",
       "credits": 3
@@ -365,7 +362,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "ERP실무",
       "code": "DIC0028",
       "credits": 3
@@ -373,7 +370,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "R&D프로젝트수행3",
       "code": "SAD0030",
       "credits": 3
@@ -381,7 +378,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "딥러닝",
       "code": "SIT0021",
       "credits": 3
@@ -389,7 +386,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "사물인공지능",
       "code": "SIT0022",
       "credits": 3
@@ -397,7 +394,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "고급통계분석",
       "code": "DIC0029",
       "credits": 3
@@ -405,7 +402,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기술사업화전략",
       "code": "DIC0030",
       "credits": 3
@@ -413,7 +410,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "시스템설계",
       "code": "DIC0031",
       "credits": 3
@@ -421,7 +418,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산업체직무훈련2",
       "code": "MIC3017",
       "credits": 3
@@ -429,7 +426,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "캡스톤디자인",
       "code": "SAD0026",
       "credits": 3

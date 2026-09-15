@@ -4,9 +4,6 @@
   "tracks": [
     {
       "name": "불어교수법 (데이터 없음)",
-      "curriculumUrls": [
-        "https://french.jnu.ac.kr/french/16551/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -137,9 +134,6 @@
         "secondMajor": 42,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://french.jnu.ac.kr/french/16550/subview.do"
-      ],
       "curriculum": [
         {
           "year": 2,
@@ -396,118 +390,6 @@
           "title": "고급프랑스어작문",
           "code": "FLL4076",
           "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "프랑스문화와예술",
-          "code": "CLT0686",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "언어의이해",
-          "code": "CLT0725",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "프랑스어입문",
-          "code": "CLT0848",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "실생활프랑스어",
-          "code": "CLT0849",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "프랑스어권취업과창업",
-          "code": "CLT0896",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "프랑스문학입문",
-          "code": "FLL1010",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "기초프랑스어문법1",
-          "code": "FLL1011",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "프랑스의사회와역사",
-          "code": "FLL1003",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "기초프랑스어문법2",
-          "code": "FLL1012",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "기초프랑스어회화",
-          "code": "FLL2001",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "프랑스어학입문",
-          "code": "FLL2020",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "기초프랑스어작문",
-          "code": "FLL2028",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "프랑스어강독1",
-          "code": "FLL2033",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "미디어프랑스어",
-          "code": "FLL2039",
-          "credits": 3
         }
       ]
     },
@@ -526,9 +408,6 @@
         "secondMajor": 42,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://french.jnu.ac.kr/french/16552/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -801,123 +680,8 @@
           "title": "프랑스어권유럽·북미의사회",
           "code": "FLL4068",
           "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "프랑스문화와예술",
-          "code": "CLT0686",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "언어의이해",
-          "code": "CLT0725",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "프랑스어입문",
-          "code": "CLT0848",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "실생활프랑스어",
-          "code": "CLT0849",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "프랑스어권취업과창업",
-          "code": "CLT0896",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "프랑스문학입문",
-          "code": "FLL1010",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "기초프랑스어문법1",
-          "code": "FLL1011",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "프랑스의사회와역사",
-          "code": "FLL1003",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "기초프랑스어문법2",
-          "code": "FLL1012",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "기초프랑스어회화",
-          "code": "FLL2001",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "프랑스어학입문",
-          "code": "FLL2020",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "기초프랑스어작문",
-          "code": "FLL2028",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "프랑스어강독1",
-          "code": "FLL2033",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "미디어프랑스어",
-          "code": "FLL2039",
-          "credits": 3
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://french.jnu.ac.kr/french/16549/subview.do"
   ]
 }

@@ -14,14 +14,11 @@
     "secondMajor": 90,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://smartplant.jnu.ac.kr/smartplant/3281/subview.do"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기전자기초실험",
       "code": "SEC1040",
       "credits": 3
@@ -37,7 +34,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "신호및시스템",
       "code": "SEC3018",
       "credits": 3
@@ -45,7 +42,7 @@
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프로그래밍",
       "code": "SPC6009",
       "credits": 3
@@ -181,7 +178,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "취업영어",
       "code": "CLT0727",
       "credits": 3
@@ -205,7 +202,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "플랜트설계공학",
       "code": "SEC2005",
       "credits": 3
@@ -269,7 +266,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "캡스톤디자인",
       "code": "SAD0026",
       "credits": 3
@@ -277,7 +274,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "인공지능",
       "code": "SEC3021",
       "credits": 3
@@ -285,7 +282,7 @@
     {
       "year": 3,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "PLC제어",
       "code": "SEC3023",
       "credits": 3
@@ -293,7 +290,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "R&D프로젝트수행3",
       "code": "SAD0030",
       "credits": 3
@@ -309,7 +306,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디지털시스템공학",
       "code": "SEC3020",
       "credits": 3
@@ -317,7 +314,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산업체직무훈련2",
       "code": "MIC3017",
       "credits": 3
@@ -333,7 +330,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디지털신호처리",
       "code": "SEC3022",
       "credits": 3

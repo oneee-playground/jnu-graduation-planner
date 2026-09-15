@@ -14,24 +14,21 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://cvg.jnu.ac.kr/cvg/3640/subview.do"
-  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
       "reqCategory": "교필",
-      "title": "일반물리1",
-      "code": "CLT0095",
+      "title": "빅데이터의과학적탐구",
+      "code": "CLT0824",
       "credits": 3
     },
     {
       "year": 0,
       "term": 0,
       "reqCategory": "교필",
-      "title": "생활영어1",
-      "code": "CLT0666",
+      "title": "공학을위한컴퓨터과학적사고",
+      "code": "CLT0868",
       "credits": 3
     },
     {
@@ -53,257 +50,241 @@
     {
       "year": 2,
       "term": 1,
+      "reqCategory": "전선",
+      "title": "빅데이터수학1",
+      "code": "BDT0017",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
       "reqCategory": "전필",
-      "title": "응용해석학",
-      "code": "AGE2001",
+      "title": "데이터사이언스개론",
+      "code": "DSC0001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "소셜데이터분석및시각화",
+      "code": "DSC0002",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
       "reqCategory": "전선",
-      "title": "논리회로",
-      "code": "ECE2010",
+      "title": "파이썬프로그래밍및실습",
+      "code": "SAI0030",
       "credits": 3
     },
     {
       "year": 2,
-      "term": 1,
+      "term": 2,
       "reqCategory": "전선",
-      "title": "공학수학1",
-      "code": "ENG1003",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "기구학",
-      "code": "MAE2007",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "전기및전자공학개론",
-      "code": "MAE3019",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "기계제도",
-      "code": "MAE9019",
+      "title": "빅데이터수학2",
+      "code": "BDT0018",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전필",
-      "title": "C프로그래밍기초및실습",
-      "code": "CIS1010",
+      "title": "데이터서비스플랫폼",
+      "code": "DSC0003",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전선",
-      "title": "공학수학2",
-      "code": "ENG2004",
+      "title": "데이터과학고급통계",
+      "code": "DSC0009",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전선",
-      "title": "객체지향프로그래밍",
-      "code": "IDE2001",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "동역학",
-      "code": "MAE2012",
+      "title": "인공지능로봇실습",
+      "code": "DSC0010",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전선",
-      "title": "메카트로닉스",
-      "code": "MAE9029",
+      "title": "자료구조와알고리즘",
+      "code": "IIM0019",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "데이터사이언스의이해",
+      "code": "PBA9014",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "수리통계학1",
+      "code": "STT3001",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "바이오시스템모델링및실습",
-      "code": "BSE0007",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "컴퓨터그래픽스",
-      "code": "CIS3020",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "계측공학",
-      "code": "ENG3001",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "지식공학",
-      "code": "IDE3026",
+      "title": "신호처리",
+      "code": "MAE2019",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전필",
-      "title": "로봇공학",
-      "code": "MAE4019",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "시스템공학및신호처리",
-      "code": "MAE9018",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전선",
       "title": "머신러닝",
       "code": "ROB0001",
       "credits": 3
     },
     {
       "year": 3,
-      "term": 2,
+      "term": 1,
       "reqCategory": "전선",
-      "title": "바이오시스템로봇공학및실습",
-      "code": "BSE0006",
+      "title": "데이터과학",
+      "code": "SAI0002",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
       "reqCategory": "전선",
-      "title": "제어공학",
-      "code": "ECE3036",
+      "title": "심층학습응용",
+      "code": "AIC0024",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
       "reqCategory": "전선",
-      "title": "휴먼인터페이스공학",
-      "code": "IDE4030",
+      "title": "데이타베이스시스템",
+      "code": "CIS3009",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
       "reqCategory": "전선",
-      "title": "지능형자동차",
-      "code": "MAE3036",
+      "title": "데이터베이스설계프로젝트",
+      "code": "CIS3036",
       "credits": 3
     },
     {
       "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "데이터마이닝",
+      "code": "IDE3035",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "음성처리",
+      "code": "SAI0019",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "IoT시스템",
+      "code": "SAI0052",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "공공데이터마이닝",
+      "code": "DSC0005",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "의료정보시스템실습",
+      "code": "DSC0006",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "클라우드컴퓨팅",
+      "code": "ECE9054",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "자연어처리",
+      "code": "SAI0026",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "시계열분석및실습",
+      "code": "STT3007",
+      "credits": 3
+    },
+    {
+      "year": 4,
       "term": 2,
       "reqCategory": "전필",
+      "title": "창의융합DS프로젝트",
+      "code": "DSC0008",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "영상처리",
+      "code": "ECE4004",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
       "title": "로봇공학실습1",
       "code": "ROB0002",
       "credits": 3
     },
     {
       "year": 4,
-      "term": 1,
+      "term": 2,
       "reqCategory": "전선",
-      "title": "바이오시스템계측공학",
-      "code": "AGE4082",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "진동공학",
-      "code": "MSE9025",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "로봇공학실습2",
-      "code": "ROB0003",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "마이크로로봇",
-      "code": "ROB0004",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "로봇프로그래밍",
-      "code": "SAI0010",
+      "title": "강화학습",
+      "code": "SAI0018",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "MEMS개론",
-      "code": "MAE9020",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "응용로봇시스템",
-      "code": "MAE9043",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "응용마이크로로봇",
-      "code": "ROB0005",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "전선",
-      "title": "지능형소프트로봇",
-      "code": "ROB0006",
+      "title": "생명의학통계",
+      "code": "STT4011",
       "credits": 3
     }
   ]

@@ -17,9 +17,6 @@
         "secondMajor": 45,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://biz.jnu.ac.kr/biz/16366/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -444,126 +441,6 @@
           "title": "기업및벤처경영사례연구",
           "code": "BUS9114",
           "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "데이터기반비즈니스컴퓨팅",
-          "code": "CLT0983",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "빅데이터활용비즈니스의사결정",
-          "code": "CLT0984",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 0,
-          "reqCategory": "전선",
-          "title": "경영학원론",
-          "code": "BUS1001",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 0,
-          "reqCategory": "전선",
-          "title": "회계원리",
-          "code": "BUS1002",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "경영통계",
-          "code": "BUS2001",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "중급회계1",
-          "code": "BUS2004",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "조직행동론",
-          "code": "BUS2012",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "민법입문",
-          "code": "BUS2027",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "지속가능기업가치와ESG프로젝트",
-          "code": "BUS9115",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "재무관리",
-          "code": "BUS2017",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "마케팅관리론",
-          "code": "BUS2018",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "기업법",
-          "code": "BUS2021",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "글로벌경영론",
-          "code": "BUS2035",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "인적자원관리",
-          "code": "BUS3011",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "사회적기업가정신실습",
-          "code": "BUS9072",
-          "credits": 3
         }
       ]
     },
@@ -582,9 +459,6 @@
         "secondMajor": 45,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://biz.jnu.ac.kr/biz/16367/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -865,131 +739,8 @@
           "title": "파생상품론",
           "code": "BUS4031",
           "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "데이터기반비즈니스컴퓨팅",
-          "code": "CLT0983",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "빅데이터활용비즈니스의사결정",
-          "code": "CLT0984",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 0,
-          "reqCategory": "전선",
-          "title": "경영학원론",
-          "code": "BUS1001",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 0,
-          "reqCategory": "전선",
-          "title": "회계원리",
-          "code": "BUS1002",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "경영통계",
-          "code": "BUS2001",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "중급회계1",
-          "code": "BUS2004",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "조직행동론",
-          "code": "BUS2012",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "민법입문",
-          "code": "BUS2027",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "지속가능기업가치와ESG프로젝트",
-          "code": "BUS9115",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "재무관리",
-          "code": "BUS2017",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "마케팅관리론",
-          "code": "BUS2018",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "기업법",
-          "code": "BUS2021",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "글로벌경영론",
-          "code": "BUS2035",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "인적자원관리",
-          "code": "BUS3011",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "사회적기업가정신실습",
-          "code": "BUS9072",
-          "credits": 3
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://biz.jnu.ac.kr/biz/16365/subview.do"
   ]
 }

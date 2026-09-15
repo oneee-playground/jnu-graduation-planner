@@ -17,9 +17,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://fn.jnu.ac.kr/fn/11315/subview.do"
-      ],
       "curriculum": [
         {
           "year": 2,
@@ -340,86 +337,6 @@
           "title": "식품가공및물성실험",
           "code": "FDN8015",
           "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반화학1",
-          "code": "CLT0084",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반생물1",
-          "code": "CLT0097",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "조리원리",
-          "code": "FDN2022",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "현대인의영양",
-          "code": "FDN8008",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "식품학",
-          "code": "NNF7002",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "식품위생학",
-          "code": "FDN2003",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "식생활과문화",
-          "code": "FDN2013",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "기초영양학",
-          "code": "FDN7001",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "식품재료학",
-          "code": "FDN8009",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "인체생리학",
-          "code": "MED1010",
-          "credits": 3
         }
       ]
     },
@@ -438,9 +355,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://fn.jnu.ac.kr/fn/11316/subview.do"
-      ],
       "curriculum": [
         {
           "year": 2,
@@ -769,91 +683,8 @@
           "title": "환경대응영양관리",
           "code": "FDN8032",
           "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반화학1",
-          "code": "CLT0084",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반생물1",
-          "code": "CLT0097",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "조리원리",
-          "code": "FDN2022",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "현대인의영양",
-          "code": "FDN8008",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "식품학",
-          "code": "NNF7002",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "식품위생학",
-          "code": "FDN2003",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "식생활과문화",
-          "code": "FDN2013",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "기초영양학",
-          "code": "FDN7001",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "식품재료학",
-          "code": "FDN8009",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "인체생리학",
-          "code": "MED1010",
-          "credits": 3
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://fn.jnu.ac.kr/fn/11314/subview.do"
   ]
 }

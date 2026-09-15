@@ -1,6 +1,6 @@
 {
-  "id": "지식재산기술융합",
-  "displayName": "지식재산기술융합",
+  "id": "지식재산기술융합연계전공",
+  "displayName": "지식재산기술융합연계전공",
   "defaultThresholds": {
     "genReq": 0,
     "genElec": 0,
@@ -14,14 +14,11 @@
     "secondMajor": 48,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
-  ],
   "courses": [
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공정계산1",
       "code": "CHE1001",
       "credits": 3
@@ -29,7 +26,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "이동조작1",
       "code": "CHE2001",
       "credits": 3
@@ -37,7 +34,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "MATLAB프로그래밍",
       "code": "CHE2030",
       "credits": 3
@@ -45,7 +42,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "무기화학",
       "code": "CHE3049",
       "credits": 3
@@ -53,7 +50,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리화학1",
       "code": "CHM2001",
       "credits": 3
@@ -61,7 +58,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "최적화프로그래밍",
       "code": "CIS7022",
       "credits": 3
@@ -69,7 +66,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "회로이론",
       "code": "ECE1003",
       "credits": 3
@@ -77,7 +74,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공업수학",
       "code": "ENG1001",
       "credits": 3
@@ -85,7 +82,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공업수학1",
       "code": "ENG1002",
       "credits": 3
@@ -93,7 +90,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "유기화학1",
       "code": "FST2010",
       "credits": 3
@@ -101,7 +98,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기자기학",
       "code": "PHY7009",
       "credits": 3
@@ -109,7 +106,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공정계산2",
       "code": "CHE1002",
       "credits": 3
@@ -117,7 +114,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "통신이론",
       "code": "ECE3029",
       "credits": 3
@@ -125,7 +122,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디지털공학",
       "code": "ECE7002",
       "credits": 3
@@ -133,7 +130,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기초마이크로프로세서",
       "code": "ECE7012",
       "credits": 3
@@ -141,7 +138,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "선행기술조사방법",
       "code": "IPT0001",
       "credits": 3
@@ -149,7 +146,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "지식재산기반연구개발",
       "code": "IPT0002",
       "credits": 3
@@ -157,7 +154,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "수치해석및실습",
       "code": "MTH3019",
       "credits": 3
@@ -165,7 +162,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반응공학",
       "code": "ACH3008",
       "credits": 3
@@ -173,7 +170,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "분리공정",
       "code": "ACH3023",
       "credits": 3
@@ -181,7 +178,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공정제어",
       "code": "ACH3025",
       "credits": 3
@@ -189,7 +186,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "석유화학공업",
       "code": "ACH4028",
       "credits": 3
@@ -197,7 +194,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "연소및방폭공학",
       "code": "CHE3095",
       "credits": 3
@@ -205,7 +202,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전자회로및실험1",
       "code": "ECE7005",
       "credits": 3
@@ -213,7 +210,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "무선공학",
       "code": "ECE8002",
       "credits": 3
@@ -221,7 +218,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전자장",
       "code": "ECE8006",
       "credits": 3
@@ -229,7 +226,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "컴퓨터통신및네트워크",
       "code": "ECE8020",
       "credits": 3
@@ -237,7 +234,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "화공안전공학",
       "code": "ACH4029",
       "credits": 3
@@ -245,7 +242,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "고분자화학",
       "code": "CHE2009",
       "credits": 3
@@ -253,7 +250,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기화학",
       "code": "CHE3015",
       "credits": 3
@@ -261,7 +258,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "환경안전전과정평가",
       "code": "CHE9044",
       "credits": 3
@@ -269,7 +266,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "초고주파공학",
       "code": "ECE3011",
       "credits": 3
@@ -277,7 +274,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "신호처리학",
       "code": "ECE8003",
       "credits": 3
@@ -285,7 +282,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "통신회로설계및실험",
       "code": "ECE8008",
       "credits": 3
@@ -293,7 +290,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "기술가치평가",
       "code": "IPT0003",
       "credits": 3
@@ -301,7 +298,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "에너지공학",
       "code": "CHE3013",
       "credits": 3
@@ -309,7 +306,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "화학공정설계",
       "code": "CHE4016",
       "credits": 3
@@ -317,7 +314,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "플랜트안전설비",
       "code": "CHE4119",
       "credits": 3
@@ -325,7 +322,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "특허기반R&D",
       "code": "CHE4121",
       "credits": 3
@@ -333,7 +330,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "화학공학종합설계",
       "code": "CHE9046",
       "credits": 3
@@ -341,7 +338,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "안테나공학",
       "code": "ECE4005",
       "credits": 3
@@ -349,7 +346,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지식재산기반기술융합설계",
       "code": "IPT0004",
       "credits": 3
@@ -357,7 +354,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "음향공학",
       "code": "MAE4054",
       "credits": 3
@@ -365,7 +362,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기술경영과창업",
       "code": "CHE3086",
       "credits": 3
@@ -373,7 +370,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "공정위험성평가",
       "code": "CHE4118",
       "credits": 3
@@ -381,7 +378,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산업안전법규",
       "code": "CHE4122",
       "credits": 3

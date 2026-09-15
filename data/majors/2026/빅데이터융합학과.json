@@ -14,9 +14,6 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
-  "curriculumUrls": [
-    "https://bigdata.jnu.ac.kr/bigdata/467/subview.do"
-  ],
   "courses": [
     {
       "year": 0,
@@ -334,7 +331,7 @@
       "year": 4,
       "term": 1,
       "reqCategory": "전선",
-      "title": "빅데이터 캡스톤 디자인",
+      "title": "빅데이터캡스톤디자인",
       "code": "STT9006",
       "credits": 3
     },

@@ -17,7 +17,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [],
       "curriculum": [
         {
           "year": 0,
@@ -36,59 +35,19 @@
           "credits": 5
         },
         {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "수학1",
-          "code": "CLT0082",
+          "year": 0,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "학부연구2",
+          "code": "MAE9051",
           "credits": 3
         },
         {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반화학1",
-          "code": "CLT0084",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "화학실험1",
-          "code": "CLT0089",
-          "credits": 1
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반물리1",
-          "code": "CLT0095",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반물리실험1",
-          "code": "CLT0510",
-          "credits": 1
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "진로설계와자기이해",
-          "code": "CLT0771",
-          "credits": 2
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "성찰과소통을위한글쓰기",
-          "code": "CLT0888",
+          "year": 0,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "기계공학심화설계",
+          "code": "MAE9054",
           "credits": 3
         },
         {
@@ -97,38 +56,6 @@
           "reqCategory": "전선",
           "title": "기계제도",
           "code": "MAE9019",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "수학2",
-          "code": "CLT0083",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "일반물리2",
-          "code": "CLT0096",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "일반물리실험2",
-          "code": "CLT0511",
-          "credits": 1
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "C프로그래밍",
-          "code": "CLT0672",
           "credits": 3
         },
         {
@@ -255,24 +182,8 @@
           "year": 3,
           "term": 1,
           "reqCategory": "전선",
-          "title": "계측공학",
-          "code": "ENG3001",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
           "title": "연소공학",
           "code": "ENV2009",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "CAD/CAM및실습",
-          "code": "IDE4003",
           "credits": 3
         },
         {
@@ -310,49 +221,9 @@
         {
           "year": 3,
           "term": 1,
-          "reqCategory": "전선",
-          "title": "시스템공학및신호처리",
-          "code": "MAE9018",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
           "reqCategory": "전필",
           "title": "기계공학실험",
           "code": "MAE9028",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "기계공학을위한머신러닝",
-          "code": "MAE9030",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "진동공학",
-          "code": "MSE9025",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "기초통계학",
-          "code": "CLT0933",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "제어공학",
-          "code": "ECE3036",
           "credits": 3
         },
         {
@@ -361,14 +232,6 @@
           "reqCategory": "전선",
           "title": "응용열전달",
           "code": "MAE3035",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "지능형자동차",
-          "code": "MAE3036",
           "credits": 3
         },
         {
@@ -391,46 +254,6 @@
           "year": 3,
           "term": 2,
           "reqCategory": "전선",
-          "title": "메카트로닉스",
-          "code": "MAE9029",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "기계시스템설계",
-          "code": "MAE9035",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "기계공학복합재료",
-          "code": "MAE9038",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "광기술공학",
-          "code": "MAE9039",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "응용동역학",
-          "code": "MAE9046",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
           "title": "첨단동력공학",
           "code": "MAE9047",
           "credits": 3
@@ -439,40 +262,8 @@
           "year": 3,
           "term": 2,
           "reqCategory": "전선",
-          "title": "인공지능기계시스템",
-          "code": "MAE9049",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
           "title": "기계공학설계",
           "code": "MAE9052",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "로봇공학",
-          "code": "MAE4019",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "차량동역학및제어",
-          "code": "MAE9014",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "스마트제조공학",
-          "code": "MAE9032",
           "credits": 3
         },
         {
@@ -535,22 +326,6 @@
           "year": 4,
           "term": 2,
           "reqCategory": "전선",
-          "title": "용접공학",
-          "code": "MAE4068",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "MEMS개론",
-          "code": "MAE9020",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
           "title": "압축성유동",
           "code": "MAE9024",
           "credits": 3
@@ -561,38 +336,6 @@
           "reqCategory": "전선",
           "title": "기계공학특론",
           "code": "MAE9037",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "응용로봇시스템",
-          "code": "MAE9043",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "전산역학개론",
-          "code": "MAE9045",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "학부연구2",
-          "code": "MAE9051",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "기계공학심화설계",
-          "code": "MAE9054",
           "credits": 3
         }
       ]
@@ -612,7 +355,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [],
       "curriculum": [
         {
           "year": 0,
@@ -633,97 +375,9 @@
         {
           "year": 1,
           "term": 1,
-          "reqCategory": "교필",
-          "title": "수학1",
-          "code": "CLT0082",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반화학1",
-          "code": "CLT0084",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "화학실험1",
-          "code": "CLT0089",
-          "credits": 1
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반물리1",
-          "code": "CLT0095",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반물리실험1",
-          "code": "CLT0510",
-          "credits": 1
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "진로설계와자기이해",
-          "code": "CLT0771",
-          "credits": 2
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "성찰과소통을위한글쓰기",
-          "code": "CLT0888",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
           "reqCategory": "전선",
           "title": "기계제도",
           "code": "MAE9019",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "수학2",
-          "code": "CLT0083",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "일반물리2",
-          "code": "CLT0096",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "일반물리실험2",
-          "code": "CLT0511",
-          "credits": 1
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "C프로그래밍",
-          "code": "CLT0672",
           "credits": 3
         },
         {
@@ -850,54 +504,6 @@
           "year": 3,
           "term": 1,
           "reqCategory": "전선",
-          "title": "계측공학",
-          "code": "ENG3001",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "연소공학",
-          "code": "ENV2009",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "CAD/CAM및실습",
-          "code": "IDE4003",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "응용유체역학",
-          "code": "MAE3027",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "열전달",
-          "code": "MAE3033",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "신재생에너지",
-          "code": "MAE4074",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
           "title": "기계요소설계",
           "code": "MAE8005",
           "credits": 3
@@ -937,25 +543,9 @@
         {
           "year": 3,
           "term": 2,
-          "reqCategory": "교필",
-          "title": "기초통계학",
-          "code": "CLT0933",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
           "reqCategory": "전선",
           "title": "제어공학",
           "code": "ECE3036",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "응용열전달",
-          "code": "MAE3035",
           "credits": 3
         },
         {
@@ -970,22 +560,6 @@
           "year": 3,
           "term": 2,
           "reqCategory": "전선",
-          "title": "유체기계",
-          "code": "MAE4009",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "공기조화및냉동",
-          "code": "MAE4059",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
           "title": "메카트로닉스",
           "code": "MAE9029",
           "credits": 3
@@ -994,40 +568,8 @@
           "year": 3,
           "term": 2,
           "reqCategory": "전선",
-          "title": "기계시스템설계",
-          "code": "MAE9035",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "기계공학복합재료",
-          "code": "MAE9038",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "광기술공학",
-          "code": "MAE9039",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
           "title": "응용동역학",
           "code": "MAE9046",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "첨단동력공학",
-          "code": "MAE9047",
           "credits": 3
         },
         {
@@ -1066,38 +608,6 @@
           "year": 4,
           "term": 1,
           "reqCategory": "전선",
-          "title": "스마트제조공학",
-          "code": "MAE9032",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "전기자동차",
-          "code": "MAE9033",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "인공지능열유체시스템",
-          "code": "MAE9034",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "환경기계공학",
-          "code": "MAE9041",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
           "title": "학부연구1",
           "code": "MAE9050",
           "credits": 3
@@ -1122,38 +632,6 @@
           "year": 4,
           "term": 2,
           "reqCategory": "전선",
-          "title": "연료전지자동차",
-          "code": "MAE4064",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "용접공학",
-          "code": "MAE4068",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "MEMS개론",
-          "code": "MAE9020",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "압축성유동",
-          "code": "MAE9024",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
           "title": "기계공학특론",
           "code": "MAE9037",
           "credits": 3
@@ -1164,14 +642,6 @@
           "reqCategory": "전선",
           "title": "응용로봇시스템",
           "code": "MAE9043",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "전산역학개론",
-          "code": "MAE9045",
           "credits": 3
         },
         {
@@ -1207,7 +677,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [],
       "curriculum": [
         {
           "year": 0,
@@ -1228,97 +697,9 @@
         {
           "year": 1,
           "term": 1,
-          "reqCategory": "교필",
-          "title": "수학1",
-          "code": "CLT0082",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반화학1",
-          "code": "CLT0084",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "화학실험1",
-          "code": "CLT0089",
-          "credits": 1
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반물리1",
-          "code": "CLT0095",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "일반물리실험1",
-          "code": "CLT0510",
-          "credits": 1
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "진로설계와자기이해",
-          "code": "CLT0771",
-          "credits": 2
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "교필",
-          "title": "성찰과소통을위한글쓰기",
-          "code": "CLT0888",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
           "reqCategory": "전선",
           "title": "기계제도",
           "code": "MAE9019",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "수학2",
-          "code": "CLT0083",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "일반물리2",
-          "code": "CLT0096",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "일반물리실험2",
-          "code": "CLT0511",
-          "credits": 1
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "C프로그래밍",
-          "code": "CLT0672",
           "credits": 3
         },
         {
@@ -1453,40 +834,8 @@
           "year": 3,
           "term": 1,
           "reqCategory": "전선",
-          "title": "연소공학",
-          "code": "ENV2009",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
           "title": "CAD/CAM및실습",
           "code": "IDE4003",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "응용유체역학",
-          "code": "MAE3027",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "열전달",
-          "code": "MAE3033",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "신재생에너지",
-          "code": "MAE4074",
           "credits": 3
         },
         {
@@ -1500,89 +849,9 @@
         {
           "year": 3,
           "term": 1,
-          "reqCategory": "전선",
-          "title": "시스템공학및신호처리",
-          "code": "MAE9018",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
           "reqCategory": "전필",
           "title": "기계공학실험",
           "code": "MAE9028",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "기계공학을위한머신러닝",
-          "code": "MAE9030",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "진동공학",
-          "code": "MSE9025",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "교필",
-          "title": "기초통계학",
-          "code": "CLT0933",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "제어공학",
-          "code": "ECE3036",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "응용열전달",
-          "code": "MAE3035",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "지능형자동차",
-          "code": "MAE3036",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "유체기계",
-          "code": "MAE4009",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "공기조화및냉동",
-          "code": "MAE4059",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "메카트로닉스",
-          "code": "MAE9029",
           "credits": 3
         },
         {
@@ -1613,30 +882,6 @@
           "year": 3,
           "term": 2,
           "reqCategory": "전선",
-          "title": "응용동역학",
-          "code": "MAE9046",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "첨단동력공학",
-          "code": "MAE9047",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "인공지능기계시스템",
-          "code": "MAE9049",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
           "title": "기계공학설계",
           "code": "MAE9052",
           "credits": 3
@@ -1645,48 +890,8 @@
           "year": 4,
           "term": 1,
           "reqCategory": "전선",
-          "title": "로봇공학",
-          "code": "MAE4019",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "차량동역학및제어",
-          "code": "MAE9014",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
           "title": "스마트제조공학",
           "code": "MAE9032",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "전기자동차",
-          "code": "MAE9033",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "인공지능열유체시스템",
-          "code": "MAE9034",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "환경기계공학",
-          "code": "MAE9041",
           "credits": 3
         },
         {
@@ -1717,14 +922,6 @@
           "year": 4,
           "term": 2,
           "reqCategory": "전선",
-          "title": "연료전지자동차",
-          "code": "MAE4064",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
           "title": "용접공학",
           "code": "MAE4068",
           "credits": 3
@@ -1741,24 +938,8 @@
           "year": 4,
           "term": 2,
           "reqCategory": "전선",
-          "title": "압축성유동",
-          "code": "MAE9024",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
           "title": "기계공학특론",
           "code": "MAE9037",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "응용로봇시스템",
-          "code": "MAE9043",
           "credits": 3
         },
         {
@@ -1787,8 +968,5 @@
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://mech.jnu.ac.kr/mech/16766/subview.do"
   ]
 }

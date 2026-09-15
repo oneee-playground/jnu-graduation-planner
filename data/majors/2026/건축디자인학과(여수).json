@@ -14,12 +14,11 @@
     "secondMajor": 130,
     "minorCredits": 112
   },
-  "curriculumUrls": ["https://adcnu.jnu.ac.kr/include/course"],
   "courses": [
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "논리학",
       "code": "CLT0591",
       "credits": 3
@@ -27,7 +26,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "생활영어1",
       "code": "CLT0666",
       "credits": 3
@@ -35,7 +34,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "미디어와사회",
       "code": "CLT0750",
       "credits": 3
@@ -43,7 +42,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "도시와문화예술",
       "code": "CLT0793",
       "credits": 3
@@ -51,7 +50,7 @@
     {
       "year": 0,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "예술감성과미학",
       "code": "CLT0828",
       "credits": 3
@@ -91,7 +90,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -387,7 +386,7 @@
     {
       "year": 5,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "건축설계9",
       "code": "ARC9115",
       "credits": 6
@@ -395,7 +394,7 @@
     {
       "year": 5,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전필",
       "title": "건축설계10",
       "code": "ARC5022",
       "credits": 4

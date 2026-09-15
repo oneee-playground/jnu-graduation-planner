@@ -14,9 +14,6 @@
     "secondMajor": 0,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://rbe.jnu.ac.kr/rbe/4863/subview.do"
-  ],
   "courses": [
     {
       "year": 0,
@@ -24,7 +21,8 @@
       "reqCategory": "전선",
       "title": "지역시스템공학현장실습1",
       "code": "AGE4043",
-      "credits": 2
+      "credits": 2,
+      "note": "공통"
     },
     {
       "year": 1,
@@ -32,7 +30,8 @@
       "reqCategory": "전선",
       "title": "지역시스템산학협동세미나",
       "code": "AGE2022",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 1,
@@ -40,7 +39,8 @@
       "reqCategory": "교필",
       "title": "수학1",
       "code": "CLT0082",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 1,
@@ -48,7 +48,8 @@
       "reqCategory": "교필",
       "title": "일반화학1",
       "code": "CLT0084",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 1,
@@ -56,7 +57,8 @@
       "reqCategory": "교필",
       "title": "일반물리1",
       "code": "CLT0095",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 1,
@@ -64,7 +66,8 @@
       "reqCategory": "전선",
       "title": "응용소프트웨어공학및실습",
       "code": "AGE4083",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 1,
@@ -72,7 +75,8 @@
       "reqCategory": "교필",
       "title": "기초영어",
       "code": "CLT0592",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 1,
@@ -80,7 +84,8 @@
       "reqCategory": "교필",
       "title": "과학기술글쓰기",
       "code": "CLT0894",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 1,
@@ -88,7 +93,8 @@
       "reqCategory": "전선",
       "title": "공학수학",
       "code": "ENG2005",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -96,7 +102,8 @@
       "reqCategory": "전선",
       "title": "유체역학",
       "code": "ACH2006",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -104,7 +111,8 @@
       "reqCategory": "전선",
       "title": "지역시스템CAD실습",
       "code": "AGE1005",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -112,7 +120,8 @@
       "reqCategory": "전선",
       "title": "응용해석학",
       "code": "AGE2001",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -120,7 +129,8 @@
       "reqCategory": "전선",
       "title": "정역학",
       "code": "AGE2002",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -128,7 +138,8 @@
       "reqCategory": "전선",
       "title": "응용분석화학",
       "code": "AGE2016",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -136,7 +147,8 @@
       "reqCategory": "전선",
       "title": "기후지능정보통계분석",
       "code": "AGE4065",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -144,7 +156,8 @@
       "reqCategory": "전선",
       "title": "수리학",
       "code": "AGE2008",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -152,7 +165,8 @@
       "reqCategory": "전선",
       "title": "건설재료학",
       "code": "AGE2009",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -160,7 +174,8 @@
       "reqCategory": "전선",
       "title": "응용측량학및실습",
       "code": "AGE2010",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -168,7 +183,8 @@
       "reqCategory": "전선",
       "title": "토양환경학",
       "code": "AGE2017",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -176,7 +192,8 @@
       "reqCategory": "전선",
       "title": "지역시스템공학영어",
       "code": "AGE2019",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -184,7 +201,8 @@
       "reqCategory": "전선",
       "title": "농촌관광학",
       "code": "AGE4030",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 2,
@@ -192,7 +210,8 @@
       "reqCategory": "전선",
       "title": "재료역학",
       "code": "ENG2003",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -200,7 +219,8 @@
       "reqCategory": "전필",
       "title": "응용역학",
       "code": "AGE3007",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -208,7 +228,8 @@
       "reqCategory": "전선",
       "title": "철근콘크리트1",
       "code": "AGE3017",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -216,7 +237,8 @@
       "reqCategory": "전선",
       "title": "환경수문학",
       "code": "AGE3029",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -224,7 +246,8 @@
       "reqCategory": "전선",
       "title": "토질역학및실습1",
       "code": "AGE3036",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -232,7 +255,8 @@
       "reqCategory": "전선",
       "title": "환경오염분석및실험",
       "code": "AGE3043",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -240,7 +264,8 @@
       "reqCategory": "전필",
       "title": "공간정보분석및실습",
       "code": "AGE4066",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -248,7 +273,8 @@
       "reqCategory": "전선",
       "title": "기후생태공학",
       "code": "AGE4089",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -256,7 +282,8 @@
       "reqCategory": "전선",
       "title": "건설기계및시공학",
       "code": "AGE3016",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -264,7 +291,8 @@
       "reqCategory": "전선",
       "title": "지역상하수공학",
       "code": "AGE3031",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -272,7 +300,8 @@
       "reqCategory": "전필",
       "title": "관개배수공학",
       "code": "AGE3033",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -280,7 +309,8 @@
       "reqCategory": "전필",
       "title": "토질역학및실습2",
       "code": "AGE3037",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -288,7 +318,8 @@
       "reqCategory": "전선",
       "title": "철근콘크리트2",
       "code": "AGE4012",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -296,7 +327,8 @@
       "reqCategory": "전선",
       "title": "농촌수질공학",
       "code": "AGE4091",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 3,
@@ -304,7 +336,8 @@
       "reqCategory": "전선",
       "title": "토양복원공학",
       "code": "AGE4092",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -312,7 +345,8 @@
       "reqCategory": "전필",
       "title": "농업환경생태학",
       "code": "AGE3030",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -320,7 +354,8 @@
       "reqCategory": "전선",
       "title": "농촌계획학",
       "code": "AGE4009",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -328,7 +363,8 @@
       "reqCategory": "전선",
       "title": "기초공학",
       "code": "AGE4010",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -336,7 +372,8 @@
       "reqCategory": "전선",
       "title": "농촌인프라설계",
       "code": "AGE4029",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -344,7 +381,8 @@
       "reqCategory": "전선",
       "title": "농업수리시스템설계",
       "code": "AGE4084",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -352,7 +390,8 @@
       "reqCategory": "전선",
       "title": "지역시스템공학현장실습",
       "code": "AGE4086",
-      "credits": 2
+      "credits": 2,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -360,7 +399,8 @@
       "reqCategory": "전선",
       "title": "기후변화농업환경공학및실습",
       "code": "AGE4090",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -368,7 +408,8 @@
       "reqCategory": "전선",
       "title": "농촌토지이용계획",
       "code": "AGE3034",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -376,7 +417,8 @@
       "reqCategory": "전선",
       "title": "농업시설학",
       "code": "AGE4015",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -384,7 +426,8 @@
       "reqCategory": "전선",
       "title": "농촌도로공학",
       "code": "AGE4017",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -392,7 +435,8 @@
       "reqCategory": "전선",
       "title": "지역시스템공학연구종합설계",
       "code": "AGE4044",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -400,7 +444,8 @@
       "reqCategory": "전선",
       "title": "농업대기환경개론",
       "code": "AGE4085",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     },
     {
       "year": 4,
@@ -408,7 +453,8 @@
       "reqCategory": "전선",
       "title": "기후에너지방재공학",
       "code": "AGE4088",
-      "credits": 3
+      "credits": 3,
+      "note": "공통"
     }
   ]
 }

@@ -17,7 +17,6 @@
         "secondMajor": 39,
         "minorCredits": 21
       },
-      "curriculumUrls": [],
       "curriculum": [
         {
           "year": 1,
@@ -356,7 +355,6 @@
         "secondMajor": 39,
         "minorCredits": 21
       },
-      "curriculumUrls": [],
       "curriculum": [
         {
           "year": 1,
@@ -695,7 +693,6 @@
         "secondMajor": 39,
         "minorCredits": 21
       },
-      "curriculumUrls": [],
       "curriculum": [
         {
           "year": 1,
@@ -1019,8 +1016,5 @@
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://english.jnu.ac.kr/english/930/subview.do"
   ]
 }

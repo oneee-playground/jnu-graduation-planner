@@ -1,6 +1,6 @@
 {
-  "id": "문화유산학",
-  "displayName": "문화유산학",
+  "id": "문화유산학연계전공",
+  "displayName": "문화유산학연계전공",
   "defaultThresholds": {
     "genReq": 0,
     "genElec": 0,
@@ -14,14 +14,11 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "문화유산의이해",
       "code": "HIS1001",
       "credits": 3
@@ -29,7 +26,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국선사고고학",
       "code": "ANP2001",
       "credits": 3
@@ -37,7 +34,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "고고학연구법",
       "code": "ANP2019",
       "credits": 3
@@ -45,7 +42,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "서양건축사",
       "code": "ARC2026",
       "credits": 3
@@ -53,7 +50,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국미술사",
       "code": "FNA3002",
       "credits": 3
@@ -61,7 +58,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "동양고대사",
       "code": "HIS2002",
       "credits": 3
@@ -69,7 +66,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국근세사",
       "code": "HIS2005",
       "credits": 3
@@ -77,7 +74,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국고대사",
       "code": "HIS3005",
       "credits": 3
@@ -85,7 +82,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국중세사",
       "code": "HIS3007",
       "credits": 3
@@ -93,7 +90,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "동북아시아고고학",
       "code": "ANP4026",
       "credits": 3
@@ -101,7 +98,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한문문학교육",
       "code": "EKL8025",
       "credits": 3
@@ -109,7 +106,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "역사자료해설2",
       "code": "HIS3019",
       "credits": 3
@@ -117,7 +114,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국사의쟁점",
       "code": "HIS3028",
       "credits": 3
@@ -125,7 +122,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국건축사",
       "code": "ARC3003",
       "credits": 3
@@ -133,7 +130,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "구비문학교육",
       "code": "EKL8023",
       "credits": 3
@@ -141,7 +138,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "동양미술사",
       "code": "FNA3011",
       "credits": 3
@@ -149,7 +146,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "향가여요교육론",
       "code": "EKL4007",
       "credits": 3
@@ -157,7 +154,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "한국문화예술사",
       "code": "HIS4018",
       "credits": 3
@@ -165,7 +162,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지방사연구법",
       "code": "HIS4035",
       "credits": 3

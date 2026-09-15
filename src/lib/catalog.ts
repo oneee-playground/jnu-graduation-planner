@@ -39,8 +39,6 @@ export interface MajorTrack {
    * 담으며, 선택된 트랙의 {@link MajorTrack.curriculum}이 곧 해당 전공의 과목 목록이 된다.
    */
   curriculum?: CatalogCourse[];
-  /** 이 트랙 교육과정의 출처 URL(들). Display/추적용. */
-  curriculumUrls?: string[];
 }
 
 /** One selectable major catalog (JSON file under website/data/majors/). */
@@ -55,8 +53,6 @@ export interface MajorCatalog {
    * 직접 담으므로 이 필드가 없어도 된다.
    */
   defaultThresholds?: MajorThresholds;
-  /** 교육과정 출처 URL(들). Display/추적용. */
-  curriculumUrls?: string[];
   /**
    * 세부전공 목록. Present only for a 학부 (division with self-selected tracks,
    * 전공자율선택제); omit or empty for a single 학과. 각 트랙은 자신의 교육과정
@@ -70,6 +66,12 @@ export interface MajorCatalog {
    * 선택할 수 있고, 부/복수/연계 행의 드롭다운에는 나타나지 않는다.
    */
   noSecondMajor?: boolean;
+  /**
+   * 부전공으로만 이수 가능한 전공이면 true(예: 양자보안차세대통신융합전공 — 부전공
+   * 전용). {@link noSecondMajor}의 반대: 주전공·복수전공·연계전공 드롭다운에서는 제외되고
+   * 부전공 행의 드롭다운에만 나타난다.
+   */
+  minorOnly?: boolean;
   /**
    * 교육과정 course list. 단일 학과(비트랙) 카탈로그에서만 사용한다. 학부(track)
    * 카탈로그는 과목을 트랙별 {@link MajorTrack.curriculum}에 담으므로 생략된다.
@@ -86,6 +88,9 @@ export interface CatalogIndexEntry {
   /** Mirrors {@link MajorCatalog.noSecondMajor} so the UI can filter the
    * 부/복수/연계 dropdown without fetching each catalog. */
   noSecondMajor?: boolean;
+  /** Mirrors {@link MajorCatalog.minorOnly} so the UI can restrict the catalog
+   * to the 부전공 dropdown only, without fetching each catalog. */
+  minorOnly?: boolean;
 }
 
 /** Validates the shape of a parsed catalog object, throwing on malformation. */
@@ -135,6 +140,14 @@ export function assertCatalog(value: unknown, source: string): MajorCatalog {
   if (c.noSecondMajor !== undefined && typeof c.noSecondMajor !== 'boolean') {
     throw new Error(
       `Malformed catalog (${source}): noSecondMajor must be boolean`,
+    );
+  }
+  if (c.minorOnly !== undefined && typeof c.minorOnly !== 'boolean') {
+    throw new Error(`Malformed catalog (${source}): minorOnly must be boolean`);
+  }
+  if (c.noSecondMajor && c.minorOnly) {
+    throw new Error(
+      `Malformed catalog (${source}): noSecondMajor and minorOnly are mutually exclusive`,
     );
   }
   return c as MajorCatalog;

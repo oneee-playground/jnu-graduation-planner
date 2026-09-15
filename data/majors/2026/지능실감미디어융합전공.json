@@ -14,24 +14,13 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://cvg.jnu.ac.kr/cvg/3640/subview.do"
-  ],
   "courses": [
     {
       "year": 0,
       "term": 0,
       "reqCategory": "교필",
-      "title": "일반물리1",
-      "code": "CLT0095",
-      "credits": 3
-    },
-    {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교필",
-      "title": "생활영어1",
-      "code": "CLT0666",
+      "title": "공학을위한컴퓨터과학적사고",
+      "code": "CLT0868",
       "credits": 3
     },
     {
@@ -43,64 +32,16 @@
       "credits": 3
     },
     {
-      "year": 0,
-      "term": 0,
-      "reqCategory": "교필",
-      "title": "인공지능기초",
-      "code": "CLT0961",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "응용해석학",
-      "code": "AGE2001",
-      "credits": 3
-    },
-    {
       "year": 2,
       "term": 1,
       "reqCategory": "전선",
-      "title": "논리회로",
-      "code": "ECE2010",
+      "title": "미디어융합콘텐츠디자인",
+      "code": "CDS0081",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "전선",
-      "title": "공학수학1",
-      "code": "ENG1003",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "기구학",
-      "code": "MAE2007",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "전기및전자공학개론",
-      "code": "MAE3019",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "기계제도",
-      "code": "MAE9019",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 2,
       "reqCategory": "전필",
       "title": "C프로그래밍기초및실습",
       "code": "CIS1010",
@@ -108,42 +49,98 @@
     },
     {
       "year": 2,
-      "term": 2,
+      "term": 1,
       "reqCategory": "전선",
-      "title": "공학수학2",
-      "code": "ENG2004",
+      "title": "소셜데이터분석및시각화",
+      "code": "DSC0002",
       "credits": 3
     },
     {
       "year": 2,
-      "term": 2,
+      "term": 1,
       "reqCategory": "전선",
-      "title": "객체지향프로그래밍",
-      "code": "IDE2001",
+      "title": "선형대수학",
+      "code": "ECE2011",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "자료구조와알고리즘",
+      "code": "IIM0019",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "실감미디어융합",
+      "code": "MTC0002",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "JAVA프로그래밍및실습",
+      "code": "STT3019",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전필",
-      "title": "동역학",
-      "code": "MAE2012",
+      "title": "인공지능",
+      "code": "CIS3003",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전선",
-      "title": "메카트로닉스",
-      "code": "MAE9029",
+      "title": "디지털미디어와사회",
+      "code": "COM4027",
       "credits": 3
     },
     {
-      "year": 3,
-      "term": 1,
+      "year": 2,
+      "term": 2,
       "reqCategory": "전선",
-      "title": "바이오시스템모델링및실습",
-      "code": "BSE0007",
+      "title": "휴먼미디어상호작용",
+      "code": "MTC0001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "역사문화자원의이해",
+      "code": "MTC0004",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전필",
+      "title": "가상증강현실",
+      "code": "MTC0005",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "오픈소스소프트웨어",
+      "code": "SAI0003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "파이썬프로그래밍및실습",
+      "code": "SAI0030",
       "credits": 3
     },
     {
@@ -158,56 +155,48 @@
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "계측공학",
-      "code": "ENG3001",
+      "title": "역사문화리소스기획",
+      "code": "MTC0006",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "지식공학",
-      "code": "IDE3026",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "로봇공학",
-      "code": "MAE4019",
+      "title": "XR프로그래밍",
+      "code": "MTC0007",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "시스템공학및신호처리",
-      "code": "MAE9018",
+      "title": "미디어스토리텔링",
+      "code": "MTC0008",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "머신러닝",
-      "code": "ROB0001",
+      "title": "메타버스와가상세계",
+      "code": "MTC0012",
       "credits": 3
     },
     {
       "year": 3,
-      "term": 2,
+      "term": 1,
       "reqCategory": "전선",
-      "title": "바이오시스템로봇공학및실습",
-      "code": "BSE0006",
+      "title": "3D그래픽디자인",
+      "code": "MTC0022",
       "credits": 3
     },
     {
       "year": 3,
-      "term": 2,
+      "term": 1,
       "reqCategory": "전선",
-      "title": "제어공학",
-      "code": "ECE3036",
+      "title": "IoT시스템",
+      "code": "SAI0052",
       "credits": 3
     },
     {
@@ -222,88 +211,136 @@
       "year": 3,
       "term": 2,
       "reqCategory": "전선",
-      "title": "지능형자동차",
-      "code": "MAE3036",
+      "title": "디지털정보서비스와실감미디어",
+      "code": "LIS4048",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
+      "reqCategory": "전선",
+      "title": "xyz메타디자인",
+      "code": "MTC0009",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "인터렉션프로그래밍",
+      "code": "MTC0010",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "게임프로그래밍",
+      "code": "MTC0020",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "데이터과학",
+      "code": "SAI0002",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "영상커뮤니케이션",
+      "code": "COM4012",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "역사문화리소스큐레이션",
+      "code": "MTC0013",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "공간컴퓨팅",
+      "code": "MTC0014",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "실감미디어프로젝트",
+      "code": "MTC0015",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
       "reqCategory": "전필",
-      "title": "로봇공학실습1",
-      "code": "ROB0002",
+      "title": "미디어융합프로젝트(캡스톤디자인)",
+      "code": "MTC0023",
       "credits": 3
     },
     {
       "year": 4,
       "term": 1,
       "reqCategory": "전선",
-      "title": "바이오시스템계측공학",
-      "code": "AGE4082",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "진동공학",
-      "code": "MSE9025",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "로봇공학실습2",
-      "code": "ROB0003",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "마이크로로봇",
-      "code": "ROB0004",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "전선",
-      "title": "로봇프로그래밍",
-      "code": "SAI0010",
+      "title": "게임소프트웨어",
+      "code": "SAI0014",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "MEMS개론",
-      "code": "MAE9020",
+      "title": "모바일응용소프트웨어",
+      "code": "CIS4022",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "응용로봇시스템",
-      "code": "MAE9043",
+      "title": "3D애니메이션",
+      "code": "MMC8012",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "응용마이크로로봇",
-      "code": "ROB0005",
+      "title": "융합미디어기획및제작",
+      "code": "MTC0017",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "지능형소프트로봇",
-      "code": "ROB0006",
+      "title": "실감미디어융합교육",
+      "code": "MTC0018",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "XR융합프로젝트",
+      "code": "MTC0024",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "음성인식",
+      "code": "SAI0027",
       "credits": 3
     }
   ]

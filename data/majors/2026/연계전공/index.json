@@ -1,97 +1,97 @@
 [
   {
-    "id": "국제통상",
-    "displayName": "국제통상",
-    "file": "국제통상.json"
+    "id": "국제통상연계전공",
+    "displayName": "국제통상연계전공",
+    "file": "국제통상연계전공.json"
   },
   {
-    "id": "금융통계",
-    "displayName": "금융통계",
-    "file": "금융통계.json"
+    "id": "금융통계연계전공",
+    "displayName": "금융통계연계전공",
+    "file": "금융통계연계전공.json"
   },
   {
-    "id": "농촌관광",
-    "displayName": "농촌관광",
-    "file": "농촌관광.json"
+    "id": "농촌관광연계전공",
+    "displayName": "농촌관광연계전공",
+    "file": "농촌관광연계전공.json"
   },
   {
-    "id": "대기과학",
-    "displayName": "대기과학",
-    "file": "대기과학.json"
+    "id": "대기과학연계전공",
+    "displayName": "대기과학연계전공",
+    "file": "대기과학연계전공.json"
   },
   {
-    "id": "디지털그린바이오소재",
-    "displayName": "디지털그린바이오소재",
-    "file": "디지털그린바이오소재.json"
+    "id": "디지털그린바이오소재연계전공",
+    "displayName": "디지털그린바이오소재연계전공",
+    "file": "디지털그린바이오소재연계전공.json"
   },
   {
-    "id": "디지털그린바이오시스템",
-    "displayName": "디지털그린바이오시스템",
-    "file": "디지털그린바이오시스템.json"
+    "id": "디지털그린바이오시스템연계전공",
+    "displayName": "디지털그린바이오시스템연계전공",
+    "file": "디지털그린바이오시스템연계전공.json"
   },
   {
-    "id": "문화기획",
-    "displayName": "문화기획",
-    "file": "문화기획.json"
+    "id": "문화기획연계전공",
+    "displayName": "문화기획연계전공",
+    "file": "문화기획연계전공.json"
   },
   {
-    "id": "문화유산학",
-    "displayName": "문화유산학",
-    "file": "문화유산학.json"
+    "id": "문화유산학연계전공",
+    "displayName": "문화유산학연계전공",
+    "file": "문화유산학연계전공.json"
   },
   {
-    "id": "반도체시스템공학",
-    "displayName": "반도체시스템공학",
-    "file": "반도체시스템공학.json"
+    "id": "반도체시스템공학연계전공",
+    "displayName": "반도체시스템공학연계전공",
+    "file": "반도체시스템공학연계전공.json"
   },
   {
-    "id": "빅데이터처리",
-    "displayName": "빅데이터처리",
-    "file": "빅데이터처리.json"
+    "id": "빅데이터처리연계전공",
+    "displayName": "빅데이터처리연계전공",
+    "file": "빅데이터처리연계전공.json"
   },
   {
-    "id": "세무학",
-    "displayName": "세무학",
-    "file": "세무학.json"
+    "id": "세무학연계전공",
+    "displayName": "세무학연계전공",
+    "file": "세무학연계전공.json"
   },
   {
-    "id": "시설경영",
-    "displayName": "시설경영",
-    "file": "시설경영.json"
+    "id": "시설경영연계전공",
+    "displayName": "시설경영연계전공",
+    "file": "시설경영연계전공.json"
   },
   {
-    "id": "아시아문화학",
-    "displayName": "아시아문화학",
-    "file": "아시아문화학.json"
+    "id": "아시아문화학연계전공",
+    "displayName": "아시아문화학연계전공",
+    "file": "아시아문화학연계전공.json"
   },
   {
-    "id": "에너지소재공학",
-    "displayName": "에너지소재공학",
-    "file": "에너지소재공학.json"
+    "id": "에너지소재공학연계전공",
+    "displayName": "에너지소재공학연계전공",
+    "file": "에너지소재공학연계전공.json"
   },
   {
-    "id": "유럽지역학",
-    "displayName": "유럽지역학",
-    "file": "유럽지역학.json"
+    "id": "유럽지역학연계전공",
+    "displayName": "유럽지역학연계전공",
+    "file": "유럽지역학연계전공.json"
   },
   {
-    "id": "인문기반융합",
-    "displayName": "인문기반융합",
-    "file": "인문기반융합.json"
+    "id": "인문기반융합연계전공",
+    "displayName": "인문기반융합연계전공",
+    "file": "인문기반융합연계전공.json"
   },
   {
-    "id": "지식재산기술융합",
-    "displayName": "지식재산기술융합",
-    "file": "지식재산기술융합.json"
+    "id": "지식재산기술융합연계전공",
+    "displayName": "지식재산기술융합연계전공",
+    "file": "지식재산기술융합연계전공.json"
   },
   {
-    "id": "통합과학",
-    "displayName": "통합과학",
-    "file": "통합과학.json"
+    "id": "통합과학연계전공",
+    "displayName": "통합과학연계전공",
+    "file": "통합과학연계전공.json"
   },
   {
-    "id": "통합사회",
-    "displayName": "통합사회",
-    "file": "통합사회.json"
+    "id": "통합사회연계전공",
+    "displayName": "통합사회연계전공",
+    "file": "통합사회연계전공.json"
   }
 ]

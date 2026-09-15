@@ -17,9 +17,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://animalscience.jnu.ac.kr/animalscience/17339/subview.do"
-      ],
       "curriculum": [
         {
           "year": 2,
@@ -340,70 +337,6 @@
           "title": "동물생명과학캡스톤디자인2",
           "code": "ANS4073",
           "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "일반화학1",
-          "code": "CLT0084",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "일반생물1",
-          "code": "CLT0097",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "생활영어1",
-          "code": "CLT0666",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "진로설계와자기이해",
-          "code": "CLT0771",
-          "credits": 2
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "성찰과소통을위한글쓰기",
-          "code": "CLT0888",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "동물생명과학",
-          "code": "ANS1002",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "동물자원학개론",
-          "code": "ANS1003",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "애완동물학",
-          "code": "ANS2006",
-          "credits": 3
         }
       ]
     },
@@ -422,9 +355,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://animalscience.jnu.ac.kr/animalscience/17338/subview.do"
-      ],
       "curriculum": [
         {
           "year": 2,
@@ -729,75 +659,8 @@
           "title": "실험동물학및실습",
           "code": "ANS4095",
           "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "일반화학1",
-          "code": "CLT0084",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "일반생물1",
-          "code": "CLT0097",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "생활영어1",
-          "code": "CLT0666",
-          "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "진로설계와자기이해",
-          "code": "CLT0771",
-          "credits": 2
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "성찰과소통을위한글쓰기",
-          "code": "CLT0888",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "동물생명과학",
-          "code": "ANS1002",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "동물자원학개론",
-          "code": "ANS1003",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "애완동물학",
-          "code": "ANS2006",
-          "credits": 3
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://animalscience.jnu.ac.kr/animalscience/17337/subview.do"
   ]
 }

@@ -14,14 +14,11 @@
     "secondMajor": 48,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://itce.jnu.ac.kr/itce/3330/subview.do"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "수학1",
       "code": "CLT0082",
       "credits": 3
@@ -29,7 +26,7 @@
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반화학1",
       "code": "CLT0084",
       "credits": 3
@@ -165,7 +162,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전기와생활",
       "code": "ITC2022",
       "credits": 3
@@ -357,7 +354,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기술과창업",
       "code": "ITC4012",
       "credits": 3

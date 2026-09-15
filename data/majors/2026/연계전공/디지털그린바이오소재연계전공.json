@@ -1,6 +1,6 @@
 {
-  "id": "디지털그린바이오시스템",
-  "displayName": "디지털그린바이오시스템",
+  "id": "디지털그린바이오소재연계전공",
+  "displayName": "디지털그린바이오소재연계전공",
   "defaultThresholds": {
     "genReq": 0,
     "genElec": 0,
@@ -14,14 +14,11 @@
     "secondMajor": 48,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "첨단농업기계공학의기초",
       "code": "BSE0015",
       "credits": 3
@@ -29,81 +26,81 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
-      "title": "기초화학입문",
-      "code": "AGC4023",
-      "credits": 2
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "생물분석화학",
-      "code": "BST2010",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "미생물학",
-      "code": "CHE3029",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "유기화학",
-      "code": "CHM2008",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "전필",
-      "title": "그린바이오시스템개론",
-      "code": "DGS0001",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 1,
-      "reqCategory": "",
-      "title": "로봇공학입문",
-      "code": "DGS0003",
+      "reqCategory": "전선",
+      "title": "세포생물학1",
+      "code": "BST2001",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
       "reqCategory": "전선",
-      "title": "기본식품생화학",
-      "code": "FST9049",
+      "title": "식물생화학",
+      "code": "CHM1005",
       "credits": 3
     },
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
-      "title": "AI식품공학",
-      "code": "FST9067",
+      "reqCategory": "전선",
+      "title": "분석화학",
+      "code": "CHM2003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "토양과생산환경",
+      "code": "CRP2018",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전필",
+      "title": "그린바이오소재개론",
+      "code": "DGM0001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "그린바이오프로그래밍",
+      "code": "DGM0003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "동물세포공학입문",
+      "code": "GEN4028",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전선",
-      "title": "생물자원에너지학개론",
-      "code": "AGC4027",
+      "title": "농장동물행동복지와스트레스",
+      "code": "ANS4101",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전필",
-      "title": "식품미생물학및실험",
-      "code": "BIO7001",
+      "reqCategory": "전선",
+      "title": "유전학",
+      "code": "BIO2020",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식물생리학",
+      "code": "BIO3046",
       "credits": 3
     },
     {
@@ -117,55 +114,71 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
-      "title": "이동조작",
-      "code": "BST2006",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "분석화학",
-      "code": "CHM2003",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "생화학1",
-      "code": "CHM2005",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "",
-      "title": "초격차푸드테크·애그테크실습",
-      "code": "DGS0004",
-      "credits": 3
-    },
-    {
-      "year": 2,
-      "term": 2,
-      "reqCategory": "전필",
-      "title": "식품발효공학",
-      "code": "FST9046",
+      "reqCategory": "전선",
+      "title": "세포생물학2",
+      "code": "BST2003",
       "credits": 3
     },
     {
       "year": 2,
       "term": 2,
       "reqCategory": "전선",
-      "title": "그린바이오신소재학",
-      "code": "FST9059",
+      "title": "분석화학실험",
+      "code": "CHM8007",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "공예작물학",
+      "code": "CRP2003",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "종자학",
+      "code": "CRP2012",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "기후작물생리학",
+      "code": "CRP3029",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "식물분자생물학개론",
+      "code": "GEN4029",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
+      "title": "생물통계학",
+      "code": "BIO3052",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "분자생물학",
+      "code": "BIO3067",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
       "title": "바이오시스템모델링및실습",
       "code": "BSE0007",
       "credits": 3
@@ -173,7 +186,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "바이오시스템기계설계",
       "code": "BSE0011",
       "credits": 3
@@ -181,7 +194,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디지털농업공학",
       "code": "BSE0012",
       "credits": 3
@@ -189,39 +202,47 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
-      "title": "의공학기초와입문",
-      "code": "BST4076",
+      "reqCategory": "전선",
+      "title": "분자미생물학",
+      "code": "BST3003",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "식품효소공학",
-      "code": "FST9028",
+      "title": "작물육종학및실험",
+      "code": "CRP3023",
       "credits": 3
     },
     {
       "year": 3,
       "term": 1,
       "reqCategory": "전선",
-      "title": "식품가공및공학실험",
-      "code": "FST9048",
-      "credits": 2
+      "title": "환경식생관리학및실습",
+      "code": "CRP4018",
+      "credits": 3
     },
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "전필",
-      "title": "응용식품가공학",
-      "code": "FST9064",
+      "reqCategory": "전선",
+      "title": "동물유전공학",
+      "code": "GEN3003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "분자유전체학",
+      "code": "GEN4024",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "전필",
+      "reqCategory": "전선",
       "title": "생체역학∙조직공학및실습",
       "code": "AGE4078",
       "credits": 3
@@ -229,15 +250,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
-      "title": "분자생물학",
-      "code": "BIO3067",
-      "credits": 3
-    },
-    {
-      "year": 3,
-      "term": 2,
-      "reqCategory": "전필",
+      "reqCategory": "전선",
       "title": "바이오제조공학및실습",
       "code": "BSE0002",
       "credits": 3
@@ -245,7 +258,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "전필",
+      "reqCategory": "전선",
       "title": "바이오시스템로봇공학및실습",
       "code": "BSE0006",
       "credits": 3
@@ -269,55 +282,31 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
-      "title": "생물분리공정",
-      "code": "BST3005",
+      "reqCategory": "전선",
+      "title": "생화학2",
+      "code": "CHM3002",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
       "reqCategory": "전선",
-      "title": "식품화학",
-      "code": "FDN2001",
+      "title": "작물분자육종학",
+      "code": "CRP3013",
       "credits": 3
     },
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
-      "title": "응용식품생화학",
-      "code": "FST9050",
+      "reqCategory": "전선",
+      "title": "응용미생물학및실험",
+      "code": "GEN4025",
       "credits": 3
     },
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
-      "title": "농업환경화학및독성학",
-      "code": "AGC4015",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "생물학적복원학",
-      "code": "AGC4016",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
-      "title": "농업환경생화학",
-      "code": "AGC4024",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "그린바이오프린팅공학",
       "code": "BSE0016",
       "credits": 3
@@ -325,65 +314,41 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
-      "title": "생물공정공학1",
-      "code": "CHE4031",
+      "reqCategory": "전선",
+      "title": "분자생명공학",
+      "code": "GEN4019",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "식물조직배양학및실습",
+      "code": "GEN4026",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "생물자원에너지공학",
-      "code": "AGC2007",
+      "title": "산업미생물학",
+      "code": "BIO3029",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "환경안전및평가",
-      "code": "AGC4020",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "생물통계학",
-      "code": "ANS1004",
+      "title": "그린바이오소재콜로퀴엄",
+      "code": "DGM0002",
       "credits": 3
     },
     {
       "year": 4,
       "term": 2,
       "reqCategory": "전선",
-      "title": "프로테인공학",
-      "code": "CHE3057",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "생체재료",
-      "code": "CHE4037",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "그린바이오시스템콜로퀴엄",
-      "code": "DGS0002",
-      "credits": 3
-    },
-    {
-      "year": 4,
-      "term": 2,
-      "reqCategory": "",
-      "title": "식품기기분석학",
-      "code": "FST9038",
+      "title": "동물세포배양학",
+      "code": "GEN4023",
       "credits": 3
     }
   ]

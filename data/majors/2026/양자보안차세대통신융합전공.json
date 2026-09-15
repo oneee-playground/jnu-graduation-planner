@@ -1,0 +1,467 @@
+{
+  "id": "양자보안차세대통신융합전공",
+  "displayName": "양자보안차세대통신융합전공",
+  "minorOnly": true,
+  "defaultThresholds": {
+    "genReq": 0,
+    "genElec": 0,
+    "majorReq": 0,
+    "majorElec": 0,
+    "majorAdv": 0,
+    "genSelect": 0,
+    "total": 0,
+    "minGpa": 1.75,
+    "genMax": 45,
+    "minorCredits": 21
+  },
+  "courses": [
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "인공지능기초",
+      "code": "NCCS024",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "양자정보이론기초",
+      "code": "NCCS054",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "양자클라우드기초",
+      "code": "NCCS055",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "AWSAI기초",
+      "code": "NCCS060",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "공학수학1",
+      "code": "NCCS001",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "혁신융합세미나",
+      "code": "NCCS013",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "통신공학",
+      "code": "NCCS015",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "차세대통신과컴퓨팅",
+      "code": "NCCS044",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "정보보안개론",
+      "code": "NCCS048",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "회로이론1",
+      "code": "NCCS052",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "양자알고리즘분석",
+      "code": "NCCS056",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "혁신융합세미나II",
+      "code": "NCCS014",
+      "credits": 2
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "선형대수학",
+      "code": "NCCS020",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "인문학리더십",
+      "code": "NCCS022",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "데이터통신",
+      "code": "NCCS045",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "신호및시스템",
+      "code": "NCCS050",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "전자기학1",
+      "code": "NCCS051",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "양전자기학",
+      "code": "NCCS057",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "회로이론및실습",
+      "code": "NCCS065",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "차세대통신시스템기초설계",
+      "code": "NCCS068",
+      "credits": 3
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "NCCOSS융합세미나I",
+      "code": "NCCS069",
+      "credits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "NCCOSS융합세미나II",
+      "code": "NCCS070",
+      "credits": 1
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "차세대셀룰러통신",
+      "code": "NCCS019",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "보안네트워크프로그래밍",
+      "code": "NCCS037",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "전자기학2",
+      "code": "NCCS008",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "공학설계캡스톤디자인(차세대통신)I",
+      "code": "NCCS011",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "이동통신",
+      "code": "NCCS016",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "밀리미터파무선시스템",
+      "code": "NCCS036",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "AI융합보안",
+      "code": "NCCS041",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "통신이론",
+      "code": "NCCS046",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "운영체제",
+      "code": "NCCS061",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "디지털신호처리",
+      "code": "NCCS063",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "다학제간캡스톤디자인(차세대통신)I",
+      "code": "NCCS003",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "디지털통신",
+      "code": "NCCS007",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "공학설계캡스톤디자인(차세대통신)II",
+      "code": "NCCS021",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "블록체인",
+      "code": "NCCS023",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "컴퓨터네트워크",
+      "code": "NCCS031",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "양자암호보안",
+      "code": "NCCS042",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "사물인터넷과자율주행",
+      "code": "NCCS049",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "디지털통신공학",
+      "code": "NCCS053",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "알고리즘",
+      "code": "NCCS062",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "임베디드소프트웨어",
+      "code": "NCCS064",
+      "credits": 3
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "통신이론및실습",
+      "code": "NCCS066",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "NTN위성통신",
+      "code": "NCCS039",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 0,
+      "reqCategory": "전선",
+      "title": "양자보안통신",
+      "code": "NCCS059",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "차량용통신",
+      "code": "NCCS040",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "모빌리티DSP응용",
+      "code": "NCCS043",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "reqCategory": "전선",
+      "title": "모바일통신시스템",
+      "code": "NCCS047",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "다학제간캡스톤디자인(차세대통신)II",
+      "code": "NCCS004",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "다학제간캡스톤디자인I+",
+      "code": "NCCS005",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "미래모빌리티통신",
+      "code": "NCCS025",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "다학제간캡스톤디자인II+",
+      "code": "NCCS026",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "모빌리티레이다공학",
+      "code": "NCCS038",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "양자컴퓨터개론",
+      "code": "NCCS058",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "컴퓨터비전",
+      "code": "NCCS067",
+      "credits": 3
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "reqCategory": "전선",
+      "title": "지능형BEMS(스마트전기기기제어)",
+      "code": "NCCS071",
+      "credits": 3
+    }
+  ]
+}

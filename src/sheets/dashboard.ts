@@ -177,6 +177,65 @@ function secMemberCol(secKey: string): string {
   return `input:inSec:${secKey}`;
 }
 
+/**
+ * 1-based column name for the hidden per-secondary "이 입력 행의 코드가 이 복수/부/연계
+ * 전공의 전공 과목(전필·전선·전공심화)인가(1/0)" flag column. {@link secMemberCol}과 달리
+ * 소속전공(owner) 조건이 없어 이 전공이 소유한 행도 포함하며, GPA(전공)를 코드 수와 무관한
+ * 고정 크기 SUMIFS 로 집계하는 데 쓴다(코드별 SUMIFS 나열은 과목이 많으면 엑셀 수식 길이
+ * 한도 8192자를 초과하므로 flag 열로 우회한다).
+ */
+function secMajorFlagCol(secKey: string): string {
+  return `input:secMajor:${secKey}`;
+}
+
+/** GPA(전공) 산정에 포함되는 전공 이수구분(전필·전선·전공심화). */
+const MAJOR_GPA_CATS: readonly string[] = [
+  CATEGORY.majorReq,
+  CATEGORY.majorElec,
+  CATEGORY.majorAdv,
+];
+
+/**
+ * 이 입력 행의 코드가 sec 전공의 전공 과목(전필·전선·전공심화)이면 1, 아니면 0.
+ * 코드를 sec 의 lookup 에 넣어 이수구분을 얻고 전공 카테고리인지 검사한다(owner 무관).
+ * portable subset: IF/AND/OR/IFERROR/VLOOKUP 만 사용.
+ */
+function secMajorFlagChain(sec: MajorInput, codeCell: string): string {
+  const cat = vlookup(
+    codeCell,
+    majorLookupName(sec.key),
+    LOOKUP_COL.reqCategory,
+  );
+  const isMajor = MAJOR_GPA_CATS.map((c) => `${cat}="${c}"`).join(',');
+  return `IF(${codeCell}="",0,IFERROR(IF(OR(${isMajor}),1,0),0))`;
+}
+
+/**
+ * 1-based column name for the hidden per-secondary "이 입력 행의 코드가 이 복수/부/연계
+ * 전공의 전필 과목인가(1/0)" flag column. 전필 이수 현황을 코드 수와 무관한 고정 크기
+ * COUNTIFS 로 집계하는 데 쓴다(코드별 COUNTIFS 나열은 전필이 많으면 8192자 한도를 넘겨
+ * 셀이 에러가 나므로 flag 열로 우회한다). owner 조건은 없다(주전공과 공통인 전필도 인정).
+ */
+function secReqFlagCol(secKey: string): string {
+  return `input:secReq:${secKey}`;
+}
+
+/**
+ * 이 입력 행의 코드가 sec 전공의 전필 과목이면 1, 아니면 0. 코드를 sec 의 lookup 에 넣어
+ * 이수구분을 얻고 전필인지 검사한다(owner 무관). 세부전공(트랙) 필터는 적용하지 않는다 —
+ * 현재 모든 카탈로그의 전필은 공통(비고 없음/"공통")이라 {@link requiredMajorCodes}의 트랙
+ * 필터가 전필을 거르지 않으므로 결과가 동일하다. (장차 트랙 전용 전필이 생기면 lookup 에는
+ * 트랙 정보가 없어 과대 카운트가 될 수 있다.) portable subset: IF/IFERROR/VLOOKUP 만 사용.
+ */
+function secReqFlagChain(sec: MajorInput, codeCell: string): string {
+  const cat = vlookup(
+    codeCell,
+    majorLookupName(sec.key),
+    LOOKUP_COL.reqCategory,
+  );
+  return `IF(${codeCell}="",0,IFERROR(IF(${cat}="${CATEGORY.majorReq}",1,0),0))`;
+}
+
 /** Logical column names for the manual input block. */
 export const COL = {
   year: 'input:year',
@@ -499,45 +558,17 @@ function requiredMajorCodes(m: MajorInput): string[] {
 }
 
 /**
- * 이 전공(복수/부/연계) 교육과정의 전공 과목(전필·전선·전공심화) 코드 목록. 선택 세부전공에
- * 해당하는 과목만 포함한다(공통 포함). GPA(전공) 산정에 쓰인다.
+ * 복수/부/연계전공의 GPA(전공): 이 전공 교육과정의 전공 과목(전필·전선·전공심화) 중 학생이
+ * 입력한 유효 행의 평점 합 / 등급이 매겨진(P·NP 제외) 학점 합. 소속전공(주전공 우선 귀속)과
+ * 무관하게 이 전공의 전공 과목이면 모두 포함하며(주전공과 공유하는 전공 과목 포함), 숨은
+ * 멤버십 flag 열({@link secMajorFlagCol})을 기준으로 집계하므로 수식 크기가 과목 수와
+ * 무관하다(코드별 SUMIFS 나열은 과목이 많으면 8192자 한도를 넘겨 셀이 에러가 난다).
+ * 해당 전공 등급 이수가 없으면 0.
  */
-function majorCourseCodes(m: MajorInput): string[] {
-  const majorCats: string[] = [
-    CATEGORY.majorReq,
-    CATEGORY.majorElec,
-    CATEGORY.majorAdv,
-  ];
-  const codes = m.courses
-    .filter((c) => majorCats.includes(c.reqCategory) && courseInTrack(c, m))
-    .map((c) => c.code);
-  return [...new Set(codes)];
-}
-
-/**
- * 복수/부/연계전공의 GPA(전공): 이 전공 교육과정의 전공 과목(코드 목록) 중 학생이 입력한
- * 유효 행의 평점 합 / 등급이 매겨진(P·NP 제외) 학점 합. 소속전공(주전공 우선 귀속)과 무관하게
- * 실제 입력된 코드를 직접 집계하므로, 주전공과 공유하는 전공 과목도 포함된다. code별
- * SUMIFS 합으로 계산한다(portable subset). 해당 전공 등급 이수가 없으면 0.
- */
-function secondaryMajorGpaExpr(r: RefApi, codes: string[]): string {
-  if (codes.length === 0) return '0';
-  const points = codes
-    .map((c) =>
-      sumifs(r.refColumn(COL.points), [col(r, COL.code, lit(c)), validCrit(r)]),
-    )
-    .join('+');
-  const graded = codes
-    .map((c) =>
-      NUMERIC_GRADES.map((g) =>
-        creditsSumifsRaw(r, [
-          col(r, COL.code, lit(c)),
-          col(r, COL.grade, lit(g)),
-          validCrit(r),
-        ]),
-      ).join('+'),
-    )
-    .join('+');
+function secondaryMajorGpaExpr(r: RefApi, secKey: string): string {
+  const flag: Criterion = col(r, secMajorFlagCol(secKey), lit('1'));
+  const points = sumifs(r.refColumn(COL.points), [flag, validCrit(r)]);
+  const graded = gradedCreditsExpr(r, [flag], true);
   return `IFERROR(ROUND((${points})/(${graded}),2),0)`;
 }
 
@@ -557,15 +588,14 @@ function courseInTrack(c: MajorCourse, m: MajorInput): boolean {
 }
 
 /**
- * 이 전공의 전필 과목 중 학생이 이수(입력·유효)한 과목 수. 코드별 COUNTIFS 합으로 세며,
- * 소속전공(주전공 우선 귀속)과 무관하게 실제 입력된 코드를 직접 확인하므로 주전공과 공통인
- * 전필도 올바르게 이수로 인정된다. (portable subset: COUNTIFS 만 사용.)
+ * 이 전공의 전필 과목 중 학생이 이수(입력·유효)한 과목 수. 소속전공(주전공 우선 귀속)과
+ * 무관하게 이 전공 전필이면 모두 인정하며(주전공과 공통인 전필 포함), 숨은 전필 flag
+ * 열({@link secReqFlagCol})을 기준으로 집계하므로 수식 크기가 전필 과목 수와 무관하다
+ * (코드별 COUNTIFS 나열은 전필이 많으면 8192자 한도를 넘겨 셀이 에러가 난다).
+ * (portable subset: COUNTIFS 만 사용.)
  */
-function requiredMajorDoneCountExpr(r: RefApi, codes: string[]): string {
-  if (codes.length === 0) return '0';
-  return codes
-    .map((c) => countifs([col(r, COL.code, lit(c)), validCrit(r)]))
-    .join('+');
+function requiredMajorDoneCountExpr(r: RefApi, secKey: string): string {
+  return countifs([col(r, secReqFlagCol(secKey), lit('1')), validCrit(r)]);
 }
 
 /** 교양 취득학점(교필+교선, raw). */
@@ -739,6 +769,11 @@ function autoFillChain(
  * Nested chain that, for each major (declaration order → outermost), yields the
  * major's key when the 코드 is found in its lookup (VLOOKUP index-1 = 코드 itself
  * equals the 코드), else falls through. `seed` is the innermost fallback.
+ *
+ * The 코드 룩업(VLOOKUP)을 먼저 `IFERROR(...,"")` 로 감싸 실패해도 오류가 나지 않게 한 뒤
+ * 코드와 비교하므로, 각 단계에서 fallback(`inner`)이 딱 한 번만 등장한다. (예전의
+ * `IFERROR(IF(...,${inner}),${inner})` 형태는 inner 를 두 번 넣어 전공 수의 O(n²)로
+ * 커졌고 전공이 많으면 엑셀 수식 길이 한도 8192자를 넘겨 셀이 에러가 났다.)
  */
 function keyMatchChain(
   majors: MajorInput[],
@@ -749,7 +784,7 @@ function keyMatchChain(
     majors,
     seed,
     (m, inner) =>
-      `IFERROR(IF(${vlookup(codeCell, majorLookupName(m.key), LOOKUP_COL.code)}=${codeCell},"${m.key}",${inner}),${inner})`,
+      `IF(IFERROR(${vlookup(codeCell, majorLookupName(m.key), LOOKUP_COL.code)},"")=${codeCell},"${m.key}",${inner})`,
   );
 }
 
@@ -1323,9 +1358,8 @@ export function dashboardSheet(
     { value: 'GPA(전공)', style: 'header' },
   ];
   const secondaryRows: CellSpec[][] = secondaries.map((m) => {
-    const reqCodes = requiredMajorCodes(m);
-    const reqTotal = reqCodes.length;
-    const majorCodes = majorCourseCodes(m);
+    // 전체 전필 과목 수(트랙 필터 적용). 이수 개수는 숨은 전필 flag 열로 집계한다.
+    const reqTotal = requiredMajorCodes(m).length;
     return [
       { value: m.displayName, style: 'label' },
       { value: m.role, style: 'computedRight' },
@@ -1353,14 +1387,14 @@ export function dashboardSheet(
         name: `dash:sec:${m.key}:reqDone`,
         style: 'computedRight',
         formula: (r: RefApi) =>
-          `(${requiredMajorDoneCountExpr(r, reqCodes)})&"/"&${reqTotal}`,
+          `(${requiredMajorDoneCountExpr(r, m.key)})&"/"&${reqTotal}`,
       },
       {
         // 전필 전 과목 이수 시 충족. 전필이 없는(reqTotal=0) 전공은 항상 충족.
         style: 'computedRight',
         formula: (r: RefApi) =>
           verdict(
-            `(${requiredMajorDoneCountExpr(r, reqCodes)})`,
+            `(${requiredMajorDoneCountExpr(r, m.key)})`,
             `${reqTotal}`,
             ICON_OK,
             ICON_NO,
@@ -1404,7 +1438,7 @@ export function dashboardSheet(
         // GPA(전공): 이 전공 교육과정의 전공 과목(전필·전선·전공심화)만의 평점평균.
         style: 'computedRight',
         numFmt: '0.00',
-        formula: (r: RefApi) => secondaryMajorGpaExpr(r, majorCodes),
+        formula: (r: RefApi) => secondaryMajorGpaExpr(r, m.key),
       },
     ];
   });
@@ -1500,6 +1534,14 @@ export function dashboardSheet(
   // 전공별 공유학점 집계용. secHelperCol 오른쪽에 전공 수만큼 나란히 둔다.
   const secMemberFirstCol = secHelperCol + 1;
 
+  // per-secondary 전공과목 flag 열(입력 행과 1:1). GPA(전공) 집계용(owner 무관). 멤버십
+  // flag 열 오른쪽에 전공 수만큼 나란히 둔다.
+  const secMajorFlagFirstCol = secMemberFirstCol + secondaries.length;
+
+  // per-secondary 전필 flag 열(입력 행과 1:1). 전필 이수 현황 집계용(owner 무관). 전공과목
+  // flag 열 오른쪽에 전공 수만큼 나란히 둔다.
+  const secReqFlagFirstCol = secMajorFlagFirstCol + secondaries.length;
+
   return defineSheet({
     name: SHEET.dashboard,
     columns: [
@@ -1511,9 +1553,9 @@ export function dashboardSheet(
       // col D no longer holds 교과목명 (that moved into the input block at col N);
       // here it is only a category value / 충족여부 column, so keep it narrow.
       { index: 4, width: 10 },
-      // col E: gap between the 마이크로디그리 table (A:D) and the 학년·학기별 table (F:I),
+      // col E: sits between the 마이크로디그리 table (A:D) and the 학년·학기별 table (F:I),
       // which now sit side-by-side at the bottom-left.
-      { index: 5, width: 3 },
+      { index: 5, width: 10 },
       // cols F:G: 학생 정보 (입학연도/주전공) sitting right of the 교양 영역 table; these
       // same cols hold the 학년·학기별 학년/학기 columns lower down (widths shared —
       // the 학년·학기별 table sets F/G to 14/20 so 학생 정보 stays readable).
@@ -1553,6 +1595,18 @@ export function dashboardSheet(
       // per-secondary 멤버십 flag 열 (전공 수만큼).
       ...secondaries.map((_m, i) => ({
         index: secMemberFirstCol + i,
+        width: 6,
+        hidden: true,
+      })),
+      // per-secondary 전공과목 flag 열 (전공 수만큼) — GPA(전공)용.
+      ...secondaries.map((_m, i) => ({
+        index: secMajorFlagFirstCol + i,
+        width: 6,
+        hidden: true,
+      })),
+      // per-secondary 전필 flag 열 (전공 수만큼) — 전필 이수 현황용.
+      ...secondaries.map((_m, i) => ({
+        index: secReqFlagFirstCol + i,
         width: 6,
         hidden: true,
       })),
@@ -1651,6 +1705,42 @@ export function dashboardSheet(
                     m,
                     cell.rowCell(COL.code),
                   ),
+              })),
+              rows: blankRows(INPUT_RENDERED),
+            }),
+            // per-secondary 전공과목 flag 열 (입력 행과 1:1). 코드가 그 전공의 전공
+            // 과목(전필·전선·전공심화)이면 1 — GPA(전공) 집계용(owner 무관).
+            table<Entry>({
+              at: inputTableRow,
+              startCol: secMajorFlagFirstCol,
+              reservedRows: INPUT_RESERVED,
+              columns: secondaries.map((m) => ({
+                header: `전공∈${m.key}`,
+                width: 6,
+                style: 'computed' as const,
+                numFmt: '0',
+                name: secMajorFlagCol(m.key),
+                locked: false,
+                formula: (_e, _r, cell) =>
+                  secMajorFlagChain(m, cell.rowCell(COL.code)),
+              })),
+              rows: blankRows(INPUT_RENDERED),
+            }),
+            // per-secondary 전필 flag 열 (입력 행과 1:1). 코드가 그 전공의 전필이면 1 —
+            // 전필 이수 현황 집계용(owner 무관).
+            table<Entry>({
+              at: inputTableRow,
+              startCol: secReqFlagFirstCol,
+              reservedRows: INPUT_RESERVED,
+              columns: secondaries.map((m) => ({
+                header: `전필∈${m.key}`,
+                width: 6,
+                style: 'computed' as const,
+                numFmt: '0',
+                name: secReqFlagCol(m.key),
+                locked: false,
+                formula: (_e, _r, cell) =>
+                  secReqFlagChain(m, cell.rowCell(COL.code)),
               })),
               rows: blankRows(INPUT_RENDERED),
             }),

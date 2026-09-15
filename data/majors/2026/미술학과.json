@@ -17,9 +17,6 @@
         "secondMajor": 78,
         "minorCredits": 30
       },
-      "curriculumUrls": [
-        "https://fineart.jnu.ac.kr/fineart/9307/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -428,294 +425,6 @@
           "title": "공간과장식4",
           "code": "FNA4253",
           "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "컴퓨터그래픽1",
-          "code": "FNA1078",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "한국화기초1",
-          "code": "FNA1089",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "사군자1",
-          "code": "FNA4192",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "기초조형과한국화재료기법1",
-          "code": "FNA4213",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "컴퓨터그래픽2",
-          "code": "FNA1079",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화기초2",
-          "code": "FNA1090",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화론",
-          "code": "FNA1091",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "사군자2",
-          "code": "FNA4193",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "기초조형과한국화재료기법2",
-          "code": "FNA4214",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "미술교수학습방법",
-          "code": "FNA2076",
-          "credits": 2
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "채색화기초1",
-          "code": "FNA2089",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "수묵인물화1",
-          "code": "FNA2139",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "서예1",
-          "code": "FNA4209",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "수묵드로잉1",
-          "code": "FNA4211",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "채색화기초2",
-          "code": "FNA2091",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "수묵인물화2",
-          "code": "FNA2140",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "미술교육프로그램개발",
-          "code": "FNA4137",
-          "credits": 2
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "서예2",
-          "code": "FNA4210",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "수묵드로잉2",
-          "code": "FNA4212",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "수묵화실기1",
-          "code": "FNA3083",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "채색화실기1",
-          "code": "FNA3084",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "전통미술과미디어기법1",
-          "code": "FNA4215",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "회화복원과민화기법1",
-          "code": "FNA4217",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "수묵화실기2(캡스톤디자인)",
-          "code": "FNA4147",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "채색화실기2(캡스톤디자인)",
-          "code": "FNA4148",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "전통미술과미디어기법2",
-          "code": "FNA4216",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "회화복원과민화기법2",
-          "code": "FNA4218",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "한국화기법1",
-          "code": "FNA4083",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "한국화창작과비평1",
-          "code": "FNA4200",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "졸업작품연구1",
-          "code": "FNA4219",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "졸업작품연구2",
-          "code": "FNA4220",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "현대한국화론",
-          "code": "FNA4223",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화창작과비평2",
-          "code": "FNA2141",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화기법2",
-          "code": "FNA4084",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "졸업작품연구3",
-          "code": "FNA4221",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "졸업작품연구4",
-          "code": "FNA4222",
-          "credits": 3
         }
       ]
     },
@@ -734,9 +443,6 @@
         "secondMajor": 78,
         "minorCredits": 30
       },
-      "curriculumUrls": [
-        "https://fineart.jnu.ac.kr/fineart/9305/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -1113,262 +819,6 @@
           "title": "회화창작4(캡스톤디자인)",
           "code": "FNA4153",
           "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "한국화기초1",
-          "code": "FNA1089",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "사군자1",
-          "code": "FNA4192",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "기초조형과한국화재료기법1",
-          "code": "FNA4213",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화기초2",
-          "code": "FNA1090",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화론",
-          "code": "FNA1091",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "사군자2",
-          "code": "FNA4193",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "기초조형과한국화재료기법2",
-          "code": "FNA4214",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "채색화기초1",
-          "code": "FNA2089",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "수묵인물화1",
-          "code": "FNA2139",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "서예1",
-          "code": "FNA4209",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "수묵드로잉1",
-          "code": "FNA4211",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "채색화기초2",
-          "code": "FNA2091",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "수묵인물화2",
-          "code": "FNA2140",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "서예2",
-          "code": "FNA4210",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "수묵드로잉2",
-          "code": "FNA4212",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "수묵화실기1",
-          "code": "FNA3083",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "채색화실기1",
-          "code": "FNA3084",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "전통미술과미디어기법1",
-          "code": "FNA4215",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "회화복원과민화기법1",
-          "code": "FNA4217",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "수묵화실기2(캡스톤디자인)",
-          "code": "FNA4147",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "채색화실기2(캡스톤디자인)",
-          "code": "FNA4148",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "전통미술과미디어기법2",
-          "code": "FNA4216",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "회화복원과민화기법2",
-          "code": "FNA4218",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "한국화기법1",
-          "code": "FNA4083",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "한국화창작과비평1",
-          "code": "FNA4200",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "졸업작품연구1",
-          "code": "FNA4219",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "졸업작품연구2",
-          "code": "FNA4220",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "현대한국화론",
-          "code": "FNA4223",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화창작과비평2",
-          "code": "FNA2141",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화기법2",
-          "code": "FNA4084",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "졸업작품연구3",
-          "code": "FNA4221",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "졸업작품연구4",
-          "code": "FNA4222",
-          "credits": 3
         }
       ]
     },
@@ -1387,9 +837,6 @@
         "secondMajor": 78,
         "minorCredits": 30
       },
-      "curriculumUrls": [
-        "https://fineart.jnu.ac.kr/fineart/9308/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -1419,344 +866,8 @@
           "year": 1,
           "term": 1,
           "reqCategory": "전선",
-          "title": "미술과문화",
-          "code": "FNA1040",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
           "title": "컴퓨터그래픽1",
           "code": "FNA1078",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "서양미술사1",
-          "code": "FNA2001",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "컴퓨터그래픽2",
-          "code": "FNA1079",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "서양미술사2",
-          "code": "FNA2004",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "미술감상",
-          "code": "FNA4017",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "영상매체의이해",
-          "code": "FNA1080",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "미술사회학",
-          "code": "FNA2053",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "미술교수학습방법",
-          "code": "FNA2076",
-          "credits": 2
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "인체소묘1",
-          "code": "FNA2096",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "창작드로잉1",
-          "code": "FNA2119",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "현대조형론",
-          "code": "FNA2127",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "색채학",
-          "code": "FNA3001",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "한국미술사",
-          "code": "FNA3002",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "미술관학",
-          "code": "FNA3032",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "미학사",
-          "code": "FNA2036",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "동서미술비교론",
-          "code": "FNA2047",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "인체소묘2",
-          "code": "FNA2097",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "창작드로잉2",
-          "code": "FNA2120",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "예술과마케팅론",
-          "code": "FNA2126",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "현대미술론",
-          "code": "FNA3004",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "중국회화사",
-          "code": "FNA3044",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "미술교육프로그램개발",
-          "code": "FNA4137",
-          "credits": 2
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "조선회화사",
-          "code": "FNA2065",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "영상미술론",
-          "code": "FNA3051",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "인물선묘1",
-          "code": "FNA3087",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "현대미학",
-          "code": "FNA3121",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "한국근현대미술론",
-          "code": "FNA4033",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "시각문화예술론",
-          "code": "FNA4254",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "동양미술사",
-          "code": "FNA3011",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "설치미술론",
-          "code": "FNA3050",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "미술사방법론",
-          "code": "FNA3082",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "인물선묘2",
-          "code": "FNA3088",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "현대미술담론연구",
-          "code": "FNA4036",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "미술과저작권",
-          "code": "FNA4146",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "현대미술비평론",
-          "code": "FNA4032",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "미술심리학",
-          "code": "FNA4034",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "작가론연구",
-          "code": "FNA4120",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "전시기획론",
-          "code": "FNA4121",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "미술경영론",
-          "code": "FNA3033",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "예술과철학",
-          "code": "FNA3046",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "미술치료이론",
-          "code": "FNA4053",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "미술원서강독",
-          "code": "FNA4058",
           "credits": 3
         },
         {
@@ -1781,6 +892,14 @@
           "reqCategory": "전선",
           "title": "기초조형과한국화재료기법1",
           "code": "FNA4213",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "컴퓨터그래픽2",
+          "code": "FNA1079",
           "credits": 3
         },
         {
@@ -1818,6 +937,14 @@
         {
           "year": 2,
           "term": 1,
+          "reqCategory": "전선",
+          "title": "미술교수학습방법",
+          "code": "FNA2076",
+          "credits": 2
+        },
+        {
+          "year": 2,
+          "term": 1,
           "reqCategory": "전필",
           "title": "채색화기초1",
           "code": "FNA2089",
@@ -1826,9 +953,33 @@
         {
           "year": 2,
           "term": 1,
+          "reqCategory": "전선",
+          "title": "인체소묘1",
+          "code": "FNA2096",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "창작드로잉1",
+          "code": "FNA2119",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
           "reqCategory": "전필",
           "title": "수묵인물화1",
           "code": "FNA2139",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 1,
+          "reqCategory": "전선",
+          "title": "색채학",
+          "code": "FNA3001",
           "credits": 3
         },
         {
@@ -1858,10 +1009,34 @@
         {
           "year": 2,
           "term": 2,
+          "reqCategory": "전선",
+          "title": "인체소묘2",
+          "code": "FNA2097",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "창작드로잉2",
+          "code": "FNA2120",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
           "reqCategory": "전필",
           "title": "수묵인물화2",
           "code": "FNA2140",
           "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "미술교육프로그램개발",
+          "code": "FNA4137",
+          "credits": 2
         },
         {
           "year": 2,
@@ -1899,6 +1074,14 @@
           "year": 3,
           "term": 1,
           "reqCategory": "전선",
+          "title": "인물선묘1",
+          "code": "FNA3087",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전선",
           "title": "전통미술과미디어기법1",
           "code": "FNA4215",
           "credits": 3
@@ -1909,6 +1092,22 @@
           "reqCategory": "전선",
           "title": "회화복원과민화기법1",
           "code": "FNA4217",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "인물선묘2",
+          "code": "FNA3088",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "미술과저작권",
+          "code": "FNA4146",
           "credits": 3
         },
         {
@@ -2032,9 +1231,6 @@
         "secondMajor": 78,
         "minorCredits": 30
       },
-      "curriculumUrls": [
-        "https://fineart.jnu.ac.kr/fineart/9306/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -2419,270 +1615,6 @@
           "title": "조소작품해석론2",
           "code": "FNA4204",
           "credits": 3
-        },
-        {
-          "year": 0,
-          "term": 0,
-          "reqCategory": "교필",
-          "title": "한문",
-          "code": "CLT0002",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "한국화기초1",
-          "code": "FNA1089",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "사군자1",
-          "code": "FNA4192",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "기초조형과한국화재료기법1",
-          "code": "FNA4213",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화기초2",
-          "code": "FNA1090",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화론",
-          "code": "FNA1091",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "사군자2",
-          "code": "FNA4193",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "기초조형과한국화재료기법2",
-          "code": "FNA4214",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "채색화기초1",
-          "code": "FNA2089",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "수묵인물화1",
-          "code": "FNA2139",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "서예1",
-          "code": "FNA4209",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "수묵드로잉1",
-          "code": "FNA4211",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "채색화기초2",
-          "code": "FNA2091",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "수묵인물화2",
-          "code": "FNA2140",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "서예2",
-          "code": "FNA4210",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "수묵드로잉2",
-          "code": "FNA4212",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "수묵화실기1",
-          "code": "FNA3083",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "채색화실기1",
-          "code": "FNA3084",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "전통미술과미디어기법1",
-          "code": "FNA4215",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "회화복원과민화기법1",
-          "code": "FNA4217",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "수묵화실기2(캡스톤디자인)",
-          "code": "FNA4147",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "채색화실기2(캡스톤디자인)",
-          "code": "FNA4148",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "전통미술과미디어기법2",
-          "code": "FNA4216",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "회화복원과민화기법2",
-          "code": "FNA4218",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "한국화기법1",
-          "code": "FNA4083",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "한국화창작과비평1",
-          "code": "FNA4200",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "졸업작품연구1",
-          "code": "FNA4219",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "졸업작품연구2",
-          "code": "FNA4220",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "현대한국화론",
-          "code": "FNA4223",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화창작과비평2",
-          "code": "FNA2141",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화기법2",
-          "code": "FNA4084",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "졸업작품연구3",
-          "code": "FNA4221",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "졸업작품연구4",
-          "code": "FNA4222",
-          "credits": 3
         }
       ]
     },
@@ -2701,9 +1633,6 @@
         "secondMajor": 78,
         "minorCredits": 30
       },
-      "curriculumUrls": [
-        "https://fineart.jnu.ac.kr/fineart/9304/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -2733,6 +1662,14 @@
           "year": 1,
           "term": 1,
           "reqCategory": "전선",
+          "title": "미술과문화",
+          "code": "FNA1040",
+          "credits": 3
+        },
+        {
+          "year": 1,
+          "term": 1,
+          "reqCategory": "전선",
           "title": "컴퓨터그래픽1",
           "code": "FNA1078",
           "credits": 3
@@ -2740,25 +1677,9 @@
         {
           "year": 1,
           "term": 1,
-          "reqCategory": "전선",
-          "title": "한국화기초1",
-          "code": "FNA1089",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "사군자1",
-          "code": "FNA4192",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "기초조형과한국화재료기법1",
-          "code": "FNA4213",
+          "reqCategory": "전필",
+          "title": "서양미술사1",
+          "code": "FNA2001",
           "credits": 3
         },
         {
@@ -2772,33 +1693,33 @@
         {
           "year": 1,
           "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화기초2",
-          "code": "FNA1090",
+          "reqCategory": "전필",
+          "title": "서양미술사2",
+          "code": "FNA2004",
           "credits": 3
         },
         {
           "year": 1,
           "term": 2,
           "reqCategory": "전선",
-          "title": "한국화론",
-          "code": "FNA1091",
+          "title": "미술감상",
+          "code": "FNA4017",
           "credits": 3
         },
         {
-          "year": 1,
-          "term": 2,
+          "year": 2,
+          "term": 1,
           "reqCategory": "전선",
-          "title": "사군자2",
-          "code": "FNA4193",
+          "title": "영상매체의이해",
+          "code": "FNA1080",
           "credits": 3
         },
         {
-          "year": 1,
-          "term": 2,
+          "year": 2,
+          "term": 1,
           "reqCategory": "전선",
-          "title": "기초조형과한국화재료기법2",
-          "code": "FNA4214",
+          "title": "미술사회학",
+          "code": "FNA2053",
           "credits": 3
         },
         {
@@ -2808,14 +1729,6 @@
           "title": "미술교수학습방법",
           "code": "FNA2076",
           "credits": 2
-        },
-        {
-          "year": 2,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "채색화기초1",
-          "code": "FNA2089",
-          "credits": 3
         },
         {
           "year": 2,
@@ -2836,9 +1749,9 @@
         {
           "year": 2,
           "term": 1,
-          "reqCategory": "전필",
-          "title": "수묵인물화1",
-          "code": "FNA2139",
+          "reqCategory": "전선",
+          "title": "현대조형론",
+          "code": "FNA2127",
           "credits": 3
         },
         {
@@ -2852,25 +1765,33 @@
         {
           "year": 2,
           "term": 1,
-          "reqCategory": "전선",
-          "title": "서예1",
-          "code": "FNA4209",
+          "reqCategory": "전필",
+          "title": "한국미술사",
+          "code": "FNA3002",
           "credits": 3
         },
         {
           "year": 2,
           "term": 1,
           "reqCategory": "전선",
-          "title": "수묵드로잉1",
-          "code": "FNA4211",
+          "title": "미술관학",
+          "code": "FNA3032",
           "credits": 3
         },
         {
           "year": 2,
           "term": 2,
           "reqCategory": "전필",
-          "title": "채색화기초2",
-          "code": "FNA2091",
+          "title": "미학사",
+          "code": "FNA2036",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동서미술비교론",
+          "code": "FNA2047",
           "credits": 3
         },
         {
@@ -2892,9 +1813,25 @@
         {
           "year": 2,
           "term": 2,
+          "reqCategory": "전선",
+          "title": "예술과마케팅론",
+          "code": "FNA2126",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
           "reqCategory": "전필",
-          "title": "수묵인물화2",
-          "code": "FNA2140",
+          "title": "현대미술론",
+          "code": "FNA3004",
+          "credits": 3
+        },
+        {
+          "year": 2,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "중국회화사",
+          "code": "FNA3044",
           "credits": 3
         },
         {
@@ -2906,35 +1843,19 @@
           "credits": 2
         },
         {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "서예2",
-          "code": "FNA4210",
-          "credits": 3
-        },
-        {
-          "year": 2,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "수묵드로잉2",
-          "code": "FNA4212",
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "조선회화사",
+          "code": "FNA2065",
           "credits": 3
         },
         {
           "year": 3,
           "term": 1,
-          "reqCategory": "전필",
-          "title": "수묵화실기1",
-          "code": "FNA3083",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "채색화실기1",
-          "code": "FNA3084",
+          "reqCategory": "전선",
+          "title": "영상미술론",
+          "code": "FNA3051",
           "credits": 3
         },
         {
@@ -2949,16 +1870,48 @@
           "year": 3,
           "term": 1,
           "reqCategory": "전선",
-          "title": "전통미술과미디어기법1",
-          "code": "FNA4215",
+          "title": "현대미학",
+          "code": "FNA3121",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 1,
+          "reqCategory": "전필",
+          "title": "한국근현대미술론",
+          "code": "FNA4033",
           "credits": 3
         },
         {
           "year": 3,
           "term": 1,
           "reqCategory": "전선",
-          "title": "회화복원과민화기법1",
-          "code": "FNA4217",
+          "title": "시각문화예술론",
+          "code": "FNA4254",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "동양미술사",
+          "code": "FNA3011",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "설치미술론",
+          "code": "FNA3050",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전필",
+          "title": "미술사방법론",
+          "code": "FNA3082",
           "credits": 3
         },
         {
@@ -2973,118 +1926,83 @@
           "year": 3,
           "term": 2,
           "reqCategory": "전선",
+          "title": "현대미술담론연구",
+          "code": "FNA4036",
+          "credits": 3
+        },
+        {
+          "year": 3,
+          "term": 2,
+          "reqCategory": "전선",
           "title": "미술과저작권",
           "code": "FNA4146",
           "credits": 3
         },
         {
-          "year": 3,
-          "term": 2,
+          "year": 4,
+          "term": 1,
           "reqCategory": "전필",
-          "title": "수묵화실기2(캡스톤디자인)",
-          "code": "FNA4147",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전필",
-          "title": "채색화실기2(캡스톤디자인)",
-          "code": "FNA4148",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "전통미술과미디어기법2",
-          "code": "FNA4216",
-          "credits": 3
-        },
-        {
-          "year": 3,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "회화복원과민화기법2",
-          "code": "FNA4218",
+          "title": "현대미술비평론",
+          "code": "FNA4032",
           "credits": 3
         },
         {
           "year": 4,
           "term": 1,
           "reqCategory": "전선",
-          "title": "한국화기법1",
-          "code": "FNA4083",
+          "title": "미술심리학",
+          "code": "FNA4034",
           "credits": 3
         },
         {
           "year": 4,
           "term": 1,
           "reqCategory": "전선",
-          "title": "한국화창작과비평1",
-          "code": "FNA4200",
+          "title": "작가론연구",
+          "code": "FNA4120",
           "credits": 3
         },
         {
           "year": 4,
           "term": 1,
           "reqCategory": "전필",
-          "title": "졸업작품연구1",
-          "code": "FNA4219",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "졸업작품연구2",
-          "code": "FNA4220",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 1,
-          "reqCategory": "전선",
-          "title": "현대한국화론",
-          "code": "FNA4223",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화창작과비평2",
-          "code": "FNA2141",
-          "credits": 3
-        },
-        {
-          "year": 4,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "한국화기법2",
-          "code": "FNA4084",
+          "title": "전시기획론",
+          "code": "FNA4121",
           "credits": 3
         },
         {
           "year": 4,
           "term": 2,
           "reqCategory": "전필",
-          "title": "졸업작품연구3",
-          "code": "FNA4221",
+          "title": "미술경영론",
+          "code": "FNA3033",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "예술과철학",
+          "code": "FNA3046",
+          "credits": 3
+        },
+        {
+          "year": 4,
+          "term": 2,
+          "reqCategory": "전선",
+          "title": "미술치료이론",
+          "code": "FNA4053",
           "credits": 3
         },
         {
           "year": 4,
           "term": 2,
           "reqCategory": "전필",
-          "title": "졸업작품연구4",
-          "code": "FNA4222",
+          "title": "미술원서강독",
+          "code": "FNA4058",
           "credits": 3
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://fineart.jnu.ac.kr/fineart/9304/subview.do"
   ]
 }

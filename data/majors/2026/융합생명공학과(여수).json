@@ -14,14 +14,11 @@
     "secondMajor": 48,
     "minorCredits": 21
   },
-  "curriculumUrls": [
-    "https://biotech.jnu.ac.kr/biotech/1129/subview.do"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "공학전공탐색",
       "code": "CLT1006",
       "credits": 2
@@ -29,7 +26,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "교필",
       "title": "공학에서의인간중심디자인",
       "code": "CLT1007",
       "credits": 3
@@ -77,7 +74,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "식품생화학실험",
       "code": "BCE7005",
       "credits": 2
@@ -93,7 +90,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "미생물학실험",
       "code": "BCE9026",
       "credits": 3
@@ -109,7 +106,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "암생물학",
       "code": "BST3013",
       "credits": 3
@@ -141,7 +138,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "산업미생물학및실험",
       "code": "BCE8001",
       "credits": 3
@@ -205,7 +202,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "줄기세포공학",
       "code": "BCE9028",
       "credits": 3
@@ -245,7 +242,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "미생물공학실험",
       "code": "BCE9001",
       "credits": 2
@@ -253,7 +250,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "식품생명공학2",
       "code": "BCE9009",
       "credits": 3
@@ -261,7 +258,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생명산업정보와특허",
       "code": "BCE9020",
       "credits": 3
@@ -277,7 +274,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "신경생물학",
       "code": "BST4028",
       "credits": 3
@@ -293,7 +290,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생명공학특강",
       "code": "BCE9004",
       "credits": 3
@@ -301,7 +298,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "생명산업공학종합설계(캡스톤디자인)",
       "code": "BCE9017",
       "credits": 3
@@ -317,7 +314,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "미생물공학2",
       "code": "BCE9021",
       "credits": 3
@@ -333,7 +330,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "식물생명공학및실험",
       "code": "BCE9034",
       "credits": 3
@@ -341,7 +338,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "유전공학",
       "code": "GEN2003",
       "credits": 3

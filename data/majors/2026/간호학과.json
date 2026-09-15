@@ -15,14 +15,11 @@
     "minorCredits": 0
   },
   "noSecondMajor": true,
-  "curriculumUrls": [
-    "https://nursing.jnu.ac.kr/nursing/20154/subview.do"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "진로설계와자기이해",
       "code": "CLT0771",
       "credits": 2
@@ -46,7 +43,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "교선",
+      "reqCategory": "교필",
       "title": "일반생물2",
       "code": "CLT0098",
       "credits": 3

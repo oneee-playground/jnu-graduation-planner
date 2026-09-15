@@ -1,6 +1,6 @@
 {
-  "id": "반도체시스템공학",
-  "displayName": "반도체시스템공학",
+  "id": "반도체시스템공학연계전공",
+  "displayName": "반도체시스템공학연계전공",
   "defaultThresholds": {
     "genReq": 0,
     "genElec": 0,
@@ -14,14 +14,11 @@
     "secondMajor": 48,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "C프로그래밍기초및실습",
       "code": "CIS1010",
       "credits": 3
@@ -29,7 +26,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체공학개론",
       "code": "CHE3054",
       "credits": 3
@@ -37,7 +34,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "논리회로설계",
       "code": "ECE2014",
       "credits": 3
@@ -45,7 +42,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "회로이론1",
       "code": "EEE2001",
       "credits": 3
@@ -53,7 +50,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기초반도체물리",
       "code": "PHY9011",
       "credits": 3
@@ -61,7 +58,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리화학2",
       "code": "CHM2002",
       "credits": 3
@@ -69,7 +66,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "신호및시스템",
       "code": "ECE2003",
       "credits": 3
@@ -77,7 +74,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전자회로1",
       "code": "ECE3008",
       "credits": 3
@@ -85,7 +82,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전자기학1",
       "code": "PHY2013",
       "credits": 3
@@ -93,7 +90,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "물리전자",
       "code": "ECE3075",
       "credits": 3
@@ -101,7 +98,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "재료과학",
       "code": "ENG1004",
       "credits": 3
@@ -109,7 +106,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체소재·공정1",
       "code": "MSE9111",
       "credits": 3
@@ -117,7 +114,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "딥러닝",
       "code": "AIC0023",
       "credits": 3
@@ -125,7 +122,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체유기소재합성",
       "code": "CHM8003",
       "credits": 3
@@ -133,7 +130,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체분광학",
       "code": "CHM8005",
       "credits": 3
@@ -141,7 +138,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "집적회로설계",
       "code": "ECE3040",
       "credits": 3
@@ -149,7 +146,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "임베디드소프트웨어",
       "code": "ECE3088",
       "credits": 3
@@ -157,7 +154,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체소자공학",
       "code": "ECE3094",
       "credits": 3
@@ -165,7 +162,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체설계",
       "code": "MSE4026",
       "credits": 3
@@ -173,7 +170,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체소자물리1",
       "code": "MSE9108",
       "credits": 3
@@ -181,7 +178,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체무기소재화학",
       "code": "CHM8006",
       "credits": 3
@@ -189,7 +186,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "인공지능",
       "code": "CIS3003",
       "credits": 3
@@ -197,7 +194,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기계학습",
       "code": "CPE9020",
       "credits": 3
@@ -205,7 +202,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "임베디드시스템",
       "code": "ECE4044",
       "credits": 3
@@ -213,7 +210,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디지털시스템설계",
       "code": "ECE8018",
       "credits": 3
@@ -221,7 +218,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "RF회로설계",
       "code": "ECE9023",
       "credits": 3
@@ -229,7 +226,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체공정공학",
       "code": "ECE9037",
       "credits": 3
@@ -237,7 +234,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "전자디스플레이공학",
       "code": "MSE3035",
       "credits": 3
@@ -245,7 +242,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체소자물리2",
       "code": "MSE9109",
       "credits": 3
@@ -253,7 +250,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "고급반도체물리",
       "code": "PHY9008",
       "credits": 3
@@ -261,7 +258,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체광학",
       "code": "PHY9010",
       "credits": 3
@@ -269,7 +266,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체중급프로젝트",
       "code": "SSE0001",
       "credits": 3
@@ -277,7 +274,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체제조공정",
       "code": "CHE4051",
       "credits": 3
@@ -285,7 +282,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "디스플레이공학",
       "code": "CHE4058",
       "credits": 3
@@ -293,7 +290,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "박막기기분석및실험",
       "code": "CHE4089",
       "credits": 3
@@ -301,7 +298,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체.광소자공학",
       "code": "CHE4099",
       "credits": 3
@@ -309,7 +306,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "인공지능반도체설계",
       "code": "ECE4093",
       "credits": 3
@@ -317,7 +314,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "반도체고급프로젝트",
       "code": "SSE0002",
       "credits": 3

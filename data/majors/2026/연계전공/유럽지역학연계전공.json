@@ -1,6 +1,6 @@
 {
-  "id": "유럽지역학",
-  "displayName": "유럽지역학",
+  "id": "유럽지역학연계전공",
+  "displayName": "유럽지역학연계전공",
   "defaultThresholds": {
     "genReq": 0,
     "genElec": 0,
@@ -14,14 +14,11 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "독일어권문화",
       "code": "GLL1004",
       "credits": 3
@@ -29,7 +26,7 @@
     {
       "year": 1,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프랑스의사회와역사",
       "code": "FLL1003",
       "credits": 3
@@ -37,7 +34,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기초프랑스어회화",
       "code": "FLL2001",
       "credits": 3
@@ -45,7 +42,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "기초프랑스어작문",
       "code": "FLL2028",
       "credits": 3
@@ -53,7 +50,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프랑스어강독1",
       "code": "FLL2033",
       "credits": 3
@@ -61,7 +58,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "독일어회화",
       "code": "GLL2045",
       "credits": 3
@@ -69,7 +66,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "독일어강독",
       "code": "GLL2047",
       "credits": 3
@@ -77,7 +74,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "유럽학입문",
       "code": "HUM2001",
       "credits": 3
@@ -85,7 +82,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "비교정치론",
       "code": "POS3002",
       "credits": 3
@@ -93,7 +90,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "중급프랑스어회화",
       "code": "FLL2029",
       "credits": 3
@@ -101,7 +98,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "독일어작문",
       "code": "GLL2046",
       "credits": 3
@@ -109,7 +106,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "독일어독해",
       "code": "GLL3056",
       "credits": 3
@@ -117,7 +114,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "국제기구및NGO",
       "code": "POS2016",
       "credits": 3
@@ -125,7 +122,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "프랑스문화권의이해",
       "code": "FLL3049",
       "credits": 3
@@ -133,7 +130,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "독일어문화권의이해",
       "code": "GLL4009",
       "credits": 3
@@ -141,7 +138,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "중급독일어회화",
       "code": "GLL4069",
       "credits": 3
@@ -149,7 +146,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "이문화교육입문",
       "code": "HUM3002",
       "credits": 3
@@ -157,7 +154,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "해외지역개발론",
       "code": "RDV3006",
       "credits": 3
@@ -165,7 +162,7 @@
     {
       "year": 4,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "이문화간의사소통이해",
       "code": "GLL3051",
       "credits": 3
@@ -173,7 +170,7 @@
     {
       "year": 4,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "이문화간의사소통훈련",
       "code": "GLL3054",
       "credits": 3

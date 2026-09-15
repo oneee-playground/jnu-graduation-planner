@@ -17,10 +17,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://multi.jnu.ac.kr/multi/1876/subview.do",
-        "https://multi.jnu.ac.kr/multi/17449/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -365,38 +361,6 @@
           "title": "멀티미디어프로젝트",
           "code": "MMC9051",
           "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "전자상거래개론",
-          "code": "BUS7021",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 1,
-          "reqCategory": "전필",
-          "title": "멀티미디어개론및실습",
-          "code": "MMC6001",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "웹저작및실습",
-          "code": "MMC6004",
-          "credits": 3
-        },
-        {
-          "year": 1,
-          "term": 2,
-          "reqCategory": "전선",
-          "title": "컴퓨팅사고",
-          "code": "MMC9033",
-          "credits": 3
         }
       ]
     },
@@ -415,9 +379,6 @@
         "secondMajor": 48,
         "minorCredits": 21
       },
-      "curriculumUrls": [
-        "https://ec.jnu.ac.kr/ec/1896/subview.do"
-      ],
       "curriculum": [
         {
           "year": 0,
@@ -733,8 +694,5 @@
         }
       ]
     }
-  ],
-  "curriculumUrls": [
-    "https://ccd.jnu.ac.kr/ccd/18214/subview.do"
   ]
 }

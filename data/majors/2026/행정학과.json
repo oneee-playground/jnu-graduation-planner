@@ -14,9 +14,6 @@
     "secondMajor": 39,
     "minorCredits": 21
   },
-  "curriculumUrls": [
-    "https://jnupa.jnu.ac.kr/jnupa/14201/subview.do"
-  ],
   "courses": [
     {
       "year": 0,
@@ -86,7 +83,7 @@
       "year": 2,
       "term": 1,
       "reqCategory": "전선",
-      "title": "지역공동체와 복지",
+      "title": "지역공동체와복지",
       "code": "PBA9017",
       "credits": 3
     },
@@ -286,7 +283,7 @@
       "year": 4,
       "term": 1,
       "reqCategory": "전선",
-      "title": "정부와 시민사회",
+      "title": "정부와시민사회",
       "code": "PBA4021",
       "credits": 3
     },

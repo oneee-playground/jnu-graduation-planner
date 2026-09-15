@@ -1,6 +1,6 @@
 {
-  "id": "시설경영",
-  "displayName": "시설경영",
+  "id": "시설경영연계전공",
+  "displayName": "시설경영연계전공",
   "defaultThresholds": {
     "genReq": 0,
     "genElec": 0,
@@ -14,14 +14,11 @@
     "secondMajor": 39,
     "minorCredits": 0
   },
-  "curriculumUrls": [
-    "https://www.jnu.ac.kr/WebApp/web/DBM/ENG/CurriCulumn/CurriCulumnSM.aspx?aYear=2026&aLanguage=KOR&aColl=30000593"
-  ],
   "courses": [
     {
       "year": 1,
       "term": 0,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "회계원리",
       "code": "BUS1002",
       "credits": 3
@@ -45,7 +42,7 @@
     {
       "year": 2,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "가족자원의사결정론",
       "code": "HMM2029",
       "credits": 3
@@ -61,7 +58,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "재무관리",
       "code": "BUS2017",
       "credits": 3
@@ -69,7 +66,7 @@
     {
       "year": 2,
       "term": 2,
-      "reqCategory": "전필",
+      "reqCategory": "전선",
       "title": "마케팅관리론",
       "code": "BUS2018",
       "credits": 3
@@ -117,7 +114,7 @@
     {
       "year": 3,
       "term": 1,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "지역사회영양학",
       "code": "FDN4003",
       "credits": 3
@@ -165,7 +162,7 @@
     {
       "year": 3,
       "term": 2,
-      "reqCategory": "",
+      "reqCategory": "전선",
       "title": "조리과학",
       "code": "FDN1004",
       "credits": 3
