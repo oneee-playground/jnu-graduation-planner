@@ -2,17 +2,17 @@
   "id": "지역·바이오시스템공학과",
   "displayName": "지역·바이오시스템공학과",
   "defaultThresholds": {
-    "genReq": 0,
-    "genElec": 0,
-    "majorReq": 0,
-    "majorElec": 0,
-    "majorAdv": 0,
-    "genSelect": 0,
-    "total": 0,
+    "genReq": 15,
+    "genElec": 15,
+    "majorReq": 15,
+    "majorElec": 33,
+    "majorAdv": 21,
+    "genSelect": 31,
+    "total": 130,
     "minGpa": 1.75,
     "genMax": 45,
-    "secondMajor": 0,
-    "minorCredits": 0
+    "secondMajor": 48,
+    "minorCredits": 21
   },
   "courses": [
     {
