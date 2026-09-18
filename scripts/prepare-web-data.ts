@@ -6,13 +6,19 @@
  * Copied:
  *   data/교양/**            -> website/data/교양/**            (버전 인덱스 + 규칙 + 학기별 편성목록)
  *   data/마이크로디그리.json  -> website/data/마이크로디그리.json  (마이크로디그리 catalog)
- *   data/majors/2026/**     -> website/data/majors/2026/**     (major catalogs + index)
- *   data/majors/2026/연계전공/** -> website/data/majors/2026/연계전공/** (연계전공 catalogs + index)
+ *   data/majors/2026/**     -> website/data/majors/2026/**     (major catalogs)
+ *   data/majors/2026/연계전공/** -> website/data/majors/2026/연계전공/** (연계전공 catalogs)
+ *
+ * `data/majors/` has no hand-maintained `index.json`; the 주전공/연계전공 lists are
+ * derived by scanning the catalog files ({@link loadCatalogIndex}) and the
+ * browser can't scan a directory, so this script *writes* the derived index to
+ * `website/data/majors/2026/index.json` (and `연계전공/index.json`) for the site
+ * to fetch.
  */
 
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
-import { copyFileSync, mkdirSync, readdirSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
 
 /** Recursively copies a directory tree (files + subdirs) to `dest`. */
 function copyDir(src: string, dest: string): void {
@@ -24,8 +30,6 @@ function copyDir(src: string, dest: string): void {
     else copyFileSync(from, to);
   }
 }
-import { assertCatalog } from '../src/lib/catalog.js';
-import { readFileSync } from 'node:fs';
 import {
   DATA_DIR,
   GEN_EDU_DIR,
@@ -67,31 +71,28 @@ copyFileSync(
   resolve(OUT_DIR, '마이크로디그리.json'),
 );
 
-// Major catalogs (주전공) + 연계전공 catalogs: validate every indexed catalog
-// parses, then copy the whole majors tree (top-level files + 연계전공/ subdir).
+// Major catalogs (주전공) + 연계전공 catalogs: derive each list by scanning the
+// catalog files and validate every one parses.
 const majorIndex = loadCatalogIndex();
 for (const entry of majorIndex) loadCatalog(entry); // throws on malformation
 const linkedIndex = loadLinkedCatalogIndex();
 for (const entry of linkedIndex) loadLinkedCatalog(entry);
 
-// Every 연계전공 catalog must be registered in its index (drives the UI list).
 const linkedFiles = readdirSync(LINKED_MAJORS_DIR).filter(
   (f) => f.endsWith('.json') && f !== 'index.json',
 );
-const registered = new Set(linkedIndex.map((e) => e.file));
-for (const f of linkedFiles) {
-  if (!registered.has(f)) {
-    throw new Error(`연계전공 카탈로그가 index.json 에 없음: ${f}`);
-  }
-  // Validate it parses (index entries above only cover registered files).
-  assertCatalog(
-    JSON.parse(readFileSync(resolve(LINKED_MAJORS_DIR, f), 'utf-8')),
-    `연계전공/${f}`,
-  );
-}
 
-// Copy the whole majors tree (top-level catalogs + index + 연계전공/ subdir).
+// Copy the whole majors tree (top-level catalogs + 연계전공/ subdir), then write
+// the derived index.json files the browser fetches (it can't scan a directory).
 copyDir(MAJORS_DIR, OUT_MAJORS_DIR);
+const writeIndex = (dir: string, index: unknown): void =>
+  writeFileSync(
+    resolve(dir, 'index.json'),
+    JSON.stringify(index, null, 2) + '\n',
+    'utf-8',
+  );
+writeIndex(OUT_MAJORS_DIR, majorIndex);
+writeIndex(resolve(OUT_MAJORS_DIR, '연계전공'), linkedIndex);
 const majorFiles = readdirSync(MAJORS_DIR).filter((f) => f.endsWith('.json'));
 
 console.log(

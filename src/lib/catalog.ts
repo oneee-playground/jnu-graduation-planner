@@ -79,7 +79,11 @@ export interface MajorCatalog {
   courses?: CatalogCourse[];
 }
 
-/** Entry in the catalog index (website/data/majors/index.json). */
+/**
+ * Entry in the catalog index. Derived by scanning the catalog files (Node:
+ * {@link import('./dataDir.js')}) and written to
+ * `website/data/majors/2026/index.json` at build time for the browser to fetch.
+ */
 export interface CatalogIndexEntry {
   id: string;
   displayName: string;

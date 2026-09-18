@@ -33,7 +33,7 @@ async function main(): Promise<void> {
 
   const index = loadCatalogIndex();
   const first = index[0];
-  if (!first) throw new Error('No majors in data/majors/2026/index.json');
+  if (!first) throw new Error('No 주전공 catalogs found in data/majors/2026/');
   const catalog = loadCatalog(first);
   const courseCount =
     catalog.courses?.length ??

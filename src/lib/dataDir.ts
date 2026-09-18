@@ -7,18 +7,19 @@
  *   data/교양/index.json          — GenEduIndexEntry[] (입학연도 버전 목록).
  *   data/교양/<dir>/rules.json    — GenEduRules (영역 의무이수 + genMin/genMax).
  *   data/교양/<dir>/<sem>.json    — one semester's 교양 offering list (Course[]).
- *   data/majors/2026/index.json        — CatalogIndexEntry[] (주전공 selectable majors).
- *   data/majors/2026/<file>.json       — one MajorCatalog per department.
- *   data/majors/2026/연계전공/index.json — CatalogIndexEntry[] (연계전공-only list;
- *                                         학칙 §50② — 부/복수/연계 행에서만 선택 가능).
- *   data/majors/2026/연계전공/<file>.json — one MajorCatalog per 연계전공.
+ *   data/majors/2026/<file>.json       — one MajorCatalog per 주전공 (selectable
+ *                                         primary major). No hand-maintained
+ *                                         index: {@link loadCatalogIndex} scans
+ *                                         the directory and derives the list.
+ *   data/majors/2026/연계전공/<file>.json — one MajorCatalog per 연계전공 (학칙 §50②
+ *                                         — selectable only in 부/복수/연계 rows).
  *   data/마이크로디그리.json        — 마이크로디그리 catalog (MicroDegreeCatalog).
  *
  * These functions use `node:fs`, so they run in the CLI / build scripts only —
  * NOT in the browser bundle (the site fetches the copied JSON instead).
  */
 
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 import type { Course } from './course.js';
@@ -61,6 +62,32 @@ function readJson<T>(path: string): T {
   return JSON.parse(readFileSync(path, 'utf-8')) as T;
 }
 
+/** True for a precomposed Hangul syllable (가–힣). */
+function isHangul(ch: string): boolean {
+  return ch >= '가' && ch <= '힣';
+}
+
+/**
+ * Orders two catalog ids 한글-first: at the first differing character, a Hangul
+ * syllable sorts before a non-Hangul one (Latin/digit/punctuation); otherwise
+ * ties break by Unicode code point. Reproduces the previous hand-kept index
+ * order and the browser's `localeCompare('ko')` (e.g. "스마트기계…" before
+ * "스마트ICT…").
+ */
+function compareHangulFirst(a: string, b: string): number {
+  const len = Math.min(a.length, b.length);
+  for (let i = 0; i < len; i++) {
+    const ca = a[i]!;
+    const cb = b[i]!;
+    if (ca === cb) continue;
+    const ha = isHangul(ca);
+    const hb = isHangul(cb);
+    if (ha !== hb) return ha ? -1 : 1;
+    return ca < cb ? -1 : 1;
+  }
+  return a.length - b.length;
+}
+
 /** Loads the 교양 version index from `data/교양/index.json`. */
 export function loadGenEduIndex(): GenEduIndexEntry[] {
   return readJson<GenEduIndexEntry[]>(resolve(GEN_EDU_DIR, 'index.json'));
@@ -92,9 +119,35 @@ export function loadGenEdu(entryYear: number): GenEduVersionData {
   };
 }
 
-/** Loads the major catalog index from `data/majors/2026/index.json`. */
+/**
+ * Scans a majors directory and derives the catalog index from the catalog files
+ * themselves — no hand-maintained `index.json`. Each entry's UI metadata
+ * (`displayName`, `noSecondMajor`, `minorOnly`) is read from the catalog, and
+ * entries are ordered 한글-first (Korean syllables sort before Latin/digits),
+ * matching the previous hand-kept order and the site's `localeCompare('ko')`.
+ */
+function scanCatalogIndex(dir: string): CatalogIndexEntry[] {
+  const files = readdirSync(dir).filter(
+    (f) => f.endsWith('.json') && f !== 'index.json',
+  );
+  const entries = files.map((file) => {
+    const catalog = assertCatalog(readJson<unknown>(resolve(dir, file)), file);
+    const entry: CatalogIndexEntry = {
+      id: catalog.id,
+      displayName: catalog.displayName,
+      file,
+    };
+    if (catalog.noSecondMajor) entry.noSecondMajor = true;
+    if (catalog.minorOnly) entry.minorOnly = true;
+    return entry;
+  });
+  entries.sort((a, b) => compareHangulFirst(a.id, b.id));
+  return entries;
+}
+
+/** Loads the 주전공 catalog index by scanning `data/majors/2026/`. */
 export function loadCatalogIndex(): CatalogIndexEntry[] {
-  return readJson<CatalogIndexEntry[]>(resolve(MAJORS_DIR, 'index.json'));
+  return scanCatalogIndex(MAJORS_DIR);
 }
 
 /** Loads + validates a single major catalog by its index entry. */
@@ -104,14 +157,12 @@ export function loadCatalog(entry: CatalogIndexEntry): MajorCatalog {
 }
 
 /**
- * Loads the 연계전공 index from `data/majors/2026/연계전공/index.json`. 연계전공 are
+ * Loads the 연계전공 index by scanning `data/majors/2026/연계전공/`. 연계전공 are
  * selectable only in the 부/복수/연계 rows (학칙 §50② — a 연계전공 needs a 주전공
  * and cannot stand alone), so they live apart from the 주전공-eligible majors.
  */
 export function loadLinkedCatalogIndex(): CatalogIndexEntry[] {
-  return readJson<CatalogIndexEntry[]>(
-    resolve(LINKED_MAJORS_DIR, 'index.json'),
-  );
+  return scanCatalogIndex(LINKED_MAJORS_DIR);
 }
 
 /** Loads + validates a single 연계전공 catalog by its index entry. */
