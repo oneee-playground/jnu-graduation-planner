@@ -304,6 +304,7 @@ export function toMajorInput(
   }
   return {
     key: index === 0 ? 'major0' : `major${index}`,
+    catalogId: catalog.id,
     role,
     displayName,
     sheetName: majorSheetName(role, displayName, index),

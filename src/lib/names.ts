@@ -11,6 +11,13 @@ export const SHEET = {
   microDegree: '마이크로디그리',
   /** Visible sheet holding lookup tables and the university-wide GPA minimum. */
   reference: '참조',
+  /**
+   * 참고전공 통합 시트: 하나 이상의 참고전공(자기설계전공 등에서 다른 학과 교육과정을
+   * 과목명·학점 자동완성 참조용으로 끌어올 때 쓰는 비-졸업요건 전공)을 한 시트에 모아
+   * 보여준다. 대시보드는 각 참고전공의 숨은 룩업(MajorLookup_<key>)만 과목명·학점 자동완성에
+   * 사용한다(이수구분·소속전공 귀속에는 쓰지 않는다).
+   */
+  referenceMajors: '참고전공',
 } as const;
 
 /**

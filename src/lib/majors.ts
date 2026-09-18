@@ -14,15 +14,52 @@
 
 import type { MajorCourse } from './course.js';
 
-/** 전공 이수 방식 / a major's role in the student's degree plan. */
-export type MajorRole = '주전공' | '복수전공' | '부전공' | '연계전공';
+/**
+ * 전공 이수 방식 / a major's role in the student's degree plan.
+ *
+ * `참고전공` (reference major) is NOT a degree-earning role: it pulls another
+ * department's 교육과정 into the workbook purely so entered course codes can be
+ * auto-filled (과목명·학점) — used mainly by 자율전공학부(자기설계전공) students who
+ * combine courses from many departments. 참고전공 courses do NOT count toward any
+ * graduation requirement, 전공 GPA, nor 소속전공 attribution (they fall through to
+ * 일반선택), and their 이수구분 is left for manual entry.
+ */
+export type MajorRole =
+  '주전공' | '복수전공' | '부전공' | '연계전공' | '참고전공';
 
 export const MAJOR_ROLES: readonly MajorRole[] = [
   '주전공',
   '복수전공',
   '부전공',
   '연계전공',
+  '참고전공',
 ];
+
+/**
+ * 주전공으로 선택하면 반드시 제2전공(복수전공)을 함께 이수해야 하는 학과의 카탈로그 id.
+ *
+ * 자율전공학부(4년): 주전공은 학생이 3개 이상 학과 과목을 조합해 만드는 자기설계전공이며,
+ * 학칙 제50조① 단서("자율전공학부 제외")에 따라 제2전공(복수전공) 이수가 졸업의 필수
+ * 요건이다 — 복수전공을 이수하지 않으면 졸업할 수 없다. 따라서 이 학과를 주전공으로 고른
+ * config는 복수전공 major 가 최소 1개 없으면 생성(빌드)을 차단한다.
+ */
+export const REQUIRES_SECOND_MAJOR_IDS: readonly string[] = ['자율전공학부'];
+
+/**
+ * 자기설계전공(학생이 여러 학과 과목을 조합해 전공선택을 직접 구성) 주전공의 카탈로그 id.
+ *
+ * 자율전공학부(4년)의 전공선택 27학점은 고정 과목 목록이 없고 학생이 승인받아 설계하므로,
+ * 참고전공(다른 학과 교육과정)에서 끌어온 과목을 전공선택으로 인정한다. 따라서 이 학과를
+ * 주전공으로 둔 경우, 참고전공에서만 발견되는 코드의 이수구분 기본값을 '전선'으로 채운다
+ * (사용자가 승인 여부에 따라 직접 수정 가능). 자기설계전공이 아닌 학과는 참고전공 과목이
+ * 자동으로 전공선택으로 잡히지 않는다(참고전공 원래 이수구분을 최하위로만 참고).
+ */
+export const SELF_DESIGN_CATALOG_IDS: readonly string[] = ['자율전공학부'];
+
+/** 주전공이 자기설계전공(자율전공학부 등)인지. */
+export function isSelfDesignPrimary(config: GenerateConfig): boolean {
+  return SELF_DESIGN_CATALOG_IDS.includes(primaryMajor(config).catalogId);
+}
 
 /**
  * Per-major graduation thresholds, taken from the major's catalog (not chosen by
@@ -77,6 +114,8 @@ export function dupCapForRole(role: MajorRole): number {
     case '복수전공':
     case '연계전공':
       return 9;
+    // 주전공 자신, 그리고 참고전공(졸업요건에 관여하지 않는 순수 과목 참조용)은 상한 개념이 없다.
+    case '참고전공':
     case '주전공':
     default:
       return 0;
@@ -87,6 +126,9 @@ export function dupCapForRole(role: MajorRole): number {
 export interface MajorInput {
   /** Unique slug used to scope this major's defined names (e.g. "major0"). */
   key: string;
+  /** The source catalog's stable id (e.g. "자율전공학부"). Drives id-based rules
+   * such as {@link REQUIRES_SECOND_MAJOR_IDS}. */
+  catalogId: string;
   /** The major's role in the student's plan. */
   role: MajorRole;
   /** Human display name, e.g. "전자컴퓨터공학부". */
@@ -128,9 +170,14 @@ export interface GenerateConfig {
   majors: MajorInput[];
 }
 
-/** True if the plan has any 복수/부/연계전공 (i.e. NOT a pure 단일전공). */
+/**
+ * True if the plan has any 복수/부/연계전공 (i.e. NOT a pure 단일전공). 참고전공은
+ * 졸업요건에 관여하지 않으므로 여기서 제외한다(참고전공만 추가한 학생은 여전히 단일전공).
+ */
 export function hasSecondaryMajors(config: GenerateConfig): boolean {
-  return config.majors.some((m) => m.role !== '주전공');
+  return config.majors.some(
+    (m) => m.role !== '주전공' && m.role !== '참고전공',
+  );
 }
 
 /** The single 주전공 (index 0 by contract). */
@@ -138,9 +185,21 @@ export function primaryMajor(config: GenerateConfig): MajorInput {
   return config.majors[0]!;
 }
 
-/** Majors other than the 주전공, in declaration order. */
+/**
+ * Degree-earning secondary majors (복수/부/연계전공), in declaration order.
+ * 참고전공은 졸업요건·중복인정·전공 GPA 어디에도 반영되지 않으므로 제외한다.
+ */
 export function secondaryMajors(config: GenerateConfig): MajorInput[] {
-  return config.majors.slice(1);
+  return config.majors.slice(1).filter((m) => m.role !== '참고전공');
+}
+
+/**
+ * 참고전공(reference majors), in declaration order. 순수 과목 참조용이며 졸업요건에
+ * 반영되지 않는다 — 통합 '참고전공' 시트로만 렌더되고, 대시보드는 과목명·학점 자동완성에만
+ * 이들의 룩업을 사용한다(이수구분·소속전공 귀속에서는 제외).
+ */
+export function referenceMajors(config: GenerateConfig): MajorInput[] {
+  return config.majors.filter((m) => m.role === '참고전공');
 }
 
 /**
@@ -172,5 +231,15 @@ export function validateConfig(config: GenerateConfig): void {
     }
     keys.add(m.key);
     sheets.add(m.sheetName);
+  }
+  // 자율전공학부 등 제2전공(복수전공) 의무 학과: 주전공으로 골랐으면 복수전공 major 가
+  // 최소 1개 있어야 한다 (학칙 제50조① 단서). 없으면 졸업 불가이므로 생성을 차단한다.
+  if (REQUIRES_SECOND_MAJOR_IDS.includes(majors[0]!.catalogId)) {
+    const hasDouble = majors.some((m) => m.role === '복수전공');
+    if (!hasDouble) {
+      throw new Error(
+        `${majors[0]!.displayName}은(는) 복수전공(제2전공) 이수가 졸업 필수 요건입니다. 복수전공을 하나 이상 추가해 주세요.`,
+      );
+    }
   }
 }

@@ -8,7 +8,9 @@ import {
 } from '../lib/names.js';
 import {
   hasSecondaryMajors,
+  isSelfDesignPrimary,
   primaryMajor,
+  referenceMajors,
   secondaryMajors,
   type GenerateConfig,
   type MajorInput,
@@ -791,9 +793,30 @@ function keyMatchChain(
 /**
  * 소속전공 chain: returns the KEY of the first major whose lookup matches the 코드
  * (주전공 first), else "" (교양/unknown).
+ *
+ * 자기설계전공(자율전공학부)일 때는 seed 에 참고전공 계층을 둔다: 학위전공 어디에도 없고
+ * 참고전공에서만 발견되는 코드는 주전공(자율전공)에 귀속시킨다. 이수구분 기본값은 '일선'이라
+ * 그대로면 전공에 산입되지 않지만, 사용자가 이수구분을 '전선'으로 바꾸면(드롭다운) owner=주전공과
+ * 맞물려 전공선택(전선) 이수학점 요건·전공 GPA(categoryEarnedForMajorExpr, owner=primary)에
+ * 잡힌다. 참고전공은 학위전공/교양보다 낮은 계층이라, 학위전공/교양이 먼저 잡으면 그쪽이 이긴다.
  */
-function ownerChain(majors: MajorInput[], codeCell: string): string {
-  const expr = keyMatchChain(majors, codeCell, '""');
+function ownerChain(
+  majors: MajorInput[],
+  codeCell: string,
+  selfDesign: { primaryKey: string; references: MajorInput[] } | null = null,
+): string {
+  let seed = '""';
+  if (selfDesign && selfDesign.references.length > 0) {
+    seed = foldLookups(selfDesign.references, '""', (m, inner) => {
+      const codeHit = vlookup(
+        codeCell,
+        majorLookupName(m.key),
+        LOOKUP_COL.code,
+      );
+      return `IF(IFERROR(${codeHit},"")=${codeCell},"${selfDesign.primaryKey}",${inner})`;
+    });
+  }
+  const expr = keyMatchChain(majors, codeCell, seed);
   return `IF(${codeCell}="","",${expr})`;
 }
 
@@ -880,21 +903,78 @@ function secondarySuffixMap(secondaries: MajorInput[]): Map<string, string> {
 }
 
 /**
+ * 자기설계전공에서 참고전공에서만 발견된 코드의 이수구분 기본 표시값. 값은 '일선'이지만
+ * 참고전공 소스이므로 사용자가 드롭다운으로 '전선'으로 바꿀 수 있음을 알린다. 접두어가
+ * '일선'이라 catCrit 의 와일드카드('일선*')로 일선으로 집계된다(전공 미산입). 사용자가
+ * '전선'으로 바꾸면 '전선*'로 잡혀 전공선택 이수학점·전공 GPA 에 산입된다.
+ */
+const REF_ELECTIVE_HINT = `${CATEGORY.genSelect}(변경가능)`;
+
+/**
+ * 이수구분 기본값 체인. 우선순위(높음→낮음): 학위전공(주전공 우선, first-match) → 교양 →
+ * 참고전공(자기설계전공만) → 최종 fallback('일선').
+ *
+ * 참고전공 과목의 이수구분:
+ *  · 그 외 학과: 참고전공은 졸업요건·전공 GPA 에 관여하지 않아야 하므로(오산입 방지) 참고전공
+ *    계층을 넣지 않는다. 학위전공·교양 어디에도 없으면 항상 최종 fallback 인 '일선'.
+ *  · 자기설계전공(자율전공학부 등): 참고전공에서만 발견되는 코드는 '일선(변경가능)'으로 표시한다.
+ *    교양 과목이라면 이미 상위 교양 계층에서 교필/교선으로 잡히므로, 여기까지 내려오는 참고전공
+ *    코드는 교양이 아닌 전공성 과목뿐이다. 기본값은 '일선'(집계상 미산입)이며, 사용자가 승인받아
+ *    전공선택으로 설계한 과목은 이수구분 셀의 드롭다운으로 '전선'을 직접 선택한다(그때 owner=
+ *    주전공 귀속과 맞물려 전공선택 이수학점·전공 GPA 에 산입된다).
+ *
+ * 최종 fallback 은 어디에도 없는 코드에 대한 값으로 항상 '일선'이다.
+ */
+function categoryBaseChain(
+  degreeMajors: MajorInput[],
+  references: MajorInput[],
+  codeCell: string,
+  selfDesign: boolean,
+): string {
+  const finalFallback = `"${CATEGORY.genSelect}"`;
+  // 참고전공 계층(교양 아래, fallback 위)은 자기설계전공일 때만: 참고전공에서 발견되면
+  // '일선(변경가능)'으로 표시(집계는 '일선*'로 일선 처리). 없으면 그냥 '일선'.
+  const refSeed = selfDesign
+    ? foldLookups(references, finalFallback, (m, inner) => {
+        const codeHit = vlookup(
+          codeCell,
+          majorLookupName(m.key),
+          LOOKUP_COL.code,
+        );
+        return `IF(IFERROR(${codeHit},"")=${codeCell},"${REF_ELECTIVE_HINT}",${inner})`;
+      })
+    : finalFallback;
+  // 교양 계층: 학위전공 다음, 참고전공보다 위. 교양 편성에 있으면 교필/교선.
+  const genSeed = `IFERROR(${vlookup(codeCell, NAME.genEduLookup, LOOKUP_COL.reqCategory)},${refSeed})`;
+  // 학위전공 계층(최상위, 주전공 우선 first-match).
+  const expr = foldLookups(
+    degreeMajors,
+    genSeed,
+    (m, inner) =>
+      `IFERROR(${vlookup(codeCell, majorLookupName(m.key), LOOKUP_COL.reqCategory)},${inner})`,
+  );
+  return `IF(${codeCell}="","",${expr})`;
+}
+
+/**
  * 입력 블록 이수구분 표시값. 기본 이수구분(교필/전선/…)에, 이 과목을 소유(첫 매칭)한 전공이
  * 복수/부/연계전공이면 꼬리표를 붙인다(예: "전선(복전1)"). 주전공·교양·일선은 기본값만.
- * 소속전공(owner) 셀은 같은 행의 숨은 헬퍼로 이미 계산돼 있어 이를 참조한다.
+ * 소속전공(owner) 셀은 같은 행의 숨은 헬퍼로 이미 계산돼 있어 이를 참조한다. 참고전공은
+ * owner 체인에서 제외되므로 꼬리표가 붙지 않는다(순수 표시용 기본 이수구분만).
  */
 function categoryWithMajorSuffix(
-  majors: MajorInput[],
+  degreeMajors: MajorInput[],
+  references: MajorInput[],
   secondaries: MajorInput[],
   codeCell: string,
   ownerCell: string,
+  selfDesign: boolean,
 ): string {
-  const base = autoFillChain(
-    majors,
+  const base = categoryBaseChain(
+    degreeMajors,
+    references,
     codeCell,
-    LOOKUP_COL.reqCategory,
-    `"${CATEGORY.genSelect}"`,
+    selfDesign,
   );
   const suffixes = secondarySuffixMap(secondaries);
   if (suffixes.size === 0) return base;
@@ -915,6 +995,15 @@ export function dashboardSheet(
   const primary = primaryMajor(config);
   const secondaries = secondaryMajors(config);
   const multi = hasSecondaryMajors(config);
+  // 참고전공(reference majors)은 과목명·학점 자동완성에만 쓰이고 졸업요건·소속전공 귀속에는
+  // 관여하지 않는다. 이수구분·소속전공(owner) 체인은 참고전공을 제외한 학위 전공만으로 만든다.
+  // (autoFillChain 의 과목명·학점 룩업에는 참고전공까지 포함된 전체 `majors` 를 그대로 쓴다.)
+  const degreeMajors = majors.filter((m) => m.role !== '참고전공');
+  // 참고전공(reference majors). 자기설계전공일 때 owner 귀속(주전공)에 참고한다.
+  const references = referenceMajors(config);
+  // 주전공이 자기설계전공(자율전공학부)인지: 참고전공 소스 코드를 주전공에 owner 귀속하고,
+  // 이수구분 셀에 일선/전선 드롭다운을 달지 결정한다.
+  const selfDesign = isSelfDesignPrimary(config);
 
   // 교양 영역 의무이수: 공통 요건 + 사용자 계열에 해당하는 계열별 요건만 표시한다
   // (다른 계열용 행은 아예 생성하지 않는다). 요건 집합은 입학연도 버전 규칙에서 온다.
@@ -1353,7 +1442,7 @@ export function dashboardSheet(
     { value: '학점충족', style: 'header' },
     { value: '전필이수', style: 'header' },
     { value: '전필충족', style: 'header' },
-    { value: '중복/인정', style: 'header' },
+    { value: '인정/상한', style: 'header' },
     { value: '초과학점', style: 'header' },
     { value: 'GPA(전공)', style: 'header' },
   ];
@@ -1401,12 +1490,12 @@ export function dashboardSheet(
           ),
       },
       {
-        // 중복/인정 = "실제 중복 공유학점 / 실제 인정된 중복학점". 실제중복(dupRaw)은
-        // 주전공과 공통인 과목의 총 학점, 인정은 MIN(dupRaw, 상한). "36/9" 처럼 상한
-        // 적용과 초과 규모를 함께 보여준다 (복수·연계 9 / 부전공 6, 지침 제9조②③).
+        // 인정/상한 = "실제 인정된 중복학점 / 중복인정 상한". 인정은 MIN(공통과목학점, 상한),
+        // 상한은 역할별 고정값(복수·연계 9 / 부전공 6, 지침 제9조②③). 공통과목이 없어도
+        // "0/9" 처럼 얼마까지 중복인정 가능한지(상한)를 함께 보여준다.
         style: 'computedRight',
         formula: (r: RefApi) =>
-          `(${dupRawExpr(r, m.key)})&"/"&(${dupAppliedExpr(r, m)})`,
+          `(${dupAppliedExpr(r, m)})&"/"&(${r.ref(dupCapName(m))})`,
       },
       {
         // 초과학점 = (A) 주전공 전선에 계상된 공유(중복)과목 학점 중 이 복수전공으로
@@ -1898,17 +1987,24 @@ export function dashboardSheet(
             // Auto-categorized from the code across the major lookup chain (주전공
             // first), then 교양; unknown codes fall back to 일선. 복수/부/연계전공이
             // 소유(첫 매칭)한 과목은 "전선(복전1)"처럼 전공 꼬리표를 붙인다. Editable.
+            // 자기설계전공(자율전공학부)이면 참고전공에서 끌어온 과목을 승인 여부에 따라
+            // 일선↔전선으로 바꿀 수 있도록 일선/전선 드롭다운을 단다(고르면 수식을 덮어쓴다).
             header: '이수구분',
             width: 14,
             style: 'computed',
             name: COL.category,
             locked: false,
+            dropdown: selfDesign
+              ? [CATEGORY.genSelect, CATEGORY.majorElec]
+              : undefined,
             formula: (_e, _r, cell: ColumnRefs) =>
               categoryWithMajorSuffix(
-                majors,
+                degreeMajors,
+                references,
                 secondaries,
                 cell.col(COL.code),
                 cell.rowCell(COL.owner),
+                selfDesign,
               ),
           },
         ],
@@ -1954,7 +2050,11 @@ export function dashboardSheet(
             name: COL.owner,
             locked: false,
             formula: (_e, _r, cell) =>
-              ownerChain(majors, cell.rowCell(COL.code)),
+              ownerChain(
+                degreeMajors,
+                cell.rowCell(COL.code),
+                selfDesign ? { primaryKey: primary.key, references } : null,
+              ),
           },
           {
             // Secondary major key this 주전공-owned 코드 is 중복인정 대상으로 매칭되는

@@ -5,8 +5,14 @@
 import './generate.bundle.js';
 
 // Roles selectable in the repeatable secondary-major list (주전공 is a single
-// dropdown handled separately). 부전공/복수/연계 are all unlimited.
-const EXTRA_ROLES = ['복수전공', '부전공', '연계전공'];
+// dropdown handled separately). 부전공/복수/연계 are all unlimited. 참고전공은 졸업
+// 요건에 반영되지 않는 과목 참조용 전공(자기설계전공 등에서 다른 학과 교육과정을
+// 과목명·학점 자동완성용으로 끌어올 때 사용)으로, 개수 제한 없이 추가할 수 있다.
+const EXTRA_ROLES = ['복수전공', '부전공', '연계전공', '참고전공'];
+
+// 주전공으로 고르면 복수전공(제2전공) 이수가 졸업 필수인 학과의 카탈로그 id.
+// src/lib/majors.ts 의 REQUIRES_SECOND_MAJOR_IDS 와 반드시 일치시킨다.
+const REQUIRES_SECOND_MAJOR_IDS = ['자율전공학부'];
 
 const statusEl = document.getElementById('status');
 const primarySel = document.getElementById('primary-major');
@@ -37,7 +43,9 @@ function allEntries() {
  *  - 연계전공 → 연계전공 index.
  *  - 부전공 → 주전공 카탈로그 중 부·복수 불가 학과(noSecondMajor)를 뺀 것. 부전공
  *    전용 학과(minorOnly, 예: 양자보안차세대통신융합전공)는 여기에만 나타난다.
- *  - 복수전공 → 주전공 카탈로그 중 noSecondMajor·minorOnly 를 모두 뺀 것.
+ *  - 복수전공 / 참고전공 → 주전공 카탈로그 중 noSecondMajor·minorOnly 를 모두 뺀 것.
+ *    (참고전공은 순수 과목 참조용이지만, 참조 대상은 복수전공 이수 가능 학과와 같은
+ *    범위로 노출한다 — 부전공 전용(minorOnly)·자체 학위 불가 학과(noSecondMajor)는 제외.)
  *  - else (주전공) → 주전공 카탈로그 중 minorOnly(부전공 전용)를 뺀 것.
  */
 function entriesForRole(role) {
@@ -45,7 +53,7 @@ function entriesForRole(role) {
   if (role === '부전공') {
     return catalogIndex.filter((e) => !e.noSecondMajor);
   }
-  if (role === '복수전공') {
+  if (role === '복수전공' || role === '참고전공') {
     return catalogIndex.filter((e) => !e.noSecondMajor && !e.minorOnly);
   }
   return catalogIndex.filter((e) => !e.minorOnly);
@@ -206,6 +214,22 @@ form.addEventListener('submit', async (e) => {
       sel.selectedTrack = trackSel.value;
     }
     selections.push(sel);
+  }
+
+  // 자율전공학부 등 제2전공(복수전공) 의무 학과를 주전공으로 골랐으면, 복수전공이 최소
+  // 하나 있어야 한다(학칙 제50조① 단서). 없으면 서버·CLI 와 동일하게 생성을 막는다.
+  if (REQUIRES_SECOND_MAJOR_IDS.includes(primary.catalogId)) {
+    const hasDouble = selections.some((s) => s.role === '복수전공');
+    if (!hasDouble) {
+      const name =
+        allEntries().find((e) => e.id === primary.catalogId)?.displayName ??
+        primary.catalogId;
+      setStatus(
+        `${name}은(는) 복수전공(제2전공)이 졸업 필수 요건입니다. '전공 추가'로 복수전공을 하나 이상 추가해 주세요.`,
+        'error',
+      );
+      return;
+    }
   }
 
   const student = {

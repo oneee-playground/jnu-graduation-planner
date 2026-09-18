@@ -9,10 +9,15 @@
 import ExcelJS from 'exceljs';
 import type { GenEduVersionData } from './genEdu.js';
 import { SHEET } from './names.js';
-import { validateConfig, type GenerateConfig } from './majors.js';
+import {
+  referenceMajors,
+  validateConfig,
+  type GenerateConfig,
+} from './majors.js';
 import type { MicroDegree } from './microdegree.js';
 import { renderWorkbook } from './template/index.js';
 import { referenceSheet } from '../sheets/reference.js';
+import { referenceMajorSheet } from '../sheets/referenceMajorSheet.js';
 import { genEduSheet } from '../sheets/genEdu.js';
 import { majorSheet } from '../sheets/majorSheet.js';
 import { microDegreeSheet } from '../sheets/microDegree.js';
@@ -31,11 +36,17 @@ export async function buildWorkbook(
   wb.created = new Date();
   wb.calcProperties.fullCalcOnLoad = true;
 
-  const majorSheets = config.majors.map((m) => majorSheet(m));
+  // 참고전공은 개별 시트 대신 하나의 통합 '참고전공' 시트로 렌더한다. 나머지 전공
+  // (주/복수/부/연계)은 각자 졸업요건 시트를 가진다.
+  const refs = referenceMajors(config);
+  const refKeys = new Set(refs.map((m) => m.key));
+  const degreeMajors = config.majors.filter((m) => !refKeys.has(m.key));
+  const majorSheets = degreeMajors.map((m) => majorSheet(m));
 
   await renderWorkbook(wb, [
     dashboardSheet(config, genEdu.rules),
     ...majorSheets,
+    ...(refs.length > 0 ? [referenceMajorSheet(config)] : []),
     genEduSheet(genEdu),
     microDegreeSheet(microDegrees),
     referenceSheet(config, genEdu.rules),
@@ -43,7 +54,8 @@ export async function buildWorkbook(
 
   orderSheets(wb, [
     SHEET.dashboard,
-    ...config.majors.map((m) => m.sheetName),
+    ...degreeMajors.map((m) => m.sheetName),
+    ...(refs.length > 0 ? [SHEET.referenceMajors] : []),
     SHEET.genEdu,
     SHEET.microDegree,
     SHEET.reference,
