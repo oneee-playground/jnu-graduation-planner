@@ -78,6 +78,8 @@ export function assertMicroDegreeCatalog(
         `Malformed micro-degree catalog (${source}): bad degree entry near no=${d?.no}`,
       );
     }
+    // 이수기준에서 필요학점을 못 읽으면 빌드 중이 아니라 로딩 시점에 실패시킨다.
+    requiredCredits(d);
   }
   return c as MicroDegreeCatalog;
 }

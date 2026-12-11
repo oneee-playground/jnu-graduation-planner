@@ -15,11 +15,14 @@ import {
   type CellValue,
   type DefinedNameSpec,
   type RichText,
+  type Region,
   type SheetSpec,
 } from '../lib/template/index.js';
 import {
   hiddenLookupColumns,
   lookupRegion,
+  termLabel,
+  yearLabel,
   type LookupRow,
 } from './courseSheet.js';
 
@@ -64,45 +67,202 @@ function namedSubtotalCell(name: string, names: string[]): CellSpec {
   return { ...subtotalCell(names), name };
 }
 
-/** Human 학기 label for a numeric term (1 -> "1학기", 2 -> "2학기", 0 -> "전체"). */
-function termLabel(term: number): string {
-  return term === 0 ? '전체' : `${term}학기`;
+function buildThresholdRegion(
+  input: MajorInput,
+  n: (field: MajorField) => string,
+): Region {
+  const { sheetName, role, thresholds } = input;
+  return block(
+    [
+      [{ value: `${sheetName} 졸업요건 (${role})`, style: 'label' }],
+      [
+        { value: '교양', style: 'header' },
+        { value: '', style: 'header' },
+        { value: '', style: 'header' },
+        { value: '전공', style: 'header' },
+        { value: '', style: 'header' },
+        { value: '', style: 'header' },
+        { value: '', style: 'header' },
+        { value: '', style: 'header' },
+        { value: '일반선택', style: 'header' },
+        { value: '졸업학점', style: 'header' },
+      ],
+      [
+        { value: '교양필수', style: 'header' },
+        { value: '교양선택', style: 'header' },
+        { value: '소계', style: 'header' },
+        { value: '전공필수', style: 'header' },
+        { value: '전공선택', style: 'header' },
+        { value: '전공기본소계', style: 'header' },
+        { value: '전공심화', style: 'header' },
+        { value: '전공계', style: 'header' },
+        { value: '', style: 'header' },
+        { value: '', style: 'header' },
+      ],
+      [
+        reqCell(n('genReq'), thresholds.genReq),
+        reqCell(n('genElec'), thresholds.genElec),
+        subtotalCell([n('genReq'), n('genElec')]),
+        reqCell(n('majorReq'), thresholds.majorReq),
+        reqCell(n('majorElec'), thresholds.majorElec),
+        subtotalCell([n('majorReq'), n('majorElec')]),
+        reqCell(n('majorAdv'), thresholds.majorAdv),
+        subtotalCell([n('majorReq'), n('majorElec'), n('majorAdv')]),
+        reqCell(n('genSelect'), thresholds.genSelect),
+        reqCell(n('total'), thresholds.total),
+      ],
+    ],
+    {
+      at: 3,
+      startCol: 1,
+      merges: [
+        { row: 0, col: 0, colSpan: 10 },
+        { row: 1, col: 0, colSpan: 3 },
+        { row: 1, col: 3, colSpan: 5 },
+        { row: 1, col: 8, rowSpan: 2 },
+        { row: 1, col: 9, rowSpan: 2 },
+      ],
+    },
+  );
 }
 
-/** Human 학년 label; 0 means 전체학년 (course offered across all years). */
-function yearLabel(year: number): string {
-  return year === 0 ? '전체' : `${year}`;
+function buildSecondaryMinimumRegion(
+  input: MajorInput,
+  n: (field: MajorField) => string,
+): Region[] {
+  const { role, thresholds } = input;
+  if (role === '부전공') {
+    return [
+      block(
+        [
+          [{ value: '부전공 최소 이수학점', style: 'header' }],
+          [],
+          [reqCell(n('minorCredits'), thresholds.minorCredits ?? 21)],
+        ],
+        { at: 4, startCol: 12, merges: [{ row: 0, col: 0, rowSpan: 2 }] },
+      ),
+    ];
+  }
+  if (role === '복수전공' || role === '연계전공') {
+    return [
+      block(
+        [
+          [{ value: `${role} 최소 이수학점`, style: 'header' }],
+          [],
+          [
+            namedSubtotalCell(n('secondMajor'), [
+              n('majorReq'),
+              n('majorElec'),
+            ]),
+          ],
+        ],
+        { at: 4, startCol: 12, merges: [{ row: 0, col: 0, rowSpan: 2 }] },
+      ),
+    ];
+  }
+  return [];
 }
 
+function buildMajorCurriculumRegion(
+  input: MajorInput,
+  lookup: string,
+  lookupRows: LookupRow[],
+): Region[] {
+  const { sheetName, courses, tracks, selectedTrack } = input;
+  const hasTracks = tracks.length > 0;
+  return [
+    title(`${sheetName} 교육과정`, { at: 8, height: 22, style: 'label' }),
+    table<MajorCourse>({
+      at: 9,
+      startCol: 1,
+      columns: [
+        {
+          header: '학년',
+          width: 8,
+          style: 'computed',
+          value: (c) => yearLabel(c.year),
+        },
+        {
+          header: '학기',
+          width: 8,
+          style: 'computed',
+          value: (c) => termLabel(c.term),
+        },
+        {
+          header: '이수구분',
+          width: 10,
+          style: 'computed',
+          value: (c) => c.reqCategory,
+        },
+        {
+          header: '교과목명',
+          width: 30,
+          style: 'computed',
+          value: (c) => c.title,
+        },
+        {
+          header: '교과목코드',
+          width: 14,
+          style: 'computed',
+          value: (c) => c.code,
+        },
+        {
+          header: '학점',
+          width: 8,
+          style: 'computed',
+          numFmt: '0.0',
+          value: (c) => c.credits,
+        },
+        ...(hasTracks
+          ? [
+              {
+                header: '세부전공',
+                width: 22,
+                style: 'computed' as const,
+                value: (c: MajorCourse) => trackCellValue(c, selectedTrack),
+              },
+            ]
+          : []),
+      ],
+      rows: courses,
+    }),
+    lookupRegion(lookup, lookupRows, lookupRows.length, 14),
+  ];
+}
+
+function trackCellValue(
+  course: MajorCourse,
+  selectedTrack: string | undefined,
+): CellValue {
+  const note = (course.note ?? '').trim();
+  if (note === '') return undefined;
+  if (!selectedTrack) return note;
+  if (note === TRACK_COMMON) return [{ text: note, bold: true }];
+  const tokens = note.split(',').map((t) => t.trim());
+  if (!tokens.includes(selectedTrack)) return note;
+  const runs: RichText = [];
+  tokens.forEach((tok, i) => {
+    if (i > 0) runs.push({ text: ', ' });
+    runs.push({ text: tok, bold: tok === selectedTrack });
+  });
+  return runs;
+}
+
+/**
+ * 전공 시트 진입점. threshold 셀, 세부전공 track rich text, 교육과정 행, hidden lookup,
+ * 최소 이수학점 정의명이 하나의 셀 배치와 정의명 바인딩으로 묶여 있다. 이 계약을 임의로 분해하면
+ * 대시보드가 읽는 전공 정의명 위치가 깨질 수 있으므로, 순수 track/lookup 변환만 외부 helper로
+ * 분리하고 시트 배치는 이 함수에서 오케스트레이션한다.
+ */
 export function majorSheet(input: MajorInput): SheetSpec {
-  const { key, role, sheetName, thresholds, courses, tracks } = input;
+  const { key, role, sheetName, courses } = input;
   const n = (field: MajorField): string => majorName(key, field);
   const lookup = majorLookupName(key);
-  // 세부전공(비고) column renders only for a 학부 (tracks present); a single 학과
-  // (e.g. 국어국문학과) gets no extra column.
-  const hasTracks = tracks.length > 0;
-  const selectedTrack = input.selectedTrack;
   // Renders a course's 세부전공 cell, bolding ONLY the part that matches the
   // chosen 세부전공 (not the whole cell). A 공통 course belongs to every track,
   // so its single token is bold. A multi-track note (e.g. "인공지능, 소프트웨어")
   // bolds just the matching token, leaving the others plain. Rows unrelated to
   // the selected track (or when no track is chosen) render as plain text.
-  const trackCellValue = (c: MajorCourse): CellValue => {
-    const note = (c.note ?? '').trim();
-    if (note === '') return undefined;
-    if (!selectedTrack) return note;
-    // 공통: the whole token is part of the selected 세부전공.
-    if (note === TRACK_COMMON) return [{ text: note, bold: true }];
-    const tokens = note.split(',').map((t) => t.trim());
-    if (!tokens.includes(selectedTrack)) return note;
-    // Rebuild "a, b, c" bolding only the token equal to the selected track.
-    const runs: RichText = [];
-    tokens.forEach((tok, i) => {
-      if (i > 0) runs.push({ text: ', ' });
-      runs.push({ text: tok, bold: tok === selectedTrack });
-    });
-    return runs;
-  };
 
   const lookupRows: LookupRow[] = courses.map((c) => ({
     code: c.code,
@@ -158,164 +318,15 @@ export function majorSheet(input: MajorInput): SheetSpec {
       // --- 졸업소요학점 (기준점수): read-only constant table, group headers merged. ---
       // The sheet has no separate big title; its name/role is folded in as the
       // requirements block's own title row (merged across the table width).
-      block(
-        [
-          [{ value: `${sheetName} 졸업요건 (${role})`, style: 'label' }],
-          [
-            { value: '교양', style: 'header' },
-            { value: '', style: 'header' },
-            { value: '', style: 'header' },
-            { value: '전공', style: 'header' },
-            { value: '', style: 'header' },
-            { value: '', style: 'header' },
-            { value: '', style: 'header' },
-            { value: '', style: 'header' },
-            { value: '일반선택', style: 'header' },
-            { value: '졸업학점', style: 'header' },
-          ],
-          [
-            { value: '교양필수', style: 'header' },
-            { value: '교양선택', style: 'header' },
-            { value: '소계', style: 'header' },
-            { value: '전공필수', style: 'header' },
-            { value: '전공선택', style: 'header' },
-            { value: '전공기본소계', style: 'header' },
-            { value: '전공심화', style: 'header' },
-            { value: '전공계', style: 'header' },
-            { value: '', style: 'header' },
-            { value: '', style: 'header' },
-          ],
-          [
-            reqCell(n('genReq'), thresholds.genReq),
-            reqCell(n('genElec'), thresholds.genElec),
-            subtotalCell([n('genReq'), n('genElec')]),
-            reqCell(n('majorReq'), thresholds.majorReq),
-            reqCell(n('majorElec'), thresholds.majorElec),
-            subtotalCell([n('majorReq'), n('majorElec')]),
-            reqCell(n('majorAdv'), thresholds.majorAdv),
-            subtotalCell([n('majorReq'), n('majorElec'), n('majorAdv')]),
-            reqCell(n('genSelect'), thresholds.genSelect),
-            reqCell(n('total'), thresholds.total),
-          ],
-        ],
-        {
-          at: 3,
-          startCol: 1,
-          merges: [
-            { row: 0, col: 0, colSpan: 10 }, // title row across the whole table
-            { row: 1, col: 0, colSpan: 3 }, // 교양 over 교양필수/교양선택/소계
-            { row: 1, col: 3, colSpan: 5 }, // 전공 over 전공필수..전공계
-            { row: 1, col: 8, rowSpan: 2 }, // 일반선택 (no leaf label)
-            { row: 1, col: 9, rowSpan: 2 }, // 졸업학점 (no leaf label)
-          ],
-        },
-      ),
+      buildThresholdRegion(input, n),
 
       // --- 다중전공 최소 이수학점 (부전공/복수/연계 roles), 졸업소요학점 표 오른쪽(col L) ---
       // 한 열(L) 안에서 세로로: 라벨은 L4:L5 로 세로 병합, 값은 L6 에 둔다.
       // 중복인정 상한은 역할별 고정값이라 여기가 아니라 참조 시트에 둔다.
-      ...(role === '부전공'
-        ? [
-            block(
-              [
-                [{ value: '부전공 최소 이수학점', style: 'header' }],
-                [], // L5: 라벨 병합 영역(빈 행)
-                [reqCell(n('minorCredits'), thresholds.minorCredits ?? 21)],
-              ],
-              {
-                at: 4,
-                startCol: 12,
-                merges: [
-                  { row: 0, col: 0, rowSpan: 2 }, // 라벨: L4:L5 세로 병합
-                ],
-              },
-            ),
-          ]
-        : role === '복수전공' || role === '연계전공'
-          ? [
-              block(
-                [
-                  [{ value: `${role} 최소 이수학점`, style: 'header' }],
-                  [], // L5: 라벨 병합 영역(빈 행)
-                  [
-                    // 전공기본소계(전필+전선). 전공심화는 복수전공 이수 시 제외.
-                    namedSubtotalCell(n('secondMajor'), [
-                      n('majorReq'),
-                      n('majorElec'),
-                    ]),
-                  ],
-                ],
-                {
-                  at: 4,
-                  startCol: 12,
-                  merges: [
-                    { row: 0, col: 0, rowSpan: 2 }, // 라벨: L4:L5 세로 병합
-                  ],
-                },
-              ),
-            ]
-          : []),
+      ...buildSecondaryMinimumRegion(input, n),
 
-      // --- 교육과정 (read-only, department 교육과정 style) ---
-      title(`${sheetName} 교육과정`, { at: 8, height: 22, style: 'label' }),
-      table<MajorCourse>({
-        at: 9,
-        startCol: 1,
-        columns: [
-          {
-            header: '학년',
-            width: 8,
-            style: 'computed',
-            value: (c) => yearLabel(c.year),
-          },
-          {
-            header: '학기',
-            width: 8,
-            style: 'computed',
-            value: (c) => termLabel(c.term),
-          },
-          {
-            header: '이수구분',
-            width: 10,
-            style: 'computed',
-            value: (c) => c.reqCategory,
-          },
-          {
-            header: '교과목명',
-            width: 30,
-            style: 'computed',
-            value: (c) => c.title,
-          },
-          {
-            header: '교과목코드',
-            width: 14,
-            style: 'computed',
-            value: (c) => c.code,
-          },
-          {
-            header: '학점',
-            width: 8,
-            style: 'computed',
-            numFmt: '0.0',
-            value: (c) => c.credits,
-          },
-          ...(hasTracks
-            ? [
-                {
-                  header: '세부전공',
-                  width: 22,
-                  style: 'computed' as const,
-                  // Bold ONLY the token matching the chosen 세부전공, not the cell.
-                  value: (c: MajorCourse) => trackCellValue(c),
-                },
-              ]
-            : []),
-        ],
-        rows: courses,
-      }),
-
-      // --- Hidden code-first lookup helper (MajorLookup_<key>), cols N..S ---
-      lookupRegion(lookup, lookupRows, lookupRows.length, 14),
+      // --- 교육과정 + hidden lookup helper ---
+      ...buildMajorCurriculumRegion(input, lookup, lookupRows),
     ],
     definedNames,
     // Everything on a major sheet is read-only (values are baked at generation

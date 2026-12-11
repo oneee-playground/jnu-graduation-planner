@@ -18,18 +18,13 @@
 
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
-import { copyFileSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
-
-/** Recursively copies a directory tree (files + subdirs) to `dest`. */
-function copyDir(src: string, dest: string): void {
-  mkdirSync(dest, { recursive: true });
-  for (const entry of readdirSync(src, { withFileTypes: true })) {
-    const from = resolve(src, entry.name);
-    const to = resolve(dest, entry.name);
-    if (entry.isDirectory()) copyDir(from, to);
-    else copyFileSync(from, to);
-  }
-}
+import {
+  copyFileSync,
+  mkdirSync,
+  readdirSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs';
 import {
   DATA_DIR,
   GEN_EDU_DIR,
@@ -45,6 +40,17 @@ import {
   loadMicroDegree,
 } from '../src/lib/dataDir.js';
 
+/** Recursively copies a directory tree (files + subdirs) to `dest`. */
+function copyDir(src: string, dest: string): void {
+  mkdirSync(dest, { recursive: true });
+  for (const entry of readdirSync(src, { withFileTypes: true })) {
+    const from = resolve(src, entry.name);
+    const to = resolve(dest, entry.name);
+    if (entry.isDirectory()) copyDir(from, to);
+    else copyFileSync(from, to);
+  }
+}
+
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = resolve(__dirname, '..');
 const OUT_DIR = resolve(REPO_ROOT, 'website/data');
@@ -52,6 +58,8 @@ const OUT_DIR = resolve(REPO_ROOT, 'website/data');
 const OUT_MAJORS_DIR = resolve(OUT_DIR, 'majors', MAJORS_YEAR);
 const OUT_GEN_EDU_DIR = resolve(OUT_DIR, '교양');
 
+// Start clean so catalogs/교양 files deleted or renamed in data/ don't linger.
+rmSync(OUT_DIR, { recursive: true, force: true });
 mkdirSync(OUT_MAJORS_DIR, { recursive: true });
 
 // 교양 versioned data: validate every version parses (index + rules + each
@@ -77,6 +85,12 @@ const majorIndex = loadCatalogIndex();
 for (const entry of majorIndex) loadCatalog(entry); // throws on malformation
 const linkedIndex = loadLinkedCatalogIndex();
 for (const entry of linkedIndex) loadLinkedCatalog(entry);
+// The browser caches catalogs by id across both lists, so ids must be unique.
+const seenIds = new Set<string>();
+for (const { id } of [...majorIndex, ...linkedIndex]) {
+  if (seenIds.has(id)) throw new Error(`Duplicate catalog id: ${id}`);
+  seenIds.add(id);
+}
 
 const linkedFiles = readdirSync(LINKED_MAJORS_DIR).filter(
   (f) => f.endsWith('.json') && f !== 'index.json',

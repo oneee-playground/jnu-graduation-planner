@@ -1,7 +1,8 @@
 name: Deploy website to GitHub Pages
 
 # Deploys the static website (website/) to GitHub Pages on every push to main.
-# The site is plain HTML/CSS/JS — no build step required.
+# The site is plain HTML/CSS/JS plus generated assets (website/data/ and
+# generate.bundle.js) produced by `npm run web:build`.
 
 on:
   push:

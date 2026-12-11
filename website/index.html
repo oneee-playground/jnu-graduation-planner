@@ -1,82 +1,89 @@
 <!doctype html>
 <html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>전남대학교 졸업 플래너</title>
+    <meta
+      name="description"
+      content="엑셀(.xlsx) 기반 전남대학교 졸업요건 점검 플래너"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>전남대학교 졸업 플래너</title>
-  <meta name="description" content="엑셀(.xlsx) 기반 전남대학교 졸업요건 점검 플래너" />
-  <link rel="stylesheet" href="style.css" />
-</head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>전남대학교 졸업 플래너</h1>
+        <p class="tagline">
+          전공·계열·입학연도를 선택하면 브라우저에서 맞춤형 엑셀(.xlsx) 파일이
+          생성됩니다.
+        </p>
+      </header>
 
-<body>
-  <main class="container">
-    <header class="hero">
-      <h1>전남대학교 졸업 플래너</h1>
-      <p class="tagline">
-        전공·계열·입학연도를 선택하면 브라우저에서 맞춤형 엑셀(.xlsx)
-        파일이 생성됩니다.
-      </p>
-    </header>
+      <section class="generator">
+        <h2>플래너 생성</h2>
+        <form id="gen-form">
+          <fieldset>
+            <legend>학생 정보</legend>
+            <div class="grid">
+              <label>
+                입학연도
+                <select id="entry-year" required>
+                  <option value="2026">2026</option>
+                </select>
+              </label>
+              <label>
+                계열
+                <select id="track" required>
+                  <option value="이공계열">이공계열</option>
+                  <option value="인문사회계열">인문사회계열</option>
+                  <option value="예체능계열">예체능계열</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
 
-    <section class="generator">
-      <h2>플래너 생성</h2>
-      <form id="gen-form">
-        <fieldset>
-          <legend>학생 정보</legend>
-          <div class="grid">
-            <label>
-              입학연도
-              <select id="entry-year" required>
-                <option value="2026">2026</option>
-              </select>
+          <fieldset>
+            <legend>전공 선택</legend>
+
+            <label class="field">
+              주전공 (필수)
+              <select id="primary-major" required></select>
             </label>
-            <label>
-              계열
-              <select id="track" required>
-                <option value="이공계열">이공계열</option>
-                <option value="인문사회계열">인문사회계열</option>
-                <option value="예체능계열">예체능계열</option>
-              </select>
+
+            <label class="field" id="primary-track-field" hidden>
+              세부전공 (학부 선택 시)
+              <select id="primary-track"></select>
             </label>
-          </div>
-        </fieldset>
 
-        <fieldset>
-          <legend>전공 선택</legend>
+            <div class="field">
+              <span class="field-label"
+                >복수전공 / 부전공 / 연계전공 (선택, 여러 개 가능)</span
+              >
+              <div id="extra-majors"></div>
+              <button type="button" id="add-major" class="btn-secondary">
+                전공 추가
+              </button>
+            </div>
+          </fieldset>
 
-          <label class="field">
-            주전공 (필수)
-            <select id="primary-major" required></select>
-          </label>
+          <button type="submit" id="generate" class="btn">
+            플래너 생성 및 다운로드 (.xlsx)
+          </button>
+          <p id="status" class="status" aria-live="polite"></p>
+        </form>
+      </section>
 
-          <label class="field" id="primary-track-field" hidden>
-            세부전공 (학부 선택 시)
-            <select id="primary-track"></select>
-          </label>
+      <footer>
+        <a
+          href="https://github.com/oneee-playground/jnu-graduation-planner"
+          rel="noopener"
+          >GitHub 저장소</a
+        >
+      </footer>
+    </main>
 
-          <div class="field">
-            <span class="field-label">복수전공 / 부전공 / 연계전공 (선택, 여러 개 가능)</span>
-            <div id="extra-majors"></div>
-            <button type="button" id="add-major" class="btn-secondary">
-              전공 추가
-            </button>
-          </div>
-        </fieldset>
-
-        <button type="submit" id="generate" class="btn">
-          플래너 생성 및 다운로드 (.xlsx)
-        </button>
-        <p id="status" class="status" aria-live="polite"></p>
-      </form>
-    </section>
-
-    <footer>
-      <a href="https://github.com/oneee-playground/jnu-graduation-planner" rel="noopener">GitHub 저장소</a>
-    </footer>
-  </main>
-
-  <script type="module" src="app.js"></script>
-</body>
-
+    <script type="module" src="app.js"></script>
+  </body>
 </html>

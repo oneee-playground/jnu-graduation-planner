@@ -11,6 +11,7 @@
 import { buildWorkbook } from '../lib/build.js';
 import {
   assertCatalog,
+  isRoleAllowed,
   toMajorInput,
   type CatalogIndexEntry,
   type MajorCatalog,
@@ -28,11 +29,13 @@ import {
   assertMicroDegreeCatalog,
   type MicroDegree,
 } from '../lib/microdegree.js';
-import type {
-  GenerateConfig,
-  MajorRole,
-  MajorThresholds,
-  StudentInfo,
+import {
+  REQUIRES_SECOND_MAJOR_IDS,
+  validateConfig,
+  type GenerateConfig,
+  type MajorRole,
+  type MajorThresholds,
+  type StudentInfo,
 } from '../lib/majors.js';
 
 /** A major selection made in the form: which catalog + what role + overrides. */
@@ -148,7 +151,11 @@ export async function loadLinkedCatalogIndex(): Promise<CatalogIndexEntry[]> {
   if (!res.ok)
     throw new Error(`연계전공 목록을 불러오지 못했습니다 (${res.status})`);
   const entries = (await res.json()) as CatalogIndexEntry[];
-  return entries.map((e) => ({ ...e, file: `연계전공/${e.file}` }));
+  return entries.map((e) => ({
+    ...e,
+    file: `연계전공/${e.file}`,
+    linked: true,
+  }));
 }
 
 /** Fetches + caches a single catalog by index entry. */
@@ -184,12 +191,23 @@ export async function buildConfig(
     const sel = selections[i]!;
     const entry = byId.get(sel.catalogId);
     if (!entry) throw new Error(`알 수 없는 전공: ${sel.catalogId}`);
+    if (!isRoleAllowed(entry, sel.role)) {
+      throw new Error(
+        `${entry.displayName}은(는) ${sel.role}(으)로 선택할 수 없습니다.`,
+      );
+    }
     const catalog = await loadCatalog(entry);
     majors.push(
-      toMajorInput(catalog, sel.role, i, sel.thresholds, sel.selectedTrack),
+      toMajorInput(catalog, sel.role, i, {
+        overrides: sel.thresholds,
+        selectedTrack: sel.selectedTrack,
+        linkedCatalog: entry.linked,
+      }),
     );
   }
-  return { student, majors };
+  const config: GenerateConfig = { student, majors };
+  validateConfig(config);
+  return config;
 }
 
 /**
@@ -216,7 +234,8 @@ export async function generateAndDownload(
   document.body.appendChild(a);
   a.click();
   a.remove();
-  URL.revokeObjectURL(url);
+  // 클릭 직후 해제하면 일부 브라우저(구형 Safari/Firefox)가 다운로드를 취소한다.
+  setTimeout(() => URL.revokeObjectURL(url), 60_000);
   return fileName;
 }
 
@@ -229,6 +248,8 @@ declare global {
       loadCatalog: typeof loadCatalog;
       buildConfig: typeof buildConfig;
       generateAndDownload: typeof generateAndDownload;
+      isRoleAllowed: typeof isRoleAllowed;
+      REQUIRES_SECOND_MAJOR_IDS: typeof REQUIRES_SECOND_MAJOR_IDS;
     };
   }
 }
@@ -239,4 +260,6 @@ window.JnuPlanner = {
   loadCatalog,
   buildConfig,
   generateAndDownload,
+  isRoleAllowed,
+  REQUIRES_SECOND_MAJOR_IDS,
 };

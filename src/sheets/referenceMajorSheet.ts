@@ -13,6 +13,8 @@ import {
 import {
   hiddenLookupColumns,
   lookupRegion,
+  termLabel,
+  yearLabel,
   type LookupRow,
 } from './courseSheet.js';
 
@@ -46,16 +48,6 @@ const TABLE_STRIDE = TABLE_COLS + TABLE_GAP_COLS;
 const LOOKUP_GAP_COLS = 2;
 /** 룩업 밴드 하나의 폭(코드..세부영역 6열) + 여백 1열. */
 const LOOKUP_STRIDE = 7;
-
-/** Human 학기 label for a numeric term (1 -> "1학기", 0 -> "전체"). */
-function termLabel(term: number): string {
-  return term === 0 ? '전체' : `${term}학기`;
-}
-
-/** Human 학년 label; 0 means 전체학년. */
-function yearLabel(year: number): string {
-  return year === 0 ? '전체' : `${year}`;
-}
 
 /** One visible read-only 교육과정 table for a single reference major. */
 function curriculumTable(

@@ -10,9 +10,9 @@ import './generate.bundle.js';
 // 과목명·학점 자동완성용으로 끌어올 때 사용)으로, 개수 제한 없이 추가할 수 있다.
 const EXTRA_ROLES = ['복수전공', '부전공', '연계전공', '참고전공'];
 
-// 주전공으로 고르면 복수전공(제2전공) 이수가 졸업 필수인 학과의 카탈로그 id.
-// src/lib/majors.ts 의 REQUIRES_SECOND_MAJOR_IDS 와 반드시 일치시킨다.
-const REQUIRES_SECOND_MAJOR_IDS = ['자율전공학부'];
+// 주전공으로 고르면 복수전공(제2전공) 이수가 졸업 필수인 학과의 카탈로그 id
+// (src/lib/majors.ts 에서 번들로 노출).
+const { REQUIRES_SECOND_MAJOR_IDS } = window.JnuPlanner;
 
 const statusEl = document.getElementById('status');
 const primarySel = document.getElementById('primary-major');
@@ -21,6 +21,20 @@ const primaryTrackSel = document.getElementById('primary-track');
 const extrasEl = document.getElementById('extra-majors');
 const addBtn = document.getElementById('add-major');
 const form = document.getElementById('gen-form');
+const generateBtn = document.getElementById('generate');
+
+// 생성 버튼은 전공 목록 로딩 완료 전, 세부전공 목록을 불러오는 중, 생성 중에는 막는다
+// (불러오는 중 제출하면 세부전공 없이 config 가 만들어진다).
+const uiState = { ready: false, generating: false, pendingSyncs: 0 };
+function setUiState(patch) {
+  Object.assign(uiState, patch);
+  generateBtn.disabled =
+    !uiState.ready || uiState.generating || uiState.pendingSyncs > 0;
+}
+setUiState({});
+
+// 세부전공 <select> 별 최신 요청 번호. 늦게 도착한 이전 요청의 결과는 버린다.
+const syncTokens = new WeakMap();
 
 // 주전공 카탈로그(연계전공 제외). 연계전공은 별도 index(linkedIndex)로 관리하며
 // 부/복수/연계 행에서만 고를 수 있다(학칙 §50② — 단독 졸업 불가).
@@ -39,24 +53,11 @@ function allEntries() {
 }
 
 /**
- * The catalog list a given role may pick from:
- *  - 연계전공 → 연계전공 index.
- *  - 부전공 → 주전공 카탈로그 중 부·복수 불가 학과(noSecondMajor)를 뺀 것. 부전공
- *    전용 학과(minorOnly, 예: 양자보안차세대통신융합전공)는 여기에만 나타난다.
- *  - 복수전공 / 참고전공 → 주전공 카탈로그 중 noSecondMajor·minorOnly 를 모두 뺀 것.
- *    (참고전공은 순수 과목 참조용이지만, 참조 대상은 복수전공 이수 가능 학과와 같은
- *    범위로 노출한다 — 부전공 전용(minorOnly)·자체 학위 불가 학과(noSecondMajor)는 제외.)
- *  - else (주전공) → 주전공 카탈로그 중 minorOnly(부전공 전용)를 뺀 것.
+ * The catalog list a given role may pick from. 규칙은 src/lib/catalog.ts 의
+ * isRoleAllowed 하나로 관리되며, 생성 시 buildConfig 도 같은 규칙으로 검증한다.
  */
 function entriesForRole(role) {
-  if (role === '연계전공') return linkedIndex;
-  if (role === '부전공') {
-    return catalogIndex.filter((e) => !e.noSecondMajor);
-  }
-  if (role === '복수전공' || role === '참고전공') {
-    return catalogIndex.filter((e) => !e.noSecondMajor && !e.minorOnly);
-  }
-  return catalogIndex.filter((e) => !e.minorOnly);
+  return allEntries().filter((e) => window.JnuPlanner.isRoleAllowed(e, role));
 }
 
 /** Fills a <select> with the given catalog entries (clearing it first). */
@@ -87,19 +88,33 @@ async function tracksForCatalog(catalogId) {
  * compact 복수/부전공 rows.
  */
 async function syncTrackField(catalogId, fieldEl, selectEl, suffix = false) {
-  const tracks = await tracksForCatalog(catalogId);
-  selectEl.innerHTML = '';
-  if (tracks.length === 0) {
+  const token = (syncTokens.get(selectEl) ?? 0) + 1;
+  syncTokens.set(selectEl, token);
+  setUiState({ pendingSyncs: uiState.pendingSyncs + 1 });
+  try {
+    const tracks = await tracksForCatalog(catalogId);
+    if (syncTokens.get(selectEl) !== token) return;
+    selectEl.innerHTML = '';
+    if (tracks.length === 0) {
+      fieldEl.hidden = true;
+      return;
+    }
+    for (const t of tracks) {
+      const opt = document.createElement('option');
+      opt.value = t;
+      opt.textContent = suffix && !t.endsWith('전공') ? `${t}전공` : t;
+      selectEl.appendChild(opt);
+    }
+    fieldEl.hidden = false;
+  } catch (err) {
+    if (syncTokens.get(selectEl) !== token) return;
+    console.error(err);
+    selectEl.innerHTML = '';
     fieldEl.hidden = true;
-    return;
+    setStatus(`세부전공 목록을 불러오지 못했습니다: ${err.message}`, 'error');
+  } finally {
+    setUiState({ pendingSyncs: uiState.pendingSyncs - 1 });
   }
-  for (const t of tracks) {
-    const opt = document.createElement('option');
-    opt.value = t;
-    opt.textContent = suffix && !t.endsWith('전공') ? `${t}전공` : t;
-    selectEl.appendChild(opt);
-  }
-  fieldEl.hidden = false;
 }
 
 /**
@@ -177,13 +192,14 @@ async function init() {
         true,
       );
     });
+    setStatus('');
+    setUiState({ ready: true });
     await syncTrackField(
       primarySel.value,
       primaryTrackField,
       primaryTrackSel,
       true,
     );
-    setStatus('');
   } catch (err) {
     console.error(err);
     setStatus(`전공 목록을 불러오지 못했습니다: ${err.message}`, 'error');
@@ -194,10 +210,7 @@ addBtn.addEventListener('click', () => {
   extrasEl.appendChild(extraRow());
 });
 
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-
-  // Ordered selections: 주전공 first, then all secondary majors in row order.
+function collectSelections() {
   const primary = { catalogId: primarySel.value, role: '주전공' };
   if (!primaryTrackField.hidden && primaryTrackSel.value) {
     primary.selectedTrack = primaryTrackSel.value;
@@ -215,28 +228,33 @@ form.addEventListener('submit', async (e) => {
     }
     selections.push(sel);
   }
+  return { primary, selections };
+}
 
-  // 자율전공학부 등 제2전공(복수전공) 의무 학과를 주전공으로 골랐으면, 복수전공이 최소
-  // 하나 있어야 한다(학칙 제50조① 단서). 없으면 서버·CLI 와 동일하게 생성을 막는다.
-  if (REQUIRES_SECOND_MAJOR_IDS.includes(primary.catalogId)) {
-    const hasDouble = selections.some((s) => s.role === '복수전공');
-    if (!hasDouble) {
-      const name =
-        allEntries().find((e) => e.id === primary.catalogId)?.displayName ??
-        primary.catalogId;
-      setStatus(
-        `${name}은(는) 복수전공(제2전공)이 졸업 필수 요건입니다. '전공 추가'로 복수전공을 하나 이상 추가해 주세요.`,
-        'error',
-      );
-      return;
-    }
-  }
+function validateRequiredDoubleMajor(primary, selections) {
+  if (!REQUIRES_SECOND_MAJOR_IDS.includes(primary.catalogId)) return true;
+  if (selections.some((s) => s.role === '복수전공')) return true;
+  const name =
+    allEntries().find((e) => e.id === primary.catalogId)?.displayName ??
+    primary.catalogId;
+  setStatus(
+    `${name}은(는) 복수전공(제2전공)이 졸업 필수 요건입니다. '전공 추가'로 복수전공을 하나 이상 추가해 주세요.`,
+    'error',
+  );
+  return false;
+}
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const { primary, selections } = collectSelections();
+  if (!validateRequiredDoubleMajor(primary, selections)) return;
 
   const student = {
     entryYear: Number(document.getElementById('entry-year').value),
     track: document.getElementById('track').value,
   };
 
+  setUiState({ generating: true });
   try {
     setStatus('플래너를 생성하는 중… (잠시만 기다려 주세요)');
     const config = await window.JnuPlanner.buildConfig(
@@ -249,6 +267,8 @@ form.addEventListener('submit', async (e) => {
   } catch (err) {
     console.error(err);
     setStatus(`생성 실패: ${err.message}`, 'error');
+  } finally {
+    setUiState({ generating: false });
   }
 });
 

@@ -132,6 +132,11 @@ function scanCatalogIndex(dir: string): CatalogIndexEntry[] {
   );
   const entries = files.map((file) => {
     const catalog = assertCatalog(readJson<unknown>(resolve(dir, file)), file);
+    if (`${catalog.id}.json` !== file) {
+      throw new Error(
+        `Catalog id "${catalog.id}" does not match its file name (${file})`,
+      );
+    }
     const entry: CatalogIndexEntry = {
       id: catalog.id,
       displayName: catalog.displayName,
@@ -162,7 +167,10 @@ export function loadCatalog(entry: CatalogIndexEntry): MajorCatalog {
  * and cannot stand alone), so they live apart from the 주전공-eligible majors.
  */
 export function loadLinkedCatalogIndex(): CatalogIndexEntry[] {
-  return scanCatalogIndex(LINKED_MAJORS_DIR);
+  return scanCatalogIndex(LINKED_MAJORS_DIR).map((entry) => ({
+    ...entry,
+    linked: true,
+  }));
 }
 
 /** Loads + validates a single 연계전공 catalog by its index entry. */

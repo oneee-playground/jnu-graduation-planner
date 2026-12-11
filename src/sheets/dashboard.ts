@@ -87,8 +87,6 @@ export const YEARS = [
   '6학년',
 ] as const;
 
-export { TRACKS } from '../lib/tracks.js';
-
 /**
  * Pass/fail icons. Colored emoji (inherently green/red) so 충족여부 is readable
  * without conditional styling; plain unicode, no macros.
@@ -115,8 +113,8 @@ const BREAKDOWN_RENDERED = 10;
 const BREAKDOWN_RESERVED = 30;
 
 /**
- * Hidden helper columns: 유효, 세부영역, 소속전공, 중복대상전공. Pushed well to the
- * right (cols AD:AG) so the visible summary + 이수 과목 입력 + 학년·학기별 blocks (which
+ * Hidden helper columns: 유효, 세부영역, 소속전공, 중복대상전공, 중복전공수. Pushed well
+ * to the right (cols AD:AH) so the visible summary + 이수 과목 입력 + 학년·학기별 blocks (which
  * now sit to the right of the summary) never collide with them.
  */
 const HELPER_COL = 30;
@@ -130,9 +128,28 @@ const HELPER_COL = 30;
  */
 const MICRO_SLOTS = BREAKDOWN_RESERVED;
 
+const SECONDARY_HEADER_ROW: CellSpec[] = [
+  { value: '다중전공', style: 'header' },
+  { value: '구분', style: 'header' },
+  { value: '학점이수', style: 'header' },
+  { value: '학점충족', style: 'header' },
+  { value: '전필이수', style: 'header' },
+  { value: '전필충족', style: 'header' },
+  { value: '인정/상한', style: 'header' },
+  { value: '초과학점', style: 'header' },
+  { value: 'GPA(전공)', style: 'header' },
+];
+
+const MICRO_HEADER_ROW: CellSpec[] = [
+  { value: '마이크로디그리', style: 'header' },
+  { value: '학점이수', style: 'header' },
+  { value: '충족', style: 'header' },
+  { value: '평균평점', style: 'header' },
+];
+
 /**
  * 1-based column where the hidden 마이크로디그리 helper columns start (right of the
- * 4 existing hidden helpers at HELPER_COL..HELPER_COL+3). Layout:
+ * 5 hidden helpers at HELPER_COL..HELPER_COL+4). Layout:
  *   [MD_HELPER_COL]              : 코드 → 소속 디그리 연번 목록 (",n,n,").
  *   [MD_HELPER_COL+1 .. +SLOTS]  : per-slot membership flag (1 if row's 코드 ∈ slot's 디그리).
  */
@@ -164,7 +181,7 @@ const SECONDARY_COL = 1;
  * 1-based column where the 학년·학기별 이수 현황 block sits: bottom-left group, right
  * of the 4-column 마이크로디그리 이수 현황 table (cols A:D) with a gap col E, so the two
  * bottom tables sit side-by-side (마이크로디그리 왼쪽, 학년·학기별 오른쪽). 4 cols wide
- * (F:I), staying within the summary's A:I span and clear of the 학생 정보 block
+ * (F:I), staying within the summary's A:J span and clear of the 학생 정보 block
  * (which is higher up at the 교양 영역 rows).
  */
 const BREAKDOWN_COL = SECONDARY_COL + 5;
@@ -224,10 +241,10 @@ function secReqFlagCol(secKey: string): string {
 
 /**
  * 이 입력 행의 코드가 sec 전공의 전필 과목이면 1, 아니면 0. 코드를 sec 의 lookup 에 넣어
- * 이수구분을 얻고 전필인지 검사한다(owner 무관). 세부전공(트랙) 필터는 적용하지 않는다 —
- * 현재 모든 카탈로그의 전필은 공통(비고 없음/"공통")이라 {@link requiredMajorCodes}의 트랙
- * 필터가 전필을 거르지 않으므로 결과가 동일하다. (장차 트랙 전용 전필이 생기면 lookup 에는
- * 트랙 정보가 없어 과대 카운트가 될 수 있다.) portable subset: IF/IFERROR/VLOOKUP 만 사용.
+ * 이수구분을 얻고 전필인지 검사한다(owner 무관). 세부전공을 고른 경우 lookup 의 이수구분은
+ * 그 트랙 기준이지만(toMajorInput), 다른 트랙에만 있는 전필은 lookup 에 트랙 정보가 없어
+ * {@link requiredMajorCodes}와 달리 걸러지지 않는다(입력했을 때만 과대 카운트).
+ * portable subset: IF/IFERROR/VLOOKUP 만 사용.
  */
 function secReqFlagChain(sec: MajorInput, codeCell: string): string {
   const cat = vlookup(
@@ -296,6 +313,23 @@ function blankRows(n: number): Entry[] {
   return Array.from({ length: n }, () => ({}) as Entry);
 }
 
+/** Builds a verdict formula from value/requirement expressions. */
+function verdictFormula(
+  valueExpr: (r: RefApi) => string,
+  reqExpr: (r: RefApi) => string,
+): CellSpec['formula'] {
+  return (r) => verdict(valueExpr(r), reqExpr(r), ICON_OK, ICON_NO);
+}
+
+function microVerdictFormula(
+  nameExpr: (r: RefApi) => string,
+  earnedExpr: (r: RefApi) => string,
+  reqExpr: (r: RefApi) => string,
+): CellSpec['formula'] {
+  return (r) =>
+    `IF(${nameExpr(r)}="","",${verdict(`(${earnedExpr(r)})`, `(${reqExpr(r)})`, ICON_OK, ICON_NO)})`;
+}
+
 /** Per-category summary column descriptor for the 주전공. */
 interface CategoryCol {
   key: string;
@@ -304,8 +338,6 @@ interface CategoryCol {
   /** Threshold field on the 주전공 (scoped defined name). */
   field:
     'genReq' | 'genElec' | 'majorReq' | 'majorElec' | 'majorAdv' | 'genSelect';
-  /** True for 전공 categories that are attributed to 주전공 via 소속전공. */
-  majorScoped: boolean;
 }
 
 const CATEGORY_COLS: CategoryCol[] = [
@@ -314,42 +346,36 @@ const CATEGORY_COLS: CategoryCol[] = [
     label: '교양필수',
     cat: CATEGORY.genReq,
     field: 'genReq',
-    majorScoped: false,
   },
   {
     key: 'genElec',
     label: '교양선택',
     cat: CATEGORY.genElec,
     field: 'genElec',
-    majorScoped: false,
   },
   {
     key: 'majorReq',
     label: '전공필수',
     cat: CATEGORY.majorReq,
     field: 'majorReq',
-    majorScoped: true,
   },
   {
     key: 'majorElec',
     label: '전공선택',
     cat: CATEGORY.majorElec,
     field: 'majorElec',
-    majorScoped: true,
   },
   {
     key: 'majorAdv',
     label: '전공심화',
     cat: CATEGORY.majorAdv,
     field: 'majorAdv',
-    majorScoped: true,
   },
   {
     key: 'genSelect',
     label: '일반선택',
     cat: CATEGORY.genSelect,
     field: 'genSelect',
-    majorScoped: false,
   },
 ];
 
@@ -369,7 +395,7 @@ function validCrit(r: RefApi): Criterion {
  * 이수구분(category) 매치 기준. 표시 이수구분은 복수/부/연계전공 소유 과목에 대해
  * "전선(복전1)" 처럼 전공 꼬리표가 붙으므로, 집계는 접두 와일드카드("전선*")로 매칭해
  * 꼬리표 유무와 무관하게 같은 이수구분으로 잡는다. (이수구분 라벨은 서로 접두어가
- * 겹치지 않으므로 안전하다: 교필/교선/전필/전선/전공심화/일선/복선.)
+ * 겹치지 않으므로 안전하다: 교필/교선/전필/전선/전공심화/일선.)
  */
 function catCrit(r: RefApi, cat: string): Criterion {
   return col(r, COL.category, lit(`${cat}*`));
@@ -380,9 +406,22 @@ function gte(n: number): string {
   return `">=${n}"`;
 }
 
-/** SUMIFS over the 학점 column, always gated on 유효=1. */
+/**
+ * 학점 취득 기준: F·NP(불합격)는 학점을 취득하지 못한 것이므로 이수학점에서 제외한다.
+ * 등급이 빈 행(이수 예정)은 계속 산입된다. GPA 분모({@link gradedCreditsExpr})에는 F가
+ * 포함되어야 하므로 이 기준을 쓰지 않는다.
+ */
+function passedCrit(r: RefApi): Criterion[] {
+  return [col(r, COL.grade, lit('<>F')), col(r, COL.grade, lit('<>NP'))];
+}
+
+/** SUMIFS over the 학점 column of passed rows, always gated on 유효=1. */
 function creditsSumifs(r: RefApi, criteria: Criterion[]): string {
-  return sumifs(r.refColumn(COL.credits), [...criteria, validCrit(r)]);
+  return sumifs(r.refColumn(COL.credits), [
+    ...criteria,
+    validCrit(r),
+    ...passedCrit(r),
+  ]);
 }
 
 /** Credits earned in a 이수구분 (all majors), latest attempt per 코드. */
@@ -427,9 +466,15 @@ function genElecValueExpr(r: RefApi, primaryKey: string): string {
   return `${genElec}+(${genReqAll}-${genReqPrimary})`;
 }
 
-/** Total credits attributed to a major (any category), latest attempt per 코드. */
-function majorEarnedExpr(r: RefApi, ownerKey: string): string {
-  return creditsSumifs(r, [col(r, COL.owner, lit(ownerKey))]);
+/**
+ * secondary 가 직접 소유한 전공과목(전필·전선·전공심화) 학점. 그 전공 교육과정에 교양으로
+ * 편성된 과목은 소유하더라도 전공학점이 아니므로 제외한다.
+ */
+function secOwnEarnedExpr(r: RefApi, secKey: string): string {
+  return creditsSumifs(r, [
+    col(r, COL.owner, lit(secKey)),
+    col(r, secMajorFlagCol(secKey), lit('1')),
+  ]);
 }
 
 /**
@@ -440,16 +485,6 @@ function dupRawExpr(r: RefApi, secKey: string): string {
   return creditsSumifs(r, [col(r, COL.dupTarget, lit(secKey))]);
 }
 
-/**
- * secondary 전공의 이수 인정학점 = 이 전공이 직접 소유한 과목 학점 + 주전공과의 공통과목
- * 중복인정분(상한 min). 상한은 참조 시트의 역할별 고정값 (복수·연계 ReqDupCapDouble=9,
- * 부전공 ReqDupCapMinor=6).
- *
- * 지침 제9조① (전필이 모두 중복될 경우 전선에서 졸업소요학점을 이수)은 별도 수식 없이 이
- * 상한에서 자연히 도출된다: 공통과목(주로 전필)이 상한을 넘어도 중복인정분은 상한까지만
- * 계산되므로, 나머지 이수학점은 공통이 아닌(즉 이 전공 고유) 과목 = 사실상 전선에서 채워야
- * 요건이 충족된다.
- */
 /** 이 secondary 의 중복인정 상한 정의명 (복수·연계=9, 부전공=6). */
 function dupCapName(sec: MajorInput): string {
   return sec.role === '부전공' ? NAME.reqDupCapMinor : NAME.reqDupCapDouble;
@@ -458,6 +493,13 @@ function dupCapName(sec: MajorInput): string {
 /** 실제 인정되는 중복 학점 = MIN(공통과목 학점, 상한). */
 function dupAppliedExpr(r: RefApi, sec: MajorInput): string {
   return `MIN(${dupRawExpr(r, sec.key)},${r.ref(dupCapName(sec))})`;
+}
+
+function secUniqueMovableFormula(r: RefApi, m: MajorInput): string {
+  const cap = r.ref(dupCapName(m));
+  const cShare = secCShareExpr(r, m.key);
+  const capOnUnique = `MAX(${cap}-MIN(${cShare},${cap}),0)`;
+  return `MAX(${secUniqueRawExpr(r, m.key)}-${capOnUnique},0)`;
 }
 
 // --- 유동학점 A/B/C 풀 분해 (first-match 무관, 실제 멤버십 기준) ---------------
@@ -513,7 +555,7 @@ function globalCPoolExpr(r: RefApi, primaryKey: string): string {
  * 요건이 충족된다.
  */
 function secondaryBaseEarnedExpr(r: RefApi, sec: MajorInput): string {
-  const own = majorEarnedExpr(r, sec.key);
+  const own = secOwnEarnedExpr(r, sec.key);
   const dup = dupAppliedExpr(r, sec);
   return `${own}+${dup}`;
 }
@@ -571,7 +613,7 @@ function secondaryMajorGpaExpr(r: RefApi, secKey: string): string {
   const flag: Criterion = col(r, secMajorFlagCol(secKey), lit('1'));
   const points = sumifs(r.refColumn(COL.points), [flag, validCrit(r)]);
   const graded = gradedCreditsExpr(r, [flag], true);
-  return `IFERROR(ROUND((${points})/(${graded}),2),0)`;
+  return gpaRatio(points, graded, '0');
 }
 
 /**
@@ -597,7 +639,11 @@ function courseInTrack(c: MajorCourse, m: MajorInput): boolean {
  * (portable subset: COUNTIFS 만 사용.)
  */
 function requiredMajorDoneCountExpr(r: RefApi, secKey: string): string {
-  return countifs([col(r, secReqFlagCol(secKey), lit('1')), validCrit(r)]);
+  return countifs([
+    col(r, secReqFlagCol(secKey), lit('1')),
+    validCrit(r),
+    ...passedCrit(r),
+  ]);
 }
 
 /** 교양 취득학점(교필+교선, raw). */
@@ -612,6 +658,7 @@ function genUnrecognizedExpr(r: RefApi): string {
 
 /** 교양 영역 의무이수 현재값 (세부영역별 합, 유효=1). */
 function areaEarnedExpr(r: RefApi, subAreas: string[]): string {
+  if (subAreas.length === 0) return '0';
   return subAreas
     .map((sa) => creditsSumifs(r, [col(r, COL.subArea, lit(sa))]))
     .join('+');
@@ -642,6 +689,15 @@ function creditsSumifsRaw(r: RefApi, criteria: Criterion[]): string {
   return sumifs(r.refColumn(COL.credits), criteria);
 }
 
+/** 평점평균 비율을 동일한 IFERROR/ROUND 패턴으로 만든다. */
+function gpaRatio(
+  points: string,
+  gradedCredits: string,
+  fallback: string,
+): string {
+  return `IFERROR(ROUND((${points})/(${gradedCredits}),2),${fallback})`;
+}
+
 // --- 마이크로디그리 이수 현황 helpers ----------------------------------------
 // A slot's flag column marks each input row whose 코드 belongs to the slot's
 // chosen 디그리 (and is 유효=1); credits/points then aggregate via SUMIFS.
@@ -661,7 +717,7 @@ function mdFlagExpr(
 ): string {
   const no = vlookup(nameCell, NAME.microDegreeLookup, MD_NAME_LOOKUP_COL.no);
   const hit = `ISNUMBER(SEARCH(","&${no}&",",${listCell}))`;
-  return `IF(AND(${codeCell}<>"",${validCell}=1,${nameCell}<>"",${listCell}<>"",IFERROR(${hit},FALSE)),1,0)`;
+  return `IF(OR(${codeCell}="",${validCell}<>1,${nameCell}="",${listCell}=""),0,IFERROR(IF(${hit},1,0),0))`;
 }
 
 /** Criterion matching a slot's membership-flag column against 1. */
@@ -669,9 +725,12 @@ function mdFlagCrit(r: RefApi, slot: number): Criterion {
   return { range: r.refColumn(mdFlagCol(slot)), match: '1' };
 }
 
-/** 마이크로디그리 이수학점 (slot): 유효·소속 과목 학점 합. */
+/** 마이크로디그리 이수학점 (slot): 유효·소속·취득(F·NP 제외) 과목 학점 합. */
 function mdEarnedExpr(r: RefApi, slot: number): string {
-  return sumifs(r.refColumn(COL.credits), [mdFlagCrit(r, slot)]);
+  return sumifs(r.refColumn(COL.credits), [
+    mdFlagCrit(r, slot),
+    ...passedCrit(r),
+  ]);
 }
 
 /** 마이크로디그리 필요학점 (slot): 디그리명 → MicroDegreeLookup 3열(필요학점). */
@@ -684,7 +743,7 @@ function mdAverageExpr(r: RefApi, slot: number, nameCell: string): string {
   const flagCrit = mdFlagCrit(r, slot);
   const pts = sumifs(r.refColumn(COL.points), [flagCrit]);
   const graded = gradedCreditsExpr(r, [flagCrit]);
-  return `IF(${nameCell}="","",IFERROR(ROUND((${pts})/(${graded}),2),""))`;
+  return `IF(${nameCell}="","",${gpaRatio(pts, graded, '""')})`;
 }
 
 // --- 학년·학기별 이수 현황 helpers -------------------------------------------
@@ -737,7 +796,7 @@ function breakdownAverageExpr(
   const avg = (crit: Criterion[]): string => {
     const ptsSum = sumifs(pts, [...crit, validCrit(r)]);
     const graded = gradedCreditsExpr(r, crit, true);
-    return `IFERROR(ROUND((${ptsSum})/(${graded}),2),"")`;
+    return gpaRatio(ptsSum, graded, '""');
   };
   const all = avg(breakdownCriteria(r, yearCell));
   const one = avg(breakdownCriteria(r, yearCell, termCell));
@@ -777,16 +836,30 @@ function autoFillChain(
  * `IFERROR(IF(...,${inner}),${inner})` 형태는 inner 를 두 번 넣어 전공 수의 O(n²)로
  * 커졌고 전공이 많으면 엑셀 수식 길이 한도 8192자를 넘겨 셀이 에러가 났다.)
  */
+function lookupHitExpr(
+  codeCell: string,
+  lookupName: string,
+  resultCol: number,
+  hitValue: string,
+  fallback: string,
+): string {
+  const found = vlookup(codeCell, lookupName, resultCol);
+  return `IF(IFERROR(${found},"")=${codeCell},${hitValue},${fallback})`;
+}
+
 function keyMatchChain(
   majors: MajorInput[],
   codeCell: string,
   seed: string,
 ): string {
-  return foldLookups(
-    majors,
-    seed,
-    (m, inner) =>
-      `IF(IFERROR(${vlookup(codeCell, majorLookupName(m.key), LOOKUP_COL.code)},"")=${codeCell},"${m.key}",${inner})`,
+  return foldLookups(majors, seed, (m, inner) =>
+    lookupHitExpr(
+      codeCell,
+      majorLookupName(m.key),
+      LOOKUP_COL.code,
+      `"${m.key}"`,
+      inner,
+    ),
   );
 }
 
@@ -797,7 +870,7 @@ function keyMatchChain(
  * 자기설계전공(자율전공학부)일 때는 seed 에 참고전공 계층을 둔다: 학위전공 어디에도 없고
  * 참고전공에서만 발견되는 코드는 주전공(자율전공)에 귀속시킨다. 이수구분 기본값은 '일선'이라
  * 그대로면 전공에 산입되지 않지만, 사용자가 이수구분을 '전선'으로 바꾸면(드롭다운) owner=주전공과
- * 맞물려 전공선택(전선) 이수학점 요건·전공 GPA(categoryEarnedForMajorExpr, owner=primary)에
+ * 맞물려 전공선택(전선) 이수학점 요건(categoryEarnedForMajorExpr, owner=primary)과 GPA(전공)에
  * 잡힌다. 참고전공은 학위전공/교양보다 낮은 계층이라, 학위전공/교양이 먼저 잡으면 그쪽이 이긴다.
  */
 function ownerChain(
@@ -826,57 +899,58 @@ function ownerChain(
  * qualifies for 중복인정. Returns the FIRST such secondary's key (declaration
  * order), or "" if the course is not owned by the 주전공 or shared with none.
  *
- * We test membership by re-VLOOKUPing the 코드 in each secondary's lookup; the
- * baked lookups already contain every catalog 코드, so this needs no extra table.
- * Only 주전공-owned rows are considered, so a course the secondary itself owns
- * (i.e. not also in 주전공) is handled by normal attribution, not double-counted.
+ * 공통 여부는 같은 행의 전공과목 flag({@link secMajorFlagCol}, `flagCell(key)`)로 판정한다:
+ * secondary 교육과정에 실려 있어도 교양(교필·교선 등)으로 편성된 과목은 그 전공의 전공학점이
+ * 아니므로 중복인정 대상이 아니다. Only 주전공-owned rows are considered, so a
+ * course the secondary itself owns (i.e. not also in 주전공) is handled by normal
+ * attribution, not double-counted.
  */
 function dupTargetChain(
   ownerCell: string,
   primaryKey: string,
   secondaries: MajorInput[],
   codeCell: string,
+  flagCell: (secKey: string) => string,
 ): string {
   if (secondaries.length === 0) return '""';
-  const expr = keyMatchChain(secondaries, codeCell, '""');
+  const expr = foldLookups(
+    secondaries,
+    '""',
+    (m, inner) => `IF(${flagCell(m.key)}=1,"${m.key}",${inner})`,
+  );
   // Only 주전공-owned courses can be 중복인정 sources.
   return `IF(${codeCell}="","",IF(${ownerCell}="${primaryKey}",${expr},""))`;
 }
 
 /**
- * 이 주전공-소유 코드가 몇 개의 복수/부/연계전공 교육과정에 포함되는지 (0..n). 각 secondary
- * 룩업에서 코드가 매칭되면 1을 더한다. 주전공 소유가 아닌 행은 0. 고유분(=1)과 공유풀(≥2)을
- * 가르는 dupShareCount 열의 수식. (portable subset: IF/IFERROR/VLOOKUP 만 사용.)
+ * 이 주전공-소유 코드가 몇 개의 복수/부/연계전공에서 전공과목인지 (0..n) = 같은 행 전공과목
+ * flag 의 합. 주전공 소유가 아닌 행은 0. 고유분(=1)과 공유풀(≥2)을 가르는 dupShareCount 열의
+ * 수식.
  */
 function dupShareCountChain(
   ownerCell: string,
   primaryKey: string,
   secondaries: MajorInput[],
   codeCell: string,
+  flagCell: (secKey: string) => string,
 ): string {
   if (secondaries.length === 0) return '0';
-  const terms = secondaries
-    .map(
-      (m) =>
-        `IFERROR(IF(${vlookup(codeCell, majorLookupName(m.key), LOOKUP_COL.code)}=${codeCell},1,0),0)`,
-    )
-    .join('+');
+  const terms = secondaries.map((m) => flagCell(m.key)).join('+');
   return `IF(${codeCell}="",0,IF(${ownerCell}="${primaryKey}",${terms},0))`;
 }
 
 /**
- * 이 주전공-소유 코드가 특정 복수/부/연계전공 sec 의 교육과정에 포함되면 1, 아니면 0.
+ * 이 주전공-소유 코드가 특정 복수/부/연계전공 sec 의 전공과목이면 1, 아니면 0.
  * dupTarget(first-match)과 달리 여러 전공에 걸친 공유과목도 각 전공에 대해 1을 반환하므로,
  * 유동학점 재배분에서 전공별 실제 공유학점을 정확히 SUMIFS 할 수 있다.
  */
 function secMemberChain(
   ownerCell: string,
   primaryKey: string,
-  sec: MajorInput,
   codeCell: string,
+  flagCell: string,
 ): string {
-  const hit = `IFERROR(IF(${vlookup(codeCell, majorLookupName(sec.key), LOOKUP_COL.code)}=${codeCell},1,0),0)`;
-  return `IF(${codeCell}="",0,IF(${ownerCell}="${primaryKey}",${hit},0))`;
+  return `IF(${codeCell}="",0,IF(${ownerCell}="${primaryKey}",${flagCell},0))`;
 }
 
 /** 복수/부/연계전공의 이수구분 꼬리표 약어 (예: 복수전공 → "복전"). */
@@ -987,6 +1061,147 @@ function categoryWithMajorSuffix(
   return `IF(${codeCell}="","",(${base})&(${chain}))`;
 }
 
+/** 대시보드 섹션별 고정 행 번호. */
+function buildDashboardRowPlan(
+  areaRowsLength: number,
+  secondaryCount: number,
+): {
+  summaryTitleRow: number;
+  summaryBlockRow: number;
+  areaLabelRow: number;
+  areaHeaderRowNum: number;
+  secondaryLabelRow: number;
+  microLabelRow: number;
+  microHeaderRowNum: number;
+  inputTitleRow: number;
+  inputTableRow: number;
+} {
+  const summaryTitleRow = 1;
+  const summaryBlockRow = 2;
+  const areaLabelRow = 7;
+  const areaHeaderRowNum = areaLabelRow + 1;
+  const areaTableLastRow = areaHeaderRowNum + areaRowsLength;
+  const secondaryLabelRow = areaTableLastRow + 2;
+  const secondaryLastRow =
+    secondaryCount > 0
+      ? secondaryLabelRow + 1 + secondaryCount
+      : areaTableLastRow;
+  const microLabelRow = secondaryLastRow + 2;
+  const microHeaderRowNum = microLabelRow + 1;
+  const inputTitleRow = 1;
+  const inputTableRow = inputTitleRow + 1;
+  return {
+    summaryTitleRow,
+    summaryBlockRow,
+    areaLabelRow,
+    areaHeaderRowNum,
+    secondaryLabelRow,
+    microLabelRow,
+    microHeaderRowNum,
+    inputTitleRow,
+    inputTableRow,
+  };
+}
+
+function buildMicroDashboardRows(): CellSpec[][] {
+  return Array.from({ length: MICRO_SLOTS }, (_v, slot) => {
+    const nameRef = (r: RefApi): string => r.ref(mdNameCell(slot));
+    const earned = (r: RefApi): string => mdEarnedExpr(r, slot);
+    const req = (r: RefApi): string => mdRequiredExpr(nameRef(r));
+    return [
+      {
+        name: mdNameCell(slot),
+        style: 'input',
+        locked: false,
+        dropdownFormula: NAME.microDegreeNameList,
+      },
+      {
+        style: 'computedRight',
+        formula: (r: RefApi) =>
+          `IF(${nameRef(r)}="","",(${earned(r)})&"/"&(${req(r)}))`,
+      },
+      {
+        style: 'computedRight',
+        formula: microVerdictFormula(nameRef, earned, req),
+      },
+      {
+        style: 'computedRight',
+        numFmt: '0.00',
+        formula: (r: RefApi) => mdAverageExpr(r, slot, nameRef(r)),
+      },
+    ];
+  });
+}
+
+function buildSecondaryDashboardRows(secondaries: MajorInput[]): CellSpec[][] {
+  return secondaries.map((m) => {
+    const reqTotal = requiredMajorCodes(m).length;
+    return [
+      { value: m.displayName, style: 'label' },
+      { value: m.role, style: 'computedRight' },
+      {
+        name: `dash:sec:${m.key}:earnedReq`,
+        style: 'computedRight',
+        formula: (r: RefApi) =>
+          `(${r.ref(`dash:sec:${m.key}:value`)})&"/"&(${r.ref(`dash:sec:${m.key}:req`)})`,
+      },
+      {
+        style: 'computedRight',
+        formula: verdictFormula(
+          (r) => r.ref(`dash:sec:${m.key}:value`),
+          (r) => r.ref(`dash:sec:${m.key}:req`),
+        ),
+      },
+      {
+        name: `dash:sec:${m.key}:reqDone`,
+        style: 'computedRight',
+        formula: (r: RefApi) =>
+          `(${requiredMajorDoneCountExpr(r, m.key)})&"/"&${reqTotal}`,
+      },
+      {
+        style: 'computedRight',
+        formula: verdictFormula(
+          (r) => `(${requiredMajorDoneCountExpr(r, m.key)})`,
+          () => `${reqTotal}`,
+        ),
+      },
+      {
+        style: 'computedRight',
+        formula: (r: RefApi) =>
+          `(${dupAppliedExpr(r, m)})&"/"&(${r.ref(dupCapName(m))})`,
+      },
+      {
+        name: `dash:sec:${m.key}:slackLeft`,
+        style: 'computedRight',
+        numFmt: '0',
+        formula: (r: RefApi) => {
+          const elecShared = secMemberRawByCatExpr(
+            r,
+            m.key,
+            CATEGORY.majorElec,
+          );
+          const reqShared = secMemberRawByCatExpr(r, m.key, CATEGORY.majorReq);
+          const elecApplied = `MAX(${dupAppliedExpr(r, m)}-${reqShared},0)`;
+          const sharedTransferable = `MAX(${elecShared}-${elecApplied},0)`;
+          const uniqueLeftover = `MAX(${secUniqueMovableFormula(r, m)}-${r.ref(secUniqueDrawName(m.key))},0)`;
+          return `${sharedTransferable}+${uniqueLeftover}`;
+        },
+      },
+      {
+        style: 'computedRight',
+        numFmt: '0.00',
+        formula: (r: RefApi) => secondaryMajorGpaExpr(r, m.key),
+      },
+    ];
+  });
+}
+
+/**
+ * 대시보드 시트의 단일 진입점. 이 함수는 단순히 크기가 큰 것이 아니라, 요약표/교양표/
+ * 다중전공표/마이크로디그리표/입력표가 같은 행·열 바인딩과 formula closure를 공유하기 때문에
+ * 분해 시 수식과 숨은 열 위치가 함께 변한다. 순수 계산은 위의 helper 함수들로 분리돼 있고,
+ * 여기서는 배치와 정의명 바인딩만 오케스트레이션한다. 이 구조는 시트의 exact-output 계약이다.
+ */
 export function dashboardSheet(
   config: GenerateConfig,
   rules: GenEduRules,
@@ -1083,21 +1298,20 @@ export function dashboardSheet(
   const gpa: CellSpec['formula'] = (r) => {
     const points = sumifs(r.refColumn(COL.points), [validCrit(r)]);
     const graded = gradedCreditsExpr(r, [], true);
-    return `IFERROR(ROUND((${points})/(${graded}),2),0)`;
+    return gpaRatio(points, graded, '0');
   };
 
   // GPA(전공): 전공 이수구분(전필·전선·전공심화) 과목만의 평점평균. SUMIFS는 OR을
   // 못하므로 각 이수구분을 개별 SUMIFS 로 더한다. 분자 = 전공 과목 평점 합, 분모 =
   // 전공 과목 중 등급이 매겨진(P·NP 제외) 학점 합. 전공 등급 이수가 없으면 0.
-  const MAJOR_CATS = [CATEGORY.majorReq, CATEGORY.majorElec, CATEGORY.majorAdv];
   const majorGpa: CellSpec['formula'] = (r) => {
-    const points = MAJOR_CATS.map((cat) =>
+    const points = MAJOR_GPA_CATS.map((cat) =>
       sumifs(r.refColumn(COL.points), [catCrit(r, cat), validCrit(r)]),
     ).join('+');
-    const graded = MAJOR_CATS.map((cat) =>
+    const graded = MAJOR_GPA_CATS.map((cat) =>
       gradedCreditsExpr(r, [catCrit(r, cat)], true),
     ).join('+');
-    return `IFERROR(ROUND((${points})/(${graded}),2),0)`;
+    return gpaRatio(points, graded, '0');
   };
 
   // 주전공 per-category VISIBLE 이수학점 셀. 인정치(:num, 숨은 숫자셀)를 그대로
@@ -1108,7 +1322,7 @@ export function dashboardSheet(
     const numRef = (r: RefApi): string => r.ref(numName(c.key));
     if (c.key === 'genSelect') return numRef;
     return (r) => {
-      // 표시용 실제이수: 전필/전선은 복수전공으로 넘겨준 학점을 뺀 값(양쪽 반영).
+      // 표시용 실제이수: 전선은 복수전공으로 넘겨준 학점을 뺀 값(양쪽 반영).
       const raw = categoryDisplayRawExpr(c, r);
       const num = numRef(r);
       // 인정치 < 실제이수 → "인정(실제)" 문자열, 아니면 숫자 인정치.
@@ -1299,7 +1513,7 @@ export function dashboardSheet(
   // 이 전공 재배분 직전의 주전공 전선 여유 잔량. 첫 전공은 전체 여유, 이후 전공은
   // 앞 전공의 (잔량 − 이동량 T). 참조 체인은 선언순으로 단방향.
   const secSlackBeforeExpr =
-    (m: MajorInput, i: number): CellSpec['formula'] =>
+    (i: number): CellSpec['formula'] =>
     (r: RefApi): string => {
       const prev = secondaries[i - 1];
       if (i === 0 || !prev) return primarySlackExpr(r);
@@ -1309,7 +1523,7 @@ export function dashboardSheet(
   // 이 전공 재배분 직전의 전역 공유풀(C) 잔량. 첫 전공은 전체 C, 이후 전공은 앞 전공의
   // (잔량 − 공유풀에서 당겨 쓴 학점 ds).
   const secCBeforeExpr =
-    (m: MajorInput, i: number): CellSpec['formula'] =>
+    (i: number): CellSpec['formula'] =>
     (r: RefApi): string => {
       const prev = secondaries[i - 1];
       if (i === 0 || !prev) return globalCPoolExpr(r, primary.key);
@@ -1324,12 +1538,8 @@ export function dashboardSheet(
   // 가정(학생 유리) 하에, 상한이 고유분을 잠식하는 몫만 제외한다.
   //   cap_on_unique = MAX(cap − MIN(Cshare, cap), 0)
   //   uniqueMovable = MAX(uniqueRaw − cap_on_unique, 0)
-  const secUniqueMovableExpr = (m: MajorInput, r: RefApi): string => {
-    const cap = r.ref(dupCapName(m));
-    const cShare = secCShareExpr(r, m.key);
-    const capOnUnique = `MAX(${cap}-MIN(${cShare},${cap}),0)`;
-    return `MAX(${secUniqueRawExpr(r, m.key)}-${capOnUnique},0)`;
-  };
+  const secUniqueMovableExpr = (m: MajorInput, r: RefApi): string =>
+    secUniqueMovableFormula(r, m);
 
   // 이 전공이 실제로 이동 가능한 총 공유학점 = memberRaw − 중복인정된 base 몫.
   const secMovableExpr = (m: MajorInput, r: RefApi): string =>
@@ -1377,7 +1587,7 @@ export function dashboardSheet(
         name: secSlackBeforeName(m.key),
         style: 'computed' as const,
         numFmt: '0',
-        formula: secSlackBeforeExpr(m, i),
+        formula: secSlackBeforeExpr(i),
       },
     ],
     [
@@ -1385,7 +1595,7 @@ export function dashboardSheet(
         name: secCBeforeName(m.key),
         style: 'computed' as const,
         numFmt: '0',
-        formula: secCBeforeExpr(m, i),
+        formula: secCBeforeExpr(i),
       },
     ],
     [
@@ -1435,152 +1645,16 @@ export function dashboardSheet(
   // 제9조①)를 "전필이수(이수/전체)" + "전필충족" 으로, 주전공 공통과목의 중복 상황을
   // "중복/인정(실제중복/인정)" 으로, 그리고 주전공 전선 공유과목 중 가져올 수 있는 학점과
   // 요건 충족 후 남은 복수전공 고유학점을 합한 "초과학점" 으로 함께 보여준다.
-  const secondaryHeaderRow: CellSpec[] = [
-    { value: '다중전공', style: 'header' },
-    { value: '구분', style: 'header' },
-    { value: '학점이수', style: 'header' },
-    { value: '학점충족', style: 'header' },
-    { value: '전필이수', style: 'header' },
-    { value: '전필충족', style: 'header' },
-    { value: '인정/상한', style: 'header' },
-    { value: '초과학점', style: 'header' },
-    { value: 'GPA(전공)', style: 'header' },
-  ];
-  const secondaryRows: CellSpec[][] = secondaries.map((m) => {
-    // 전체 전필 과목 수(트랙 필터 적용). 이수 개수는 숨은 전필 flag 열로 집계한다.
-    const reqTotal = requiredMajorCodes(m).length;
-    return [
-      { value: m.displayName, style: 'label' },
-      { value: m.role, style: 'computedRight' },
-      {
-        // 학점이수 = "이수/필요" (최적화 반영 이수학점 / 요건). 이수학점(:value)과
-        // 필요학점(:req)은 숨은 숫자셀로 두고 여기서 문자열로 합쳐 보여준다.
-        name: `dash:sec:${m.key}:earnedReq`,
-        style: 'computedRight',
-        formula: (r: RefApi) =>
-          `(${r.ref(`dash:sec:${m.key}:value`)})&"/"&(${r.ref(`dash:sec:${m.key}:req`)})`,
-      },
-      {
-        style: 'computedRight',
-        formula: (r: RefApi) =>
-          verdict(
-            r.ref(`dash:sec:${m.key}:value`),
-            r.ref(`dash:sec:${m.key}:req`),
-            ICON_OK,
-            ICON_NO,
-          ),
-      },
-      {
-        // 전필 이수 현황: "이수과목수/전체전필수" (예: 7/10). 소속전공 귀속과 무관하게
-        // 실제 입력 코드를 직접 세므로 주전공과 공통인 전필도 이수로 인정된다.
-        name: `dash:sec:${m.key}:reqDone`,
-        style: 'computedRight',
-        formula: (r: RefApi) =>
-          `(${requiredMajorDoneCountExpr(r, m.key)})&"/"&${reqTotal}`,
-      },
-      {
-        // 전필 전 과목 이수 시 충족. 전필이 없는(reqTotal=0) 전공은 항상 충족.
-        style: 'computedRight',
-        formula: (r: RefApi) =>
-          verdict(
-            `(${requiredMajorDoneCountExpr(r, m.key)})`,
-            `${reqTotal}`,
-            ICON_OK,
-            ICON_NO,
-          ),
-      },
-      {
-        // 인정/상한 = "실제 인정된 중복학점 / 중복인정 상한". 인정은 MIN(공통과목학점, 상한),
-        // 상한은 역할별 고정값(복수·연계 9 / 부전공 6, 지침 제9조②③). 공통과목이 없어도
-        // "0/9" 처럼 얼마까지 중복인정 가능한지(상한)를 함께 보여준다.
-        style: 'computedRight',
-        formula: (r: RefApi) =>
-          `(${dupAppliedExpr(r, m)})&"/"&(${r.ref(dupCapName(m))})`,
-      },
-      {
-        // 초과학점 = (A) 주전공 전선에 계상된 공유(중복)과목 학점 중 이 복수전공으로
-        // "가져올 수 있는" 최대 학점 + (B) 이수학점(요건) 충족에 다 쓰고 남은 이 복수전공
-        // 고유학점.
-        //   (A) 전필은 전 과목 이수가 필수라 대상이 아니고(가져올 여지 없음), 이미
-        //       중복인정된 학점은 주전공·복수전공 양쪽에 중복 귀속돼 있으므로 뺀다. 중복인정
-        //       상한(9/6)은 규정상 전필이 먼저 소진하므로, 전선에서 인정에 잡힌 몫 =
-        //       MAX(중복인정 − 전필공유, 0). A = MAX(전선공유 − 그 몫, 0).
-        //   (B) 이수학점(:value)은 이동량 T = 고유당김(du) + 공유풀당김(ds)으로 요건까지
-        //       채운다. 요건을 고유학점으로 채우고 남은 고유분 = MAX(고유이동가능 − du, 0).
-        name: `dash:sec:${m.key}:slackLeft`,
-        style: 'computedRight',
-        numFmt: '0',
-        formula: (r: RefApi) => {
-          const elecShared = secMemberRawByCatExpr(
-            r,
-            m.key,
-            CATEGORY.majorElec,
-          );
-          const reqShared = secMemberRawByCatExpr(r, m.key, CATEGORY.majorReq);
-          const elecApplied = `MAX(${dupAppliedExpr(r, m)}-${reqShared},0)`;
-          const sharedTransferable = `MAX(${elecShared}-${elecApplied},0)`;
-          const uniqueLeftover = `MAX(${secUniqueMovableExpr(m, r)}-${r.ref(secUniqueDrawName(m.key))},0)`;
-          return `${sharedTransferable}+${uniqueLeftover}`;
-        },
-      },
-      {
-        // GPA(전공): 이 전공 교육과정의 전공 과목(전필·전선·전공심화)만의 평점평균.
-        style: 'computedRight',
-        numFmt: '0.00',
-        formula: (r: RefApi) => secondaryMajorGpaExpr(r, m.key),
-      },
-    ];
-  });
+  const secondaryHeaderRow = SECONDARY_HEADER_ROW;
+  const secondaryRows = buildSecondaryDashboardRows(secondaries);
 
   // 마이크로디그리 이수 현황 table rows (MICRO_SLOTS user-fillable rows).
   // 마이크로디그리 | 학점이수(이수/필요) | 충족 | 평균평점.
   // 디그리명은 드롭다운(MicroDegreeNameList)에서 선택하고, 학점/평점은 hidden
   // 소속 flag 열(mdFlagCol)을 통해 SUMIFS 로 집계한다. 마이크로디그리는 졸업요건이
   // 아니므로(운영 지침 제9조) 이 블록은 참고용이며 졸업요건 판정에는 반영되지 않는다.
-  const microHeaderRow: CellSpec[] = [
-    { value: '마이크로디그리', style: 'header' },
-    { value: '학점이수', style: 'header' },
-    { value: '충족', style: 'header' },
-    { value: '평균평점', style: 'header' },
-  ];
-  const microRows: CellSpec[][] = Array.from(
-    { length: MICRO_SLOTS },
-    (_v, slot) => {
-      const nameRef = (r: RefApi): string => r.ref(mdNameCell(slot));
-      // 이수/필요 학점을 한 셀에 "이수/필요" 문자열로 합쳐 보여준다(다중전공 표와 동일).
-      const earned = (r: RefApi): string => mdEarnedExpr(r, slot);
-      const req = (r: RefApi): string => mdRequiredExpr(nameRef(r));
-      return [
-        {
-          // 디그리명 입력 (드롭다운). 운영 현황 시트의 이름 목록 범위로 검증한다.
-          name: mdNameCell(slot),
-          style: 'input',
-          locked: false,
-          dropdownFormula: NAME.microDegreeNameList,
-        },
-        {
-          style: 'computedRight',
-          formula: (r: RefApi) =>
-            `IF(${nameRef(r)}="","",(${earned(r)})&"/"&(${req(r)}))`,
-        },
-        {
-          style: 'computedRight',
-          formula: (r: RefApi) =>
-            `IF(${nameRef(r)}="","",${verdict(
-              `(${earned(r)})`,
-              `(${req(r)})`,
-              ICON_OK,
-              ICON_NO,
-            )})`,
-        },
-        {
-          style: 'computedRight',
-          numFmt: '0.00',
-          formula: (r: RefApi) => mdAverageExpr(r, slot, nameRef(r)),
-        },
-      ];
-    },
-  );
+  const microHeaderRow = MICRO_HEADER_ROW;
+  const microRows = buildMicroDashboardRows();
 
   // --- Row plan -------------------------------------------------------------
   // LEFT column stack (col A):
@@ -1593,28 +1667,17 @@ export function dashboardSheet(
   // RIGHT of the summary (col L):
   //   Row 1   : "이수 과목 입력" title.
   //   Row 2   : input table header; rows 3.. entries.
-  const summaryTitleRow = 1;
-  const summaryBlockRow = 2; // labelRow at 2, value 3, req 4, verdict 5
-
-  const areaLabelRow = 7;
-  const areaHeaderRowNum = areaLabelRow + 1; // 8
-  const areaTableLastRow = areaHeaderRowNum + areaRows.length; // 8 + N (+ genMin 행)
-
-  // 다중전공 이수 현황 stacks below the 교양 table (col A). When the student has no
-  // secondary major the block is omitted entirely (0 rows consumed).
-  const secondaryLabelRow = areaTableLastRow + 2;
-  const secondaryLastRow =
-    secondaries.length > 0
-      ? secondaryLabelRow + 1 + secondaries.length // label + header + rows
-      : areaTableLastRow; // nothing rendered; fall back to 교양 table end
-
-  // 마이크로디그리 이수 현황 stacks below 다중전공 (col A).
-  const microLabelRow = secondaryLastRow + 2;
-  const microHeaderRowNum = microLabelRow + 1;
-
-  // Input block sits to the right of the summary.
-  const inputTitleRow = 1;
-  const inputTableRow = inputTitleRow + 1; // header row 2
+  const {
+    summaryTitleRow,
+    summaryBlockRow,
+    areaLabelRow,
+    areaHeaderRowNum,
+    secondaryLabelRow,
+    microLabelRow,
+    microHeaderRowNum,
+    inputTitleRow,
+    inputTableRow,
+  } = buildDashboardRowPlan(areaRows.length, secondaries.length);
 
   // 최적화 재배분 헬퍼 셀(전공별 7칸)이 들어갈 숨은 열 (교과구분 인정치 헬퍼 뒤).
   const secHelperCol = NUM_HELPER_COL + CATEGORY_COLS.length;
@@ -1639,7 +1702,7 @@ export function dashboardSheet(
       { index: 1, width: 22 },
       { index: 2, width: 12 },
       { index: 3, width: 12 },
-      // col D no longer holds 교과목명 (that moved into the input block at col N);
+      // col D no longer holds 교과목명 (that moved into the input block at col O);
       // here it is only a category value / 충족여부 column, so keep it narrow.
       { index: 4, width: 10 },
       // col E: sits between the 마이크로디그리 table (A:D) and the 학년·학기별 table (F:I),
@@ -1791,8 +1854,8 @@ export function dashboardSheet(
                   secMemberChain(
                     cell.rowCell(COL.owner),
                     primary.key,
-                    m,
                     cell.rowCell(COL.code),
+                    cell.rowCell(secMajorFlagCol(m.key)),
                   ),
               })),
               rows: blankRows(INPUT_RENDERED),
@@ -2011,7 +2074,7 @@ export function dashboardSheet(
         rows: blankRows(INPUT_RENDERED),
       }),
 
-      // --- Hidden helpers (유효 | 세부영역 | 소속전공 | 중복대상전공), cols U:X ---
+      // --- Hidden helpers (유효 | 세부영역 | 소속전공 | 중복대상전공 | 중복전공수), cols AD:AH ---
       table<Entry>({
         at: inputTableRow,
         startCol: HELPER_COL,
@@ -2070,6 +2133,7 @@ export function dashboardSheet(
                 primary.key,
                 secondaries,
                 cell.rowCell(COL.code),
+                (key) => cell.rowCell(secMajorFlagCol(key)),
               ),
           },
           {
@@ -2087,6 +2151,7 @@ export function dashboardSheet(
                 primary.key,
                 secondaries,
                 cell.rowCell(COL.code),
+                (key) => cell.rowCell(secMajorFlagCol(key)),
               ),
           },
         ],

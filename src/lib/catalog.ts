@@ -95,6 +95,78 @@ export interface CatalogIndexEntry {
   /** Mirrors {@link MajorCatalog.minorOnly} so the UI can restrict the catalog
    * to the 부전공 dropdown only, without fetching each catalog. */
   minorOnly?: boolean;
+  /** 연계전공 카탈로그(연계전공/ 하위)이면 true. 로더가 채우며 index.json 에는 없다. */
+  linked?: boolean;
+}
+
+/**
+ * 이 카탈로그를 이 역할로 선택할 수 있는지:
+ *  - 연계전공 카탈로그는 연계전공 역할 전용이고, 연계전공 역할은 연계전공 카탈로그만
+ *    고를 수 있다 (학칙 §50② — 연계전공은 단독 졸업 불가).
+ *  - 주전공: 부전공 전용(minorOnly) 제외.
+ *  - 부전공: 부·복수 불가 학과(noSecondMajor) 제외.
+ *  - 복수전공 / 참고전공: noSecondMajor·minorOnly 모두 제외.
+ * 웹 폼의 드롭다운 목록과 config 검증이 이 함수 하나를 공유한다.
+ */
+export function isRoleAllowed(
+  entry: CatalogIndexEntry,
+  role: MajorRole,
+): boolean {
+  if (role === '연계전공' || entry.linked) {
+    return role === '연계전공' && entry.linked === true;
+  }
+  switch (role) {
+    case '주전공':
+      return !entry.minorOnly;
+    case '부전공':
+      return !entry.noSecondMajor;
+    case '복수전공':
+    case '참고전공':
+      return !entry.noSecondMajor && !entry.minorOnly;
+  }
+}
+
+function assertCatalogFlags(c: Partial<MajorCatalog>, source: string): void {
+  if (c.noSecondMajor !== undefined && typeof c.noSecondMajor !== 'boolean') {
+    throw new Error(
+      `Malformed catalog (${source}): noSecondMajor must be boolean`,
+    );
+  }
+  if (c.minorOnly !== undefined && typeof c.minorOnly !== 'boolean') {
+    throw new Error(`Malformed catalog (${source}): minorOnly must be boolean`);
+  }
+  if (c.noSecondMajor && c.minorOnly) {
+    throw new Error(
+      `Malformed catalog (${source}): noSecondMajor and minorOnly are mutually exclusive`,
+    );
+  }
+}
+
+function assertTrackShape(
+  tracks: unknown,
+  source: string,
+): tracks is MajorTrack[] {
+  if (!Array.isArray(tracks)) {
+    throw new Error(`Malformed catalog (${source}): tracks must be an array`);
+  }
+  for (const t of tracks) {
+    if (!t || typeof t !== 'object' || typeof t.name !== 'string') {
+      throw new Error(
+        `Malformed catalog (${source}): each track needs a string name`,
+      );
+    }
+    if (t.thresholds !== undefined && typeof t.thresholds !== 'object') {
+      throw new Error(
+        `Malformed catalog (${source}): track "${t.name}" thresholds must be an object`,
+      );
+    }
+    if (t.curriculum !== undefined && !Array.isArray(t.curriculum)) {
+      throw new Error(
+        `Malformed catalog (${source}): track "${t.name}" curriculum must be an array`,
+      );
+    }
+  }
+  return true;
 }
 
 /** Validates the shape of a parsed catalog object, throwing on malformation. */
@@ -110,26 +182,7 @@ export function assertCatalog(value: unknown, source: string): MajorCatalog {
   if (hasTracks) {
     // 학부(track) 카탈로그: 과목·졸업요건을 트랙별로 담는다. 최상위
     // defaultThresholds/courses는 선택 사항.
-    if (!Array.isArray(c.tracks)) {
-      throw new Error(`Malformed catalog (${source}): tracks must be an array`);
-    }
-    for (const t of c.tracks) {
-      if (!t || typeof t !== 'object' || typeof t.name !== 'string') {
-        throw new Error(
-          `Malformed catalog (${source}): each track needs a string name`,
-        );
-      }
-      if (t.thresholds !== undefined && typeof t.thresholds !== 'object') {
-        throw new Error(
-          `Malformed catalog (${source}): track "${t.name}" thresholds must be an object`,
-        );
-      }
-      if (t.curriculum !== undefined && !Array.isArray(t.curriculum)) {
-        throw new Error(
-          `Malformed catalog (${source}): track "${t.name}" curriculum must be an array`,
-        );
-      }
-    }
+    assertTrackShape(c.tracks, source);
   } else {
     // 단일 학과(비트랙) 카탈로그: defaultThresholds + courses 필수.
     if (!c.defaultThresholds || typeof c.defaultThresholds !== 'object') {
@@ -141,20 +194,105 @@ export function assertCatalog(value: unknown, source: string): MajorCatalog {
       throw new Error(`Malformed catalog (${source}): courses is not an array`);
     }
   }
-  if (c.noSecondMajor !== undefined && typeof c.noSecondMajor !== 'boolean') {
-    throw new Error(
-      `Malformed catalog (${source}): noSecondMajor must be boolean`,
-    );
+  assertCatalogFlags(c, source);
+  if (c.defaultThresholds !== undefined) {
+    assertThresholds(c.defaultThresholds, `${source} defaultThresholds`);
   }
-  if (c.minorOnly !== undefined && typeof c.minorOnly !== 'boolean') {
-    throw new Error(`Malformed catalog (${source}): minorOnly must be boolean`);
-  }
-  if (c.noSecondMajor && c.minorOnly) {
-    throw new Error(
-      `Malformed catalog (${source}): noSecondMajor and minorOnly are mutually exclusive`,
-    );
+  assertCourses(c.courses, source);
+  const trackNames = new Set<string>();
+  for (const t of c.tracks ?? []) {
+    if (trackNames.has(t.name)) {
+      throw new Error(
+        `Malformed catalog (${source}): duplicate track name "${t.name}"`,
+      );
+    }
+    trackNames.add(t.name);
+    if (t.thresholds !== undefined) {
+      assertThresholds(t.thresholds, `${source} track "${t.name}"`);
+    }
+    assertCourses(t.curriculum, `${source} track "${t.name}"`);
   }
   return c as MajorCatalog;
+}
+
+/**
+ * 카탈로그 과목 행에 허용되는 이수구분. 빈 문자열은 이수구분이 확인되지 않은 데이터
+ * (예: 경제학부 교직과목)를 빌드 실패 없이 통과시키기 위해 허용한다.
+ */
+const CATALOG_REQ_CATEGORIES: ReadonlySet<string> = new Set([
+  '교필',
+  '교선',
+  '전필',
+  '전선',
+  '전공심화',
+  '일선',
+  '',
+]);
+
+function assertCourseRow(raw: unknown, i: number, source: string): void {
+  const c = raw as Partial<CatalogCourse> | null;
+  const at = `Malformed catalog (${source}): course #${i + 1}`;
+  if (!c || typeof c !== 'object') throw new Error(`${at} is not an object`);
+  if (typeof c.code !== 'string' || c.code.trim() === '') {
+    throw new Error(`${at} needs a non-empty code`);
+  }
+  if (typeof c.title !== 'string') {
+    throw new Error(`${at} (${c.code}) needs a string title`);
+  }
+  if (
+    typeof c.reqCategory !== 'string' ||
+    !CATALOG_REQ_CATEGORIES.has(c.reqCategory)
+  ) {
+    throw new Error(
+      `${at} (${c.code}) has unknown reqCategory "${String(c.reqCategory)}"`,
+    );
+  }
+  if (typeof c.credits !== 'number' || !(c.credits > 0)) {
+    throw new Error(`${at} (${c.code}) credits must be a positive number`);
+  }
+  if (!Number.isInteger(c.year) || c.year! < 0 || c.year! > 6) {
+    throw new Error(`${at} (${c.code}) year must be an integer 0..6`);
+  }
+  if (!Number.isInteger(c.term) || c.term! < 0 || c.term! > 2) {
+    throw new Error(`${at} (${c.code}) term must be an integer 0..2`);
+  }
+}
+
+function assertCourses(courses: unknown, source: string): void {
+  if (courses === undefined) return;
+  if (!Array.isArray(courses)) {
+    throw new Error(`Malformed catalog (${source}): courses must be an array`);
+  }
+  courses.forEach((raw, i) => assertCourseRow(raw, i, source));
+}
+
+const REQUIRED_THRESHOLD_FIELDS = [
+  'genReq',
+  'genElec',
+  'majorReq',
+  'majorElec',
+  'majorAdv',
+  'genSelect',
+  'total',
+  'minGpa',
+  'genMax',
+] as const;
+
+function assertThresholds(value: unknown, source: string): void {
+  const t = value as Record<string, unknown> | null;
+  if (!t || typeof t !== 'object') {
+    throw new Error(`Malformed catalog (${source}): thresholds not an object`);
+  }
+  const optional = ['secondMajor', 'minorCredits'];
+  for (const key of [...REQUIRED_THRESHOLD_FIELDS, ...optional]) {
+    const v = t[key];
+    if (v === undefined && optional.includes(key)) continue;
+    if (typeof v !== 'number' || !Number.isFinite(v) || v < 0) {
+      throw new Error(
+        `Malformed catalog (${source}): threshold ${key} must be a non-negative number`,
+      );
+    }
+  }
 }
 
 /**
@@ -203,9 +341,8 @@ export function majorSheetName(
  * 병합 결과의 note는 dashboard의 courseInTrack / requiredMajorCodes 와
  * majorSheet의 trackCellValue 가 선택 세부전공을 판정·강조하는 근거가 된다.
  */
-function mergeTrackCurricula(tracks: MajorTrack[]): MajorCourse[] {
-  const trackCount = tracks.length;
-  const order: string[] = []; // 첫 등장 순서 유지용 코드 목록
+function indexTrackCurriculum(tracks: MajorTrack[]) {
+  const order: string[] = [];
   const byCode = new Map<
     string,
     { course: CatalogCourse; trackNames: Set<string>; explicitNote?: string }
@@ -229,6 +366,12 @@ function mergeTrackCurricula(tracks: MajorTrack[]): MajorCourse[] {
       }
     }
   }
+  return { order, byCode };
+}
+
+function mergeTrackCurricula(tracks: MajorTrack[]): MajorCourse[] {
+  const trackCount = tracks.length;
+  const { order, byCode } = indexTrackCurriculum(tracks);
   return order.map((code) => {
     const { course: c, trackNames, explicitNote } = byCode.get(code)!;
     // 세부전공(note): 데이터가 명시한 값 우선, 없으면 소속 트랙에서 유도한다.
@@ -253,18 +396,43 @@ function mergeTrackCurricula(tracks: MajorTrack[]): MajorCourse[] {
 }
 
 /**
- * Turns a catalog + chosen role (+ optional threshold overrides + index-derived
- * key) into a {@link MajorInput} ready for the workbook builder.
+ * 병합 교육과정은 트랙 간 공통 코드의 첫 등장 행만 남기므로, 같은 코드라도 트랙마다
+ * 이수구분이 다르면(예: 경영학부 BUS2033 = 경영학 전선 / 회계학 전필) 첫 트랙 값으로
+ * 고정된다. 세부전공을 고른 경우 그 트랙에 실린 과목은 그 트랙 자신의 행 값으로 되돌린다.
  */
-export function toMajorInput(
+function applySelectedTrack(
+  merged: MajorCourse[],
+  track: MajorTrack | undefined,
+): MajorCourse[] {
+  if (!track) return merged;
+  const own = new Map((track.curriculum ?? []).map((c) => [c.code, c]));
+  return merged.map((m) => {
+    const c = own.get(m.code);
+    return c
+      ? {
+          ...m,
+          year: c.year,
+          term: c.term,
+          reqCategory: c.reqCategory,
+          title: c.title,
+          credits: c.credits,
+        }
+      : m;
+  });
+}
+
+/** Optional inputs for {@link toMajorInput}. */
+export interface MajorInputOptions {
+  overrides?: Partial<MajorThresholds>;
+  selectedTrack?: string;
+  linkedCatalog?: boolean;
+}
+
+function resolveSelectedTrack(
   catalog: MajorCatalog,
-  role: MajorRole,
-  index: number,
-  overrides?: Partial<MajorThresholds>,
-  selectedTrack?: string,
-): MajorInput {
-  const catalogTracks = catalog.tracks ?? [];
-  const trackNames = catalogTracks.map((t) => t.name);
+  catalogTracks: MajorTrack[],
+  selectedTrack: string | undefined,
+): MajorTrack | undefined {
   const selected =
     selectedTrack !== undefined
       ? catalogTracks.find((t) => t.name === selectedTrack)
@@ -274,8 +442,23 @@ export function toMajorInput(
       `Unknown 세부전공 "${selectedTrack}" for catalog ${catalog.id}`,
     );
   }
-  // A track only applies to a 학부 (tracks present); otherwise it's ignored.
-  const track = catalogTracks.length > 0 ? selected : undefined;
+  return catalogTracks.length > 0 ? selected : undefined;
+}
+
+/**
+ * Turns a catalog + chosen role (+ optional threshold overrides + index-derived
+ * key) into a {@link MajorInput} ready for the workbook builder.
+ */
+export function toMajorInput(
+  catalog: MajorCatalog,
+  role: MajorRole,
+  index: number,
+  options: MajorInputOptions = {},
+): MajorInput {
+  const { overrides, selectedTrack, linkedCatalog = false } = options;
+  const catalogTracks = catalog.tracks ?? [];
+  const trackNames = catalogTracks.map((t) => t.name);
+  const track = resolveSelectedTrack(catalog, catalogTracks, selectedTrack);
   // 졸업요건 fallback 트랙: 선두에 "(데이터 없음)" placeholder(thresholds 없음)가 올 수
   // 있으므로, thresholds를 실제로 담은 첫 트랙을 우선 쓰고 없으면 첫 트랙으로 떨어진다.
   const thresholdTrack =
@@ -285,7 +468,7 @@ export function toMajorInput(
   // catalog.courses 를 그대로 쓴다.
   const courses: MajorCourse[] =
     catalogTracks.length > 0
-      ? mergeTrackCurricula(catalogTracks)
+      ? applySelectedTrack(mergeTrackCurricula(catalogTracks), track)
       : (catalog.courses ?? []).map((c) => ({
           year: c.year,
           term: c.term,
@@ -311,6 +494,9 @@ export function toMajorInput(
     catalogId: catalog.id,
     role,
     displayName,
+    noSecondMajor: catalog.noSecondMajor,
+    minorOnly: catalog.minorOnly,
+    linked: linkedCatalog,
     sheetName: majorSheetName(role, displayName, index),
     thresholds: { ...base, ...overrides },
     tracks: trackNames,

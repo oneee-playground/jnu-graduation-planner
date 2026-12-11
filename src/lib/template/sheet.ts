@@ -1,4 +1,4 @@
-import type { Style, Workbook, Worksheet } from 'exceljs';
+import type { Cell, Style, Workbook, Worksheet } from 'exceljs';
 import {
   type BlockRegion,
   type CellSpec,
@@ -211,6 +211,111 @@ function layoutBlock(
   return Math.max(cursor, row);
 }
 
+/** Places a table region's header cells. */
+function layoutTableHeaders<Row>(
+  region: TableRegion<Row>,
+  headerRow: number,
+  startCol: number,
+  place: Place,
+): void {
+  region.columns.forEach((c, i) => {
+    place(headerRow, startCol + i, { value: c.header, style: 'header' });
+  });
+}
+
+function bindTableColumns<Row>(
+  region: TableRegion<Row>,
+  spec: SheetSpec,
+  resolver: RefResolver,
+  startCol: number,
+  firstDataRow: number,
+  boundLastRow: number,
+): Map<string, number> {
+  const nameToCol = new Map<string, number>();
+  region.columns.forEach((c, i) => {
+    if (c.name) {
+      resolver.bindColumn(c.name, {
+        sheet: spec.name,
+        col: startCol + i,
+        firstRow: firstDataRow,
+        lastRow: boundLastRow,
+      });
+      nameToCol.set(c.name, startCol + i);
+    }
+  });
+  if (region.dataName) {
+    resolver.bindRange(region.dataName, {
+      sheet: spec.name,
+      firstRow: firstDataRow,
+      firstCol: startCol,
+      lastRow: boundLastRow,
+      lastCol: startCol + region.columns.length - 1,
+    });
+  }
+  return nameToCol;
+}
+
+function layoutTableRows<Row>(
+  region: TableRegion<Row>,
+  startCol: number,
+  headerRow: number,
+  reserved: number,
+  resolver: RefResolver,
+  nameToCol: Map<string, number>,
+  rowColMaps: WeakMap<CellSpec, Map<string, string>>,
+  place: Place,
+): void {
+  const blankRow = {} as Row;
+  for (let rIdx = 0; rIdx < reserved; rIdx++) {
+    const isRendered = rIdx < region.rows.length;
+    const row = isRendered ? region.rows[rIdx]! : blankRow;
+    const rowNumber = headerRow + 1 + rIdx;
+    region.columns.forEach((c, cIdx) => {
+      const cell: CellSpec = {
+        style: c.style,
+        numFmt: c.numFmt,
+        dropdown: c.dropdown,
+        dropdownFormula: c.dropdownFormula,
+        locked: c.locked,
+      };
+      if (c.formula) {
+        const colMap = new Map<string, string>();
+        nameToCol.forEach((col, name) =>
+          colMap.set(name, `${colLetter(col)}${rowNumber}`),
+        );
+        rowColMaps.set(cell, colMap);
+        cell.formula = (r) =>
+          c.formula!(row, r, {
+            col: (name) => colMap.get(name)!,
+            rowCell: (name) =>
+              `${colLetter(resolver.columnIndex(name))}${rowNumber}`,
+          });
+      } else if (isRendered && c.value) {
+        cell.value = c.value(row);
+      }
+      place(rowNumber, startCol + cIdx, cell);
+    });
+  }
+}
+
+function layoutTableTotals<Row>(
+  region: TableRegion<Row>,
+  startCol: number,
+  lastDataRow: number,
+  place: Place,
+): number | undefined {
+  if (!region.totals) return undefined;
+  region.totals.forEach((cell, i) => {
+    if (cell) place(lastDataRow + 1, startCol + i, cell);
+  });
+  return lastDataRow + 2;
+}
+
+/**
+ * Lays out one table region: headers, column/range bindings, every reserved
+ * data row (so formulas exist on rows the user fills later), then totals.
+ * Returns the next free row.
+ */
 function layoutTable<Row>(
   region: TableRegion<Row>,
   cursor: number,
@@ -228,97 +333,95 @@ function layoutTable<Row>(
   const reserved = Math.max(region.reservedRows ?? region.rows.length, 1);
   const boundLastRow = headerRow + reserved;
 
-  // Header cells.
-  region.columns.forEach((c, i) => {
-    place(headerRow, startCol + i, { value: c.header, style: 'header' });
-  });
+  layoutTableHeaders(region, headerRow, startCol, place);
+  const nameToCol = bindTableColumns(
+    region,
+    spec,
+    resolver,
+    startCol,
+    firstDataRow,
+    boundLastRow,
+  );
 
-  // Bind column spans (for refColumn) before formulas resolve.
-  region.columns.forEach((c, i) => {
-    if (c.name) {
-      resolver.bindColumn(c.name, {
-        sheet: spec.name,
-        col: startCol + i,
-        firstRow: firstDataRow,
-        lastRow: boundLastRow,
-      });
-    }
-  });
+  layoutTableRows(
+    region,
+    startCol,
+    headerRow,
+    reserved,
+    resolver,
+    nameToCol,
+    rowColMaps,
+    place,
+  );
 
-  // Bind the whole data area (for a multi-column defined name).
-  if (region.dataName) {
-    resolver.bindRange(region.dataName, {
-      sheet: spec.name,
-      firstRow: firstDataRow,
-      firstCol: startCol,
-      lastRow: boundLastRow,
-      lastCol: startCol + region.columns.length - 1,
-    });
-  }
-
-  // Map of column name -> column index, for same-row sibling references.
-  const nameToCol = new Map<string, number>();
-  region.columns.forEach((c, i) => {
-    if (c.name) nameToCol.set(c.name, startCol + i);
-  });
-
-  // Data cells. We emit EVERY reserved row (not just the rendered ones), so
-  // computed/helper columns carry their formula on all reserved rows. This is
-  // essential under sheet protection with no macros: the user can fill any
-  // reserved row and the aggregation formulas (which gate on hidden helper
-  // columns) still see it — without relying on the spreadsheet app auto-
-  // extending formulas from the last rendered row (LibreOffice/Sheets/Numbers
-  // do not do that reliably, and disconnected helper tables never auto-extend).
-  //
-  // Rendered rows (rIdx < rows.length) use the supplied Row for value/formula
-  // callbacks; reserved rows use a blank synthetic row. Value-only columns
-  // (literal writers) stay blank on reserved rows.
-  const blankRow = {} as Row;
-  for (let rIdx = 0; rIdx < reserved; rIdx++) {
-    const isRendered = rIdx < region.rows.length;
-    const row = isRendered ? region.rows[rIdx]! : blankRow;
-    const rowNumber = firstDataRow + rIdx;
-    region.columns.forEach((c, cIdx) => {
-      const cell: CellSpec = {
-        style: c.style,
-        numFmt: c.numFmt,
-        dropdown: c.dropdown,
-        dropdownFormula: c.dropdownFormula,
-        locked: c.locked,
-      };
-      if (c.formula) {
-        // Sibling-column A1 refs for this specific data row.
-        const colMap = new Map<string, string>();
-        nameToCol.forEach((col, name) =>
-          colMap.set(name, `${colLetter(col)}${rowNumber}`),
-        );
-        rowColMaps.set(cell, colMap);
-        cell.formula = (r) =>
-          c.formula!(row, r, {
-            col: (name) => colMap.get(name)!,
-            // Any workbook-bound column's cell on this same row number. Lets a
-            // helper table reference a sibling table laid out row-for-row.
-            rowCell: (name) =>
-              `${colLetter(resolver.columnIndex(name))}${rowNumber}`,
-          });
-      } else if (isRendered && c.value) {
-        cell.value = c.value(row);
-      }
-      place(rowNumber, startCol + cIdx, cell);
-    });
-  }
-
-  // Totals row.
-  if (region.totals) {
-    region.totals.forEach((cell, i) => {
-      if (cell) place(lastDataRow + 1, startCol + i, cell);
-    });
-    return Math.max(cursor, lastDataRow + 2);
-  }
+  const totalsCursor = layoutTableTotals(region, startCol, lastDataRow, place);
+  if (totalsCursor !== undefined) return Math.max(cursor, totalsCursor);
   return Math.max(cursor, lastDataRow + 1);
 }
 
-/** Writes a single laid-out sheet into the workbook. */
+function collectMergedSlaves(layout: SheetLayout, ws: Worksheet): Set<string> {
+  const slaves = new Set<string>();
+  for (const { row, col, colSpan, rowSpan } of layout.placed) {
+    const cs = colSpan ?? 1;
+    const rs = rowSpan ?? 1;
+    if (cs <= 1 && rs <= 1) continue;
+    const lastRow = row + rs - 1;
+    const lastCol = col + cs - 1;
+    ws.mergeCells(row, col, lastRow, lastCol);
+    for (let r = row; r <= lastRow; r++) {
+      for (let c = col; c <= lastCol; c++) {
+        if (r !== row || c !== col) slaves.add(`${r},${c}`);
+      }
+    }
+  }
+  return slaves;
+}
+
+function applyCellValidation(target: Cell, cell: CellSpec): void {
+  if (cell.dropdownFormula) {
+    target.dataValidation = {
+      type: 'list',
+      allowBlank: true,
+      formulae: [cell.dropdownFormula],
+      showErrorMessage: true,
+      errorStyle: 'warning',
+      error: '목록에서 선택하세요.',
+    };
+  } else if (cell.dropdown && cell.dropdown.length > 0) {
+    target.dataValidation = {
+      type: 'list',
+      allowBlank: true,
+      formulae: [`"${cell.dropdown.join(',')}"`],
+      showErrorMessage: true,
+      errorStyle: 'warning',
+      error: '목록에서 선택하세요.',
+    };
+  }
+}
+
+async function protectSheet(ws: Worksheet, spec: SheetSpec): Promise<void> {
+  if (!spec.protect) return;
+  await ws.protect(spec.protect.password ?? '', {
+    selectLockedCells: true,
+    selectUnlockedCells: true,
+    formatCells: false,
+    formatColumns: false,
+    formatRows: false,
+    insertRows: false,
+    insertColumns: false,
+    deleteRows: false,
+    deleteColumns: false,
+    sort: true,
+    autoFilter: true,
+    ...(spec.protect.options ?? {}),
+  });
+}
+
+/**
+ * laid-out sheet의 exact writer. merge slave를 먼저 적용한 뒤 formula/value/style/protection을 쓰는
+ * 두-pass 계약을 유지한다. 이 순서를 분해하면 merged slave가 master 값을 덮거나 protection 설정이
+ * 깨질 수 있으므로 원자적으로 유지한다.
+ */
 async function writeSheet(
   layout: SheetLayout,
   wb: Workbook,
@@ -338,24 +441,8 @@ async function writeSheet(
 
   const api = resolver.forSheet(spec.name);
 
-  // Pass 1: apply merges and record every non-master ("slave") cell. Writing a
-  // value to a merged slave in ExcelJS reassigns the master's value, so slaves
-  // must be skipped in the value pass -- otherwise a blank placeholder cell
-  // under the span wipes the master's text.
-  const slaves = new Set<string>();
-  for (const { row, col, colSpan, rowSpan } of layout.placed) {
-    const cs = colSpan ?? 1;
-    const rs = rowSpan ?? 1;
-    if (cs <= 1 && rs <= 1) continue;
-    const lastRow = row + rs - 1;
-    const lastCol = col + cs - 1;
-    ws.mergeCells(row, col, lastRow, lastCol);
-    for (let r = row; r <= lastRow; r++) {
-      for (let c = col; c <= lastCol; c++) {
-        if (r !== row || c !== col) slaves.add(`${r},${c}`);
-      }
-    }
-  }
+  // Pass 1: apply merges and collect non-master merged slave cells.
+  const slaves = collectMergedSlaves(layout, ws);
 
   // Pass 2: write values/formulas (skipping merged slaves) and apply styles to
   // every cell (so fills/borders render across the whole merged span).
@@ -377,25 +464,7 @@ async function writeSheet(
       target.protection = { ...target.protection, locked: cell.locked };
     }
     if (cell.height !== undefined) ws.getRow(row).height = cell.height;
-    if (cell.dropdownFormula) {
-      target.dataValidation = {
-        type: 'list',
-        allowBlank: true,
-        formulae: [cell.dropdownFormula],
-        showErrorMessage: true,
-        errorStyle: 'warning',
-        error: '목록에서 선택하세요.',
-      };
-    } else if (cell.dropdown && cell.dropdown.length > 0) {
-      target.dataValidation = {
-        type: 'list',
-        allowBlank: true,
-        formulae: [`"${cell.dropdown.join(',')}"`],
-        showErrorMessage: true,
-        errorStyle: 'warning',
-        error: '목록에서 선택하세요.',
-      };
-    }
+    applyCellValidation(target, cell);
   }
 
   // Table column widths are applied via the region's column specs at layout
@@ -412,22 +481,7 @@ async function writeSheet(
   // Protection last: locked cells become read-only; `locked: false` cells stay
   // editable. Sensible defaults keep the sheet usable (select any cell, sort,
   // autofilter, use dropdowns) while blocking edits to locked cells.
-  if (spec.protect) {
-    await ws.protect(spec.protect.password ?? '', {
-      selectLockedCells: true,
-      selectUnlockedCells: true,
-      formatCells: false,
-      formatColumns: false,
-      formatRows: false,
-      insertRows: false,
-      insertColumns: false,
-      deleteRows: false,
-      deleteColumns: false,
-      sort: true,
-      autoFilter: true,
-      ...(spec.protect.options ?? {}),
-    });
-  }
+  await protectSheet(ws, spec);
 }
 
 /**

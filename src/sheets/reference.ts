@@ -10,6 +10,7 @@ import {
   defineSheet,
   table,
   title,
+  type Region,
   type SheetSpec,
 } from '../lib/template/index.js';
 
@@ -67,16 +68,129 @@ export const NUMERIC_GRADES = GRADE_OPTIONS.filter(
   (g) => g !== 'P' && g !== 'NP',
 );
 
+/** 등급 → 평점 lookup table (cols A:B). */
+function referenceGradeRegion(): Region {
+  return table<GradeRow>({
+    at: 4,
+    startCol: 1,
+    dataName: 'gradeTable',
+    columns: [
+      { header: '등급', width: 22, style: 'computed', value: (r) => r.grade },
+      {
+        header: '평점',
+        width: 12,
+        style: 'computed',
+        value: (r) => (r.point === '' ? undefined : r.point),
+      },
+    ],
+    rows: GRADE_POINTS,
+  });
+}
+
+function graduationCriteriaRegion(
+  minGpa: number,
+  genMin: number,
+  genMax: number,
+): Region {
+  return block(
+    [
+      [{ value: '졸업 사정 기준', style: 'label' }],
+      [
+        {
+          value:
+            '졸업 최소 평점 (전남대학교 졸업(수료)사정 지침 · 전남대학교 학칙 제59조)',
+          style: 'header',
+        },
+        {
+          name: NAME.reqMinGpa,
+          value: minGpa,
+          style: 'computedCenter',
+          numFmt: '0.00',
+          locked: true,
+        },
+      ],
+      [
+        {
+          value:
+            '교양 인정학점 하한 (전남대학교 교육과정 편성 및 운영지침 제10조)',
+          style: 'header',
+        },
+        {
+          name: NAME.reqGenMin,
+          value: genMin,
+          style: 'computedCenter',
+          numFmt: '0',
+          locked: true,
+        },
+      ],
+      [
+        {
+          value:
+            '교양최대인정학점 (전남대학교 교육과정 편성 및 운영지침 제10조)',
+          style: 'header',
+        },
+        {
+          name: NAME.reqGenMax,
+          value: genMax,
+          style: 'computedCenter',
+          numFmt: '0',
+          locked: true,
+        },
+      ],
+    ],
+    { at: 3, startCol: 4, merges: [{ row: 0, col: 0, colSpan: 2 }] },
+  );
+}
+
+function duplicateCapRegion(): Region {
+  return block(
+    [
+      [{ value: '중복인정 상한 (학점)', style: 'label' }],
+      [
+        {
+          value: '복수·연계전공 (전남대학교 복수전공 이수에 관한 규정 제10조)',
+          style: 'header',
+        },
+        {
+          name: NAME.reqDupCapDouble,
+          value: dupCapForRole('복수전공'),
+          style: 'computedCenter',
+          numFmt: '0',
+          locked: true,
+        },
+      ],
+      [
+        {
+          value: '부전공 (전남대학교 부·복수·연계전공 이수에 관한 지침 제9조②)',
+          style: 'header',
+        },
+        {
+          name: NAME.reqDupCapMinor,
+          value: dupCapForRole('부전공'),
+          style: 'computedCenter',
+          numFmt: '0',
+          locked: true,
+        },
+      ],
+    ],
+    { at: 8, startCol: 4, merges: [{ row: 0, col: 0, colSpan: 2 }] },
+  );
+}
+
+/**
+ * 참조 시트 진입점. 등급표와 졸업 기준 정의명이 fixed-row/fixed-column contract를 공유한다.
+ * 분해는 섹션 배열의 순서와 정의명 위치에 민감하므로 현재는 고정 레이아웃 오케스트레이션으로 유지하며,
+ * 값 선택과 상한 계산은 별도 helper(`dupCapForRole`, catalog thresholds)로 분리돼 있다.
+ */
 export function referenceSheet(
   config: GenerateConfig,
   rules: GenEduRules,
 ): SheetSpec {
   // 최소 평점은 주전공 학과 기준을 따른다 (사용자 지정 아님).
-  const { minGpa, genMax: catalogGenMax } = primaryMajor(config).thresholds;
-  // 교양 인정학점 하한·상한은 입학연도 버전 규칙이 기본. 주전공 학과의 카탈로그
-  // genMax 가 버전 기본과 다르면(간호·공학인증 등 학과 예외) 그 값을 override 로 쓴다.
+  // 교양 인정학점 하한은 입학연도 버전 규칙을, 상한은 주전공 학과의 카탈로그 genMax 를
+  // 쓴다(간호·공학인증 등 학과 예외가 카탈로그에 반영돼 있다).
+  const { minGpa, genMax } = primaryMajor(config).thresholds;
   const genMin = rules.genMin;
-  const genMax = catalogGenMax !== rules.genMax ? catalogGenMax : rules.genMax;
   return defineSheet({
     name: SHEET.reference,
     columns: [
@@ -90,113 +204,14 @@ export function referenceSheet(
 
       // --- 등급 → 평점 lookup table (cols A:B) ---
       title('등급 → 평점 (전남대학교 학칙 제49조)', { at: 3, style: 'label' }),
-      table<GradeRow>({
-        at: 4,
-        startCol: 1,
-        dataName: 'gradeTable',
-        columns: [
-          {
-            header: '등급',
-            width: 22,
-            style: 'computed',
-            value: (r) => r.grade,
-          },
-          {
-            header: '평점',
-            width: 12,
-            style: 'computed',
-            value: (r) => (r.point === '' ? undefined : r.point),
-          },
-        ],
-        rows: GRADE_POINTS,
-      }),
+      referenceGradeRegion(),
 
       // --- 졸업 최소 평점 + 교양최대인정 (baked at generation time; read-only). ---
-      block(
-        [
-          [{ value: '졸업 사정 기준', style: 'label' }],
-          [
-            {
-              value:
-                '졸업 최소 평점 (전남대학교 졸업(수료)사정 지침 · 전남대학교 학칙 제59조)',
-              style: 'header',
-            },
-            {
-              name: NAME.reqMinGpa,
-              value: minGpa,
-              style: 'computedCenter',
-              numFmt: '0.00',
-              locked: true,
-            },
-          ],
-          [
-            {
-              value:
-                '교양 인정학점 하한 (전남대학교 교육과정 편성 및 운영지침 제10조)',
-              style: 'header',
-            },
-            {
-              name: NAME.reqGenMin,
-              value: genMin,
-              style: 'computedCenter',
-              numFmt: '0',
-              locked: true,
-            },
-          ],
-          [
-            {
-              value:
-                '교양최대인정학점 (전남대학교 교육과정 편성 및 운영지침 제10조)',
-              style: 'header',
-            },
-            {
-              name: NAME.reqGenMax,
-              value: genMax,
-              style: 'computedCenter',
-              numFmt: '0',
-              locked: true,
-            },
-          ],
-        ],
-        { at: 3, startCol: 4, merges: [{ row: 0, col: 0, colSpan: 2 }] },
-      ),
+      graduationCriteriaRegion(minGpa, genMin, genMax),
 
       // --- 주전공↔다중전공 중복인정 상한 (역할별 고정값, 읽기 전용) ---
       // 복수전공규정 제10조 / 부·복수·연계전공 이수 지침 제9조②③.
-      block(
-        [
-          [{ value: '중복인정 상한 (학점)', style: 'label' }],
-          [
-            {
-              value:
-                '복수·연계전공 (전남대학교 복수전공 이수에 관한 규정 제10조)',
-              style: 'header',
-            },
-            {
-              name: NAME.reqDupCapDouble,
-              value: dupCapForRole('복수전공'),
-              style: 'computedCenter',
-              numFmt: '0',
-              locked: true,
-            },
-          ],
-          [
-            {
-              value:
-                '부전공 (전남대학교 부·복수·연계전공 이수에 관한 지침 제9조②)',
-              style: 'header',
-            },
-            {
-              name: NAME.reqDupCapMinor,
-              value: dupCapForRole('부전공'),
-              style: 'computedCenter',
-              numFmt: '0',
-              locked: true,
-            },
-          ],
-        ],
-        { at: 8, startCol: 4, merges: [{ row: 0, col: 0, colSpan: 2 }] },
-      ),
+      duplicateCapRegion(),
     ],
     definedNames: [
       { name: NAME.gradeTable, target: 'gradeTable', targetKind: 'range' },

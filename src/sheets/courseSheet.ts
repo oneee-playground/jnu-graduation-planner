@@ -1,16 +1,23 @@
 import type { Course } from '../lib/course.js';
 import {
-  defineSheet,
   table,
-  title,
   type ColumnWidth,
   type Region,
-  type SheetSpec,
   type TableRegion,
 } from '../lib/template/index.js';
 
 /** Number of columns in the visible catalog table (영역..이수구분). */
 export const CATALOG_COLS = 6;
+
+/** Human 학기 label (1→"1학기", 0→"전체"). */
+export function termLabel(term: number): string {
+  return term === 0 ? '전체' : `${term}학기`;
+}
+
+/** Human 학년 label (0→"전체"). */
+export function yearLabel(year: number): string {
+  return year === 0 ? '전체' : `${year}`;
+}
 
 /**
  * A code-first lookup row shared by every catalog: 코드 | 이수구분 | 교과목명 |
@@ -47,13 +54,8 @@ export const LOOKUP_COL = {
 /** Number of columns in the lookup helper block (코드..세부영역). */
 const LOOKUP_COLS = 6;
 
-/** Default 1-based column where the hidden lookup helper block begins. */
-const LOOKUP_START_COL = 9; // col I onward (visible catalog uses A:F/A:G)
-
 /** Column-width overrides that hide the lookup helper columns. */
-export function hiddenLookupColumns(
-  startCol: number = LOOKUP_START_COL,
-): ColumnWidth[] {
+export function hiddenLookupColumns(startCol: number): ColumnWidth[] {
   return Array.from({ length: LOOKUP_COLS }, (_, i) => ({
     index: startCol + i,
     width: 12,
@@ -70,7 +72,7 @@ export function lookupRegion(
   dataName: string,
   rows: LookupRow[],
   reservedRows: number,
-  startCol: number = LOOKUP_START_COL,
+  startCol: number,
 ): Region {
   return table<LookupRow>({
     at: 1,
@@ -189,46 +191,4 @@ export function toLookupRows(courses: Course[]): LookupRow[] {
     year: c.year ?? '',
     subArea: c.subCategory,
   }));
-}
-
-/**
- * Builds a read-only 교양 curriculum catalog sheet. Visible columns:
- *   영역 | 세부영역 | 코드 | 교과목명 | 학점 | 이수구분
- *
- * A hidden code-first lookup helper (코드|이수구분|교과목명|학점|학년|세부영역) is
- * appended to the right and exposed as `lookupName` so the dashboard can
- * auto-fill/auto-categorize entered courses (and resolve 교양 세부영역 for the
- * 교양 영역 의무이수 check) directly from this sheet.
- */
-export function catalogSheet(
-  sheetName: string,
-  titleText: string,
-  courses: Course[],
-  lookupName?: string,
-  /** When true the sheet is protected (all cells read-only; baked catalog data). */
-  locked = false,
-): SheetSpec {
-  const lookupRows: LookupRow[] = toLookupRows(courses);
-
-  const regions: Region[] = [
-    title(titleText, { height: 22 }),
-    // title is row 1; header lands on row 3 (at: 3).
-    catalogTableRegion(courses, 3, 1),
-  ];
-
-  if (lookupName && lookupRows.length > 0) {
-    regions.push(lookupRegion(lookupName, lookupRows, lookupRows.length));
-  }
-
-  return defineSheet({
-    name: sheetName,
-    columns: lookupName ? hiddenLookupColumns() : [],
-    regions,
-    definedNames:
-      lookupName && lookupRows.length > 0
-        ? [{ name: lookupName, target: lookupName, targetKind: 'range' }]
-        : [],
-    // All catalog cells are baked read-only; optionally protect the sheet.
-    ...(locked ? { protect: {} } : {}),
-  });
 }

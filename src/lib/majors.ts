@@ -13,6 +13,7 @@
  */
 
 import type { MajorCourse } from './course.js';
+import { TRACKS } from './tracks.js';
 
 /**
  * 전공 이수 방식 / a major's role in the student's degree plan.
@@ -22,18 +23,12 @@ import type { MajorCourse } from './course.js';
  * auto-filled (과목명·학점) — used mainly by 자율전공학부(자기설계전공) students who
  * combine courses from many departments. 참고전공 courses do NOT count toward any
  * graduation requirement, 전공 GPA, nor 소속전공 attribution (they fall through to
- * 일반선택), and their 이수구분 is left for manual entry.
+ * 일반선택), and their 이수구분 is left for manual entry. 예외: 주전공이 자기설계전공
+ * ({@link SELF_DESIGN_CATALOG_IDS})이면 참고전공에서만 발견되는 코드는 주전공에 귀속되고
+ * 이수구분이 '일선(변경가능)'으로 표시된다.
  */
 export type MajorRole =
   '주전공' | '복수전공' | '부전공' | '연계전공' | '참고전공';
-
-export const MAJOR_ROLES: readonly MajorRole[] = [
-  '주전공',
-  '복수전공',
-  '부전공',
-  '연계전공',
-  '참고전공',
-];
 
 /**
  * 주전공으로 선택하면 반드시 제2전공(복수전공)을 함께 이수해야 하는 학과의 카탈로그 id.
@@ -50,8 +45,8 @@ export const REQUIRES_SECOND_MAJOR_IDS: readonly string[] = ['자율전공학부
  *
  * 자율전공학부(4년)의 전공선택 27학점은 고정 과목 목록이 없고 학생이 승인받아 설계하므로,
  * 참고전공(다른 학과 교육과정)에서 끌어온 과목을 전공선택으로 인정한다. 따라서 이 학과를
- * 주전공으로 둔 경우, 참고전공에서만 발견되는 코드의 이수구분 기본값을 '전선'으로 채운다
- * (사용자가 승인 여부에 따라 직접 수정 가능). 자기설계전공이 아닌 학과는 참고전공 과목이
+ * 주전공으로 둔 경우, 참고전공에서만 발견되는 코드를 주전공에 귀속시키고 이수구분을
+ * '일선(변경가능)'으로 표시한다(승인받은 과목은 사용자가 '전선'으로 바꾸면 전공선택에 산입). 자기설계전공이 아닌 학과는 참고전공 과목이
  * 자동으로 전공선택으로 잡히지 않는다(참고전공 원래 이수구분을 최하위로만 참고).
  */
 export const SELF_DESIGN_CATALOG_IDS: readonly string[] = ['자율전공학부'];
@@ -133,6 +128,12 @@ export interface MajorInput {
   role: MajorRole;
   /** Human display name, e.g. "전자컴퓨터공학부". */
   displayName: string;
+  /** 부·복수·연계전공 이수 대상에서 제외되는 학과면 true. */
+  noSecondMajor?: boolean;
+  /** 부전공 전용 카탈로그면 true. */
+  minorOnly?: boolean;
+  /** 연계전공 전용 카탈로그면 true. */
+  linked?: boolean;
   /** Sheet title (must be unique across the workbook). */
   sheetName: string;
   /** Graduation thresholds (from catalog defaults, possibly form-overridden). */
@@ -210,6 +211,52 @@ export function referenceMajors(config: GenerateConfig): MajorInput[] {
  *  · unique keys and sheet names.
  * Throws on violation.
  */
+function validateCatalogRole(m: MajorInput): void {
+  if (m.role === '주전공' && m.minorOnly) {
+    throw new Error(
+      `${m.displayName}은(는) 주전공으로 선택할 수 없습니다(부전공 전용).`,
+    );
+  }
+  if (m.role === '부전공' && m.noSecondMajor) {
+    throw new Error(`${m.displayName}은(는) 부전공으로 선택할 수 없습니다.`);
+  }
+  if (
+    (m.role === '복수전공' || m.role === '참고전공') &&
+    (m.noSecondMajor || m.minorOnly)
+  ) {
+    throw new Error(
+      `${m.displayName}은(는) ${m.role}(으)로 선택할 수 없습니다.`,
+    );
+  }
+  if (m.linked && m.role !== '연계전공') {
+    throw new Error(
+      `${m.displayName}은(는) 연계전공 역할로만 선택할 수 있습니다.`,
+    );
+  }
+  if (m.role === '연계전공' && !m.linked) {
+    throw new Error(`${m.displayName}은(는) 연계전공 카탈로그가 아닙니다.`);
+  }
+}
+
+function validateUniqueMajorNames(majors: MajorInput[]): void {
+  const keys = new Set<string>();
+  const sheets = new Set<string>();
+  const catalogIds = new Set<string>();
+  for (const m of majors) {
+    if (catalogIds.has(m.catalogId) && m.role !== '참고전공') {
+      throw new Error(`Duplicate catalog in plan: ${m.catalogId}`);
+    }
+    catalogIds.add(m.catalogId);
+    validateCatalogRole(m);
+    if (keys.has(m.key)) throw new Error(`Duplicate major key: ${m.key}`);
+    if (sheets.has(m.sheetName)) {
+      throw new Error(`Duplicate major sheet name: ${m.sheetName}`);
+    }
+    keys.add(m.key);
+    sheets.add(m.sheetName);
+  }
+}
+
 export function validateConfig(config: GenerateConfig): void {
   const { majors } = config;
   if (majors.length === 0) {
@@ -222,16 +269,10 @@ export function validateConfig(config: GenerateConfig): void {
   if (majors[0]!.role !== '주전공') {
     throw new Error('The 주전공 must be the first major in the list.');
   }
-  const keys = new Set<string>();
-  const sheets = new Set<string>();
-  for (const m of majors) {
-    if (keys.has(m.key)) throw new Error(`Duplicate major key: ${m.key}`);
-    if (sheets.has(m.sheetName)) {
-      throw new Error(`Duplicate major sheet name: ${m.sheetName}`);
-    }
-    keys.add(m.key);
-    sheets.add(m.sheetName);
+  if (!TRACKS.includes(config.student.track as (typeof TRACKS)[number])) {
+    throw new Error(`Unknown 계열: ${config.student.track}`);
   }
+  validateUniqueMajorNames(majors);
   // 자율전공학부 등 제2전공(복수전공) 의무 학과: 주전공으로 골랐으면 복수전공 major 가
   // 최소 1개 있어야 한다 (학칙 제50조① 단서). 없으면 졸업 불가이므로 생성을 차단한다.
   if (REQUIRES_SECOND_MAJOR_IDS.includes(majors[0]!.catalogId)) {

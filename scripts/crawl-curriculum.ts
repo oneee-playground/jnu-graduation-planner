@@ -135,7 +135,7 @@ async function mapPool<T, R>(
   async function run(): Promise<void> {
     while (next < items.length) {
       const i = next++;
-      results[i] = await worker(items[i], i);
+      results[i] = await worker(items[i]!, i);
     }
   }
   await Promise.all(Array.from({ length: Math.min(limit, items.length) }, run));
@@ -182,11 +182,11 @@ function parseSelect(html: string, nameFragment: string): Option[] {
   const m = re.exec(html);
   if (!m) return [];
   const opts: Option[] = [];
-  for (const o of m[1].matchAll(
+  for (const o of m[1]!.matchAll(
     /<option value="([^"]*)"[^>]*>([^<]*)<\/option>/g,
   )) {
-    const value = o[1];
-    const text = decodeEntities(o[2]);
+    const value = o[1]!;
+    const text = decodeEntities(o[2]!);
     if (value) opts.push({ value, text });
   }
   return opts;
@@ -216,23 +216,23 @@ function normalizeCategory(raw: string): string {
 /**
  * Parses the result table rows of a course-list page. 사이트가 이수구분을 제공하므로
  * 컬럼은 이제 9개다: NO | 학년 | 학기 | 교과구분 | 교과목명 | 교과목No | 학점 | 이론 | 실험.
- * 교과구분(cells[3])을 reqCategory 로 담되 normalizeCategory 로 정규화한다("부선"→"전선").
+ * 교과구분(cells[3]!)을 reqCategory 로 담되 normalizeCategory 로 정규화한다("부선"→"전선").
  */
 function parseCourses(html: string): CrawledCourse[] {
   const out: CrawledCourse[] = [];
   for (const tr of html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
-    const cells = [...tr[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((c) =>
-      stripTags(c[1]),
+    const cells = [...tr[1]!.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((c) =>
+      stripTags(c[1]!),
     );
     // NO | 학년 | 학기 | 교과구분 | 교과목명 | 교과목No | 학점 | 이론 | 실험
     if (cells.length < 8) continue;
-    const code = cells[5];
+    const code = cells[5]!;
     if (!/^[A-Z]{2,4}\d/.test(code)) continue;
     out.push({
       year: Number(cells[1]) || 0,
       term: Number(cells[2]) || 0,
-      reqCategory: normalizeCategory(cells[3]),
-      title: cells[4].replace(/\s+/g, ''),
+      reqCategory: normalizeCategory(cells[3]!),
+      title: cells[4]!.replace(/\s+/g, ''),
       code,
       credits: Number(cells[6]) || 0,
     });
@@ -244,7 +244,7 @@ function parseCourses(html: string): CrawledCourse[] {
 function parseMaxPage(html: string): number {
   let max = 1;
   for (const m of html.matchAll(/uChangePage\((\d+)\)/g)) {
-    max = Math.max(max, Number(m[1]));
+    max = Math.max(max, Number(m[1]!));
   }
   return max;
 }
@@ -317,8 +317,8 @@ function groupDepts(opts: Option[]): DeptGroup[] {
   const cleaned = opts.map((o) => {
     const words = o.text.split(/\s+/);
     // "데이터사이언스융합전공 데이터사이언스융합전공" -> single phrase.
-    if (words.length === 2 && words[0] === words[1]) {
-      return { value: o.value, text: words[0] };
+    if (words.length === 2 && words[0]! === words[1]) {
+      return { value: o.value, text: words[0]! };
     }
     return o;
   });
@@ -334,15 +334,15 @@ function groupDepts(opts: Option[]): DeptGroup[] {
     const words = o.text.split(/\s+/);
     if (
       words.length > 1 &&
-      (words[0].endsWith('학부') || words[0].endsWith('학과'))
+      (words[0]!.endsWith('학부') || words[0]!.endsWith('학과'))
     ) {
-      headHasTrack.add(words[0]);
+      headHasTrack.add(words[0]!);
     }
   }
 
   for (const o of cleaned) {
     const words = o.text.split(/\s+/);
-    const head = words[0];
+    const head = words[0]!;
     if (headHasTrack.has(head)) {
       // 학부/학과 + 세부전공 그룹.
       if (!groups.has(head)) {
@@ -429,11 +429,11 @@ function toOut(c: CrawledCourse): OutCourse {
   };
 }
 
-/** 한 학과/학부 group 의 과목을 크롤한다(파일 I/O 없음). */
-async function crawlGroup(collCode: string, g: DeptGroup): Promise<GroupCrawl> {
-  const hasTracks = g.tracks.length > 0;
-
-  // 학부 공통(division) 과목: 과목이 나오는 첫 후보 코드만 사용.
+/** 한 학과/학부 group 의 공통 과목을 크롤한다. */
+async function crawlCommonCourses(
+  collCode: string,
+  g: DeptGroup,
+): Promise<{ common: OutCourse[]; commonCodes: Set<string> }> {
   const common: OutCourse[] = [];
   const commonCodes = new Set<string>();
   for (const divCode of g.divisionCodes) {
@@ -447,8 +447,14 @@ async function crawlGroup(collCode: string, g: DeptGroup): Promise<GroupCrawl> {
     }
     break;
   }
+  return { common, commonCodes };
+}
 
-  // track 별 과목.
+/** 한 학부의 세부전공별 과목을 크롤한다. */
+async function crawlTrackCourses(
+  collCode: string,
+  g: DeptGroup,
+): Promise<Map<string, OutCourse[]>> {
   const byTrack = new Map<string, OutCourse[]>();
   for (const t of g.tracks) {
     await delay(REQUEST_DELAY);
@@ -462,9 +468,17 @@ async function crawlGroup(collCode: string, g: DeptGroup): Promise<GroupCrawl> {
     }
     byTrack.set(t.name, rows);
   }
+  return byTrack;
+}
 
-  // flat 카탈로그용 merged 목록: 공통 + 트랙 과목을 코드 기준으로 합치고 note 로 소속을
-  // 표기(공통/트랙명). 트랙이 없으면 공통 과목만.
+/** 공통/track 과목을 flat merged 목록과 track 소속 note로 합친다. */
+function mergeCrawledCourses(
+  g: DeptGroup,
+  common: OutCourse[],
+  commonCodes: Set<string>,
+  byTrack: Map<string, OutCourse[]>,
+): OutCourse[] {
+  const hasTracks = g.tracks.length > 0;
   const merged: OutCourse[] = [];
   const mergedByCode = new Map<string, OutCourse>();
   const trackNamesOf = new Map<string, Set<string>>();
@@ -490,7 +504,6 @@ async function crawlGroup(collCode: string, g: DeptGroup): Promise<GroupCrawl> {
       }
     }
   }
-  // note 정리: 모든 트랙에 있으면 "공통", 일부면 드롭다운 순서로 이름 나열.
   if (hasTracks) {
     const order = g.tracks.map((t) => t.name);
     for (const row of merged) {
@@ -503,13 +516,20 @@ async function crawlGroup(collCode: string, g: DeptGroup): Promise<GroupCrawl> {
           : order.filter((n) => owned.has(n)).join(', ');
     }
   }
+  return merged;
+}
 
+/** 한 학과/학부 group 의 과목을 크롤한다(파일 I/O 없음). */
+async function crawlGroup(collCode: string, g: DeptGroup): Promise<GroupCrawl> {
+  const { common, commonCodes } = await crawlCommonCourses(collCode, g);
+  const byTrack = await crawlTrackCourses(collCode, g);
+  const merged = mergeCrawledCourses(g, common, commonCodes, byTrack);
   return {
     base: g.base,
     merged,
     byTrack,
     common,
-    hasTracks,
+    hasTracks: g.tracks.length > 0,
     linked: collCode === LINKED_COLLEGE,
   };
 }
@@ -617,7 +637,63 @@ function writeNewFile(
   return courseCount;
 }
 
+interface CrawlResultDelta {
+  fileCount: number;
+  courseCount: number;
+  missingFile: string | null;
+}
+
+function processCrawlResult(
+  collCode: string,
+  g: DeptGroup,
+  crawl: GroupCrawl,
+): CrawlResultDelta {
+  if (crawl.merged.length === 0 && crawl.byTrack.size === 0) {
+    console.log(`    - ${g.base}: 과목 0개(skip)`);
+    return { fileCount: 0, courseCount: 0, missingFile: null };
+  }
+
+  const file = groupFileName(collCode, g);
+  const dir = crawl.linked ? OUT_LINKED_DIR : OUT_MAJORS_DIR;
+  const path = resolve(dir, file);
+
+  if (DRY) {
+    if (!existsSync(path)) {
+      console.log(`    - ${g.base}: 기존 파일 없음 -> ${file} (skip, dry)`);
+      return { fileCount: 0, courseCount: 0, missingFile: file };
+    }
+    const total = crawl.hasTracks ? '(track merge)' : crawl.merged.length;
+    console.log(`    - ${g.base}: ${total}과목 -> ${file} (dry)`);
+    return { fileCount: 0, courseCount: 0, missingFile: null };
+  }
+
+  if (!existsSync(path)) {
+    if (MISSING_DIR) {
+      const newPath = resolve(OUT_MAJORS_DIR, MISSING_DIR, file);
+      const name = groupName(collCode, g);
+      const n = writeNewFile(newPath, sanitizeFileName(name), name, crawl);
+      console.log(
+        `    - ${g.base}: ${n}과목 신규 생성${crawl.hasTracks ? ' (track)' : ''} -> ${MISSING_DIR}/${file}`,
+      );
+      return { fileCount: 1, courseCount: n, missingFile: file };
+    }
+    console.log(`    - ${g.base}: 기존 파일 없음 -> ${file} (skip)`);
+    return { fileCount: 0, courseCount: 0, missingFile: file };
+  }
+
+  const res = mergeIntoFile(path, crawl);
+  console.log(
+    `    - ${g.base}: ${res.courseCount}과목 교체${crawl.hasTracks ? ' (track)' : ''}${crawl.linked ? ' [연계전공]' : ''} -> ${file}`,
+  );
+  return { fileCount: 1, courseCount: res.courseCount, missingFile: null };
+}
+
 /** ------------------------------- main ----------------------------------- */
+/**
+ * 크롤러 orchestration 진입점. 대학 수집 → 학과 수집 → group 크롤/병합/신규생성 파일 I/O를 순서대로
+ * 실행하며, missing/counter 출력은 이 루프의 누적 상태다. 분해 시 dry-run/missing-dir/only-missing
+ * 경로가 모두 바뀔 수 있어 원자적 루프를 유지한다.
+ */
 async function main(): Promise<void> {
   const colleges = ONLY_COLL
     ? [{ value: ONLY_COLL, text: `(coll ${ONLY_COLL})` }]
@@ -655,51 +731,12 @@ async function main(): Promise<void> {
     );
 
     for (let i = 0; i < groups.length; i++) {
-      const g = groups[i];
-      const crawl = crawled[i];
-      if (crawl.merged.length === 0 && crawl.byTrack.size === 0) {
-        console.log(`    - ${g.base}: 과목 0개(skip)`);
-        continue;
-      }
-      const file = groupFileName(coll.value, g);
-      const dir = crawl.linked ? OUT_LINKED_DIR : OUT_MAJORS_DIR;
-      const path = resolve(dir, file);
-
-      if (DRY) {
-        if (!existsSync(path)) {
-          console.log(`    - ${g.base}: 기존 파일 없음 -> ${file} (skip, dry)`);
-          missing.push(file);
-          continue;
-        }
-        const total = crawl.hasTracks ? '(track merge)' : crawl.merged.length;
-        console.log(`    - ${g.base}: ${total}과목 -> ${file} (dry)`);
-        continue;
-      }
-
-      // 기존 파일 없음: --missing-dir 지정 시 새 파일로 생성, 아니면 skip.
-      if (!existsSync(path)) {
-        if (MISSING_DIR) {
-          const newPath = resolve(OUT_MAJORS_DIR, MISSING_DIR, file);
-          const name = groupName(coll.value, g);
-          const n = writeNewFile(newPath, sanitizeFileName(name), name, crawl);
-          console.log(
-            `    - ${g.base}: ${n}과목 신규 생성${crawl.hasTracks ? ' (track)' : ''} -> ${MISSING_DIR}/${file}`,
-          );
-          courseCount += n;
-          fileCount++;
-        } else {
-          console.log(`    - ${g.base}: 기존 파일 없음 -> ${file} (skip)`);
-        }
-        missing.push(file);
-        continue;
-      }
-
-      const res = mergeIntoFile(path, crawl);
-      console.log(
-        `    - ${g.base}: ${res.courseCount}과목 교체${crawl.hasTracks ? ' (track)' : ''}${crawl.linked ? ' [연계전공]' : ''} -> ${file}`,
-      );
-      courseCount += res.courseCount;
-      fileCount++;
+      const g = groups[i]!;
+      const crawl = crawled[i]!;
+      const delta = processCrawlResult(coll.value, g, crawl);
+      fileCount += delta.fileCount;
+      courseCount += delta.courseCount;
+      if (delta.missingFile) missing.push(delta.missingFile);
     }
   }
 

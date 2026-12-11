@@ -136,12 +136,6 @@ export const CATEGORY = {
   majorElec: '전선',
   majorAdv: '전공심화',
   genSelect: '일선',
-  /**
-   * 복수/부/연계전공 과목. A row is attributed to a specific major via the hidden
-   * 소속전공 helper (which major's lookup first claimed the 코드), not by this
-   * label; this label is kept for backward compatibility / manual tagging.
-   */
-  secondMajor: '복선',
 } as const;
 
 /**

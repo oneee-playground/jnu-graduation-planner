@@ -4,5 +4,3 @@
  * 선택한 계열에 해당하는 요건만 교양 영역 의무이수 표에 렌더링된다.
  */
 export const TRACKS = ['이공계열', '인문사회계열', '예체능계열'] as const;
-
-export type Track = (typeof TRACKS)[number];
